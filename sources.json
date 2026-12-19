@@ -1,0 +1,318 @@
+{
+  "exclude_keywords": [
+    "free spins",
+    "free coins",
+    "free dice",
+    "redeem code",
+    "promo code",
+    "gift code",
+    "cheat code",
+    "codes for",
+    "codes (",
+    "daily links",
+    "freebies"
+  ],
+  "categories": {
+    "mobile_gaming": {
+      "label": "Mobil Oyun",
+      "icon": "mobile",
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/rss/",
+          "priority": 1
+        },
+        {
+          "name": "Mobidictum",
+          "url": "https://mobidictum.com/feed/",
+          "priority": 1
+        },
+        {
+          "name": "MobileGamer.biz",
+          "url": "https://mobilegamer.biz/feed/",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Enis Kirazoğlu",
+          "channel_id": "UCXin0u5SrVEBjn5LhOoG97A"
+        },
+        {
+          "name": "Orhun Kayaalp",
+          "channel_id": "UCqV9ovPYhKgbYWg5U1hlGxQ"
+        },
+        {
+          "name": "Tunca Arslan",
+          "channel_id": "UCHLt4nxNwCmkNDevSohf4tA"
+        },
+        {
+          "name": "Disket Kutusu",
+          "channel_id": "UCCD5FzMEqbAI_w1OpRWzahQ"
+        },
+        {
+          "name": "Pocket Gamer",
+          "channel_id": "UCtkEmtJX6cYjUkg_jdT8tkQ"
+        },
+        {
+          "name": "IGN",
+          "channel_id": "UCKy1dAqELo0zrOtPkf0eTMw"
+        }
+      ]
+    },
+    "pc_gaming": {
+      "label": "PC Oyunu",
+      "icon": "gamepad",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/rss/",
+          "priority": 1
+        },
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/feed",
+          "priority": 1
+        },
+        {
+          "name": "Merlin'in Kazanı",
+          "url": "https://www.merlininkazani.com/rss",
+          "priority": 2
+        },
+        {
+          "name": "Mobidictum",
+          "url": "https://mobidictum.com/feed/",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Enis Kirazoğlu",
+          "channel_id": "UCXin0u5SrVEBjn5LhOoG97A"
+        },
+        {
+          "name": "Orhun Kayaalp",
+          "channel_id": "UCqV9ovPYhKgbYWg5U1hlGxQ"
+        },
+        {
+          "name": "Tunca Arslan",
+          "channel_id": "UCHLt4nxNwCmkNDevSohf4tA"
+        },
+        {
+          "name": "Disket Kutusu",
+          "channel_id": "UCCD5FzMEqbAI_w1OpRWzahQ"
+        },
+        {
+          "name": "gameranx",
+          "channel_id": "UCNvzD7Z-g64bPXxGzaQaa4g"
+        },
+        {
+          "name": "PC Gamer",
+          "channel_id": "UCgaPRP68bbyHnfkPhWWBrNw"
+        },
+        {
+          "name": "IGN",
+          "channel_id": "UCKy1dAqELo0zrOtPkf0eTMw"
+        }
+      ]
+    },
+    "ai": {
+      "label": "Yapay Zeka",
+      "icon": "sparkle",
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/rss.xml",
+          "priority": 1
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "priority": 1
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Fireship",
+          "channel_id": "UCsBjURrPoezykLs9EqgamOA"
+        },
+        {
+          "name": "Two Minute Papers",
+          "channel_id": "UCbfYPyITQ-7l4upoX8nvctg"
+        }
+      ]
+    },
+    "tech": {
+      "label": "Teknoloji",
+      "icon": "chip",
+      "sources": [
+        {
+          "name": "Webtekno",
+          "url": "https://www.webtekno.com/rss.xml",
+          "priority": 1
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/feed/",
+          "priority": 1
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/rss/index.xml",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Webtekno",
+          "channel_id": "UCIw9uiVhJtpzkyQLOOpbjrg"
+        },
+        {
+          "name": "Evrim Ağacı",
+          "channel_id": "UCatnasFAiXUvWwH8NlSdd3A"
+        },
+        {
+          "name": "Ruhi Çenet",
+          "channel_id": "UCN4tREhsOw2DCJDRbKrhiww"
+        },
+        {
+          "name": "Marques Brownlee",
+          "channel_id": "UCBJycsmduvYEL83R_U4JriQ"
+        },
+        {
+          "name": "Linus Tech Tips",
+          "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw"
+        }
+      ]
+    },
+    "science": {
+      "label": "Bilim",
+      "icon": "atom",
+      "sources": [
+        {
+          "name": "Evrim Ağacı",
+          "url": "https://evrimagaci.org/rss.xml",
+          "priority": 1
+        },
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/feed/",
+          "priority": 1
+        },
+        {
+          "name": "Quanta Magazine",
+          "url": "https://api.quantamagazine.org/feed/",
+          "priority": 2
+        },
+        {
+          "name": "Aeon",
+          "url": "https://aeon.co/feed.rss",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Evrim Ağacı",
+          "channel_id": "UCatnasFAiXUvWwH8NlSdd3A"
+        },
+        {
+          "name": "Ruhi Çenet",
+          "channel_id": "UCN4tREhsOw2DCJDRbKrhiww"
+        },
+        {
+          "name": "Kurzgesagt",
+          "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q"
+        }
+      ]
+    },
+    "world": {
+      "label": "Dünya Gündemi",
+      "icon": "globe",
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+          "priority": 1
+        },
+        {
+          "name": "Euronews Türkçe",
+          "url": "https://tr.euronews.com/rss",
+          "priority": 1
+        },
+        {
+          "name": "DW Türkçe",
+          "url": "https://rss.dw.com/xml/rss-tur-all",
+          "priority": 2
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/rss",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Sadece Enes",
+          "channel_id": "UCajzZuF2nH9vijIQNaGNWAQ"
+        },
+        {
+          "name": "BBC News Türkçe",
+          "channel_id": "UCeMQiXmFNTtN3OHlNJxnnUw"
+        },
+        {
+          "name": "DW Türkçe",
+          "channel_id": "UCpi_jv70749NkAmkdugyiPQ"
+        }
+      ]
+    },
+    "turkey": {
+      "label": "Türkiye Gündemi",
+      "icon": "newspaper",
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+          "priority": 1
+        },
+        {
+          "name": "NTV",
+          "url": "https://www.ntv.com.tr/son-dakika.rss",
+          "priority": 1
+        },
+        {
+          "name": "Medyascope",
+          "url": "https://medyascope.tv/feed/",
+          "priority": 2
+        },
+        {
+          "name": "Diken",
+          "url": "https://www.diken.com.tr/feed/",
+          "priority": 2
+        }
+      ],
+      "youtube": [
+        {
+          "name": "Sadece Enes",
+          "channel_id": "UCajzZuF2nH9vijIQNaGNWAQ"
+        },
+        {
+          "name": "Neo & Toprak",
+          "channel_id": "UC0Mlls1-bCBxyQqXPk_Q6vQ"
+        },
+        {
+          "name": "BBC News Türkçe",
+          "channel_id": "UCeMQiXmFNTtN3OHlNJxnnUw"
+        },
+        {
+          "name": "NTV",
+          "channel_id": "UC9TDTjbOjFB9jADmPhSAPsw"
+        }
+      ]
+    }
+  }
+}

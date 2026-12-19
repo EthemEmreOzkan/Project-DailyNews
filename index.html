@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE DAILY GAZETTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Sabit Ust Masthead -->
+    <header class="masthead">
+      <div class="masthead-meta masthead-left">
+        <span id="today-date">Yükleniyor...</span>
+        <div class="archive-picker-wrap">
+          <label for="archive-select" class="archive-label">Sayı:</label>
+          <select id="archive-select" class="archive-select" title="Son 14 günün sayılarına geç">
+            <option value="latest">Güncel</option>
+          </select>
+        </div>
+      </div>
+      <div class="masthead-brand">
+        <h1 class="masthead-title">THE DAILY GAZETTE</h1>
+        <p class="masthead-edition">KİŞİSEL GÜNLÜK BÜLTEN</p>
+      </div>
+      <div class="masthead-meta masthead-right">
+        <div class="update-row">
+          <span id="last-updated">Son Güncelleme: —</span>
+          <button
+            type="button"
+            id="refresh-data-btn"
+            class="refresh-btn"
+            title="Veriyi önbelleksiz yeniden yükle"
+            aria-label="Veriyi yeniden yükle"
+          >
+            ↻
+          </button>
+        </div>
+        <span id="prev-updated" class="masthead-submeta" hidden></span>
+      </div>
+    </header>
+
+    <!-- Sabit Sorgu ve Filtre Paneli -->
+    <section class="query-bar" aria-label="Arama ve Filtreler">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Tüm kategorilerde ve videolarda ara... ( / )"
+          autocomplete="off"
+        />
+        <button
+          type="button"
+          id="clear-search-btn"
+          class="clear-search-btn"
+          title="Aramayı temizle"
+          hidden
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="filter-controls">
+        <label class="select-wrap" for="source-filter">
+          <span class="sr-only">Kaynağa göre filtrele</span>
+          <select id="source-filter" class="source-select">
+            <option value="all">Tüm Kaynaklar</option>
+          </select>
+        </label>
+
+        <label class="pill-toggle" for="unread-only-toggle">
+          <input type="checkbox" id="unread-only-toggle" />
+          <span>Okunmamışlar</span>
+        </label>
+
+        <label class="pill-toggle" for="new-only-toggle" id="new-only-wrap" hidden>
+          <input type="checkbox" id="new-only-toggle" />
+          <span>Yeni (<span id="new-count-badge">0</span>)</span>
+        </label>
+
+        <label class="pill-toggle" for="saved-only-toggle">
+          <input type="checkbox" id="saved-only-toggle" />
+          <span>Kaydedilenler (<span id="saved-count-badge">0</span>)</span>
+        </label>
+
+        <span id="filter-status" class="filter-status"></span>
+
+        <button
+          type="button"
+          id="reset-read-btn"
+          class="text-action-btn"
+          title="Okundu ve izlendi işaretlerini sıfırla"
+          hidden
+        >
+          Geçmişi sıfırla
+        </button>
+      </div>
+    </section>
+
+    <!-- 3 Bagimsiz Kaydirilabilir Sutun -->
+    <main class="newspaper-grid">
+      <!-- Sol Sutun: Kategoriler + One Cikan Basliklar -->
+      <aside class="col-pane col-left" aria-label="Kategoriler">
+        <div class="column-header">
+          <span>BÖLÜMLER</span>
+          <span class="kbd-hint" title="1-7 tuşlarıyla hızlı geçiş">1–7</span>
+        </div>
+        <div class="pane-scroll">
+          <nav id="category-nav" class="category-nav"></nav>
+        </div>
+      </aside>
+
+      <!-- Orta Sutun: Manset + 2 Sutunlu Haber Akisi -->
+      <section class="col-pane col-center" aria-label="Haber Akışı">
+        <div class="center-header">
+          <div class="center-header-title">
+            <span id="active-section-icon" class="section-icon" aria-hidden="true"></span>
+            <h2 id="active-section-title" class="section-heading">PC Oyunu</h2>
+          </div>
+          <div class="center-header-actions">
+            <span id="active-section-meta" class="section-meta"></span>
+            <button
+              type="button"
+              id="mark-category-read-btn"
+              class="mini-btn"
+              title="Bu kategorideki tüm haberleri okundu işaretle"
+            >
+              ✓ Tümünü okundu yap
+            </button>
+          </div>
+        </div>
+
+        <div id="news-container" class="pane-scroll news-container">
+          <div class="empty-state">Haberler yükleniyor...</div>
+        </div>
+      </section>
+
+      <!-- Sag Sutun: Kategori Bazli Gunun Videolari -->
+      <aside class="col-pane col-right" aria-label="Günün Videoları">
+        <div class="column-header video-header">
+          <div class="video-header-left">
+            <span>GÜNÜN VİDEOLARI</span>
+            <span id="video-count" class="column-count"></span>
+          </div>
+          <div class="scope-switch" role="group" aria-label="Video kapsamı">
+            <button type="button" class="scope-btn is-active" data-video-scope="category">
+              Kategori
+            </button>
+            <button type="button" class="scope-btn" data-video-scope="all">
+              Tümü
+            </button>
+          </div>
+        </div>
+        <div id="video-subcaption" class="video-subcaption">Son 48 saat</div>
+        <div id="video-list" class="pane-scroll video-list">
+          <div class="empty-state">Videolar yükleniyor...</div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
