@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T02:15:39.174190+03:00",
-  "generated_at_display": "20.12.2026 02:15",
-  "previous_generated_at": "2026-12-20T01:49:03.236430+03:00",
-  "previous_generated_at_display": "20.12.2026 01:49",
+  "generated_at": "2026-12-20T02:39:05.690567+03:00",
+  "generated_at_display": "20.12.2026 02:39",
+  "previous_generated_at": "2026-12-20T02:15:39.174190+03:00",
+  "previous_generated_at_display": "20.12.2026 02:15",
   "categories": [
     {
       "key": "mobile_gaming",
@@ -390,7 +390,7 @@
           "time_display": "01:55",
           "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is...",
           "featured": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
@@ -401,7 +401,7 @@
           "time_display": "01:50",
           "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
@@ -470,17 +470,6 @@
           "is_new": false
         },
         {
-          "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-          "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-          "source": "PC Gamer",
-          "priority": 1,
-          "published_at": "2026-12-19T21:00:00+03:00",
-          "time_display": "19.12 21:00",
-          "summary": "60 Famas Per Second.",
-          "featured": false,
-          "is_new": false
-        },
-        {
           "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
           "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
           "source": "PC Gamer",
@@ -488,6 +477,17 @@
           "published_at": "2026-12-19T21:00:00+03:00",
           "time_display": "19.12 21:00",
           "summary": "Get clapped, Clocky.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+          "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+          "source": "PC Gamer",
+          "priority": 1,
+          "published_at": "2026-12-19T21:00:00+03:00",
+          "time_display": "19.12 21:00",
+          "summary": "60 Famas Per Second.",
           "featured": false,
           "is_new": false
         },
@@ -1504,16 +1504,6 @@
           "time_display": "18.12 18:30",
           "is_within_48h": true,
           "is_new": false
-        },
-        {
-          "title": "Ai has gone too far this time…",
-          "url": "https://www.youtube.com/shorts/8aDW-BJerdg",
-          "channel": "Linus Tech Tips",
-          "thumbnail": "https://i1.ytimg.com/vi/8aDW-BJerdg/hqdefault.jpg",
-          "published_at": "2026-12-18T02:36:22+03:00",
-          "time_display": "18.12 02:36",
-          "is_within_48h": true,
-          "is_new": false
         }
       ],
       "videos_mode": "48h"
@@ -2309,8 +2299,8 @@
           "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-20-aralik-2026-1756342",
           "source": "NTV",
           "priority": 1,
-          "published_at": "2026-12-20T02:00:00+03:00",
-          "time_display": "02:00",
+          "published_at": "2026-12-20T02:30:00+03:00",
+          "time_display": "02:30",
           "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 20 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne...",
           "featured": true,
           "is_new": true
@@ -3391,19 +3381,6 @@
       "is_new": false,
       "categories": [
         "world"
-      ]
-    },
-    {
-      "title": "Ai has gone too far this time…",
-      "url": "https://www.youtube.com/shorts/8aDW-BJerdg",
-      "channel": "Linus Tech Tips",
-      "thumbnail": "https://i1.ytimg.com/vi/8aDW-BJerdg/hqdefault.jpg",
-      "published_at": "2026-12-18T02:36:22+03:00",
-      "time_display": "18.12 02:36",
-      "is_within_48h": true,
-      "is_new": false,
-      "categories": [
-        "tech"
       ]
     }
   ]
