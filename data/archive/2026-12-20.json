@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T02:39:05.690567+03:00",
-  "generated_at_display": "20.12.2026 02:39",
-  "previous_generated_at": "2026-12-20T02:15:39.174190+03:00",
-  "previous_generated_at_display": "20.12.2026 02:15",
+  "generated_at": "2026-12-20T03:06:19.263398+03:00",
+  "generated_at_display": "20.12.2026 03:06",
+  "previous_generated_at": "2026-12-20T02:39:05.690567+03:00",
+  "previous_generated_at_display": "20.12.2026 02:39",
   "categories": [
     {
       "key": "mobile_gaming",
@@ -10,7 +10,6 @@
       "icon": "mobile",
       "sources": [
         "PocketGamer.biz",
-        "Mobidictum",
         "MobileGamer.biz"
       ],
       "items": [
@@ -158,17 +157,6 @@
           "is_new": false
         },
         {
-          "title": "Steam crime games in GTA VI’s year: Schedule I takes over 70% of revenue",
-          "url": "https://mobidictum.com/steam-crime-games-gta-vi-schedule-i/",
-          "source": "Mobidictum",
-          "priority": 1,
-          "published_at": "2026-12-17T16:00:00+03:00",
-          "time_display": "17.12 16:00",
-          "summary": "AppMagic data on 55 crime games released on Steam in 2025-2026 shows Schedule I far ahead, while ROB RUN and co-op titles grew as GTA VI skipped PC. Grand Theft Auto VI has made a huge start on consoles. Sensor Tower’s VGI estimates...",
-          "featured": false,
-          "is_new": false
-        },
-        {
           "title": "On the podcast: EA-Savvy superteam forms, what the Clash creators did next, Scopely’s new investment, Stillfront’s sell-off, more",
           "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
           "source": "MobileGamer.biz",
@@ -176,28 +164,6 @@
           "published_at": "2026-12-17T14:00:00+03:00",
           "time_display": "17.12 14:00",
           "summary": "This week’s inside view of the mobile game business.",
-          "featured": false,
-          "is_new": false
-        },
-        {
-          "title": "Bus puzzles inherit Parking Jam’s trend as Bus Traffic Fever! earns $7M in October",
-          "url": "https://mobidictum.com/parking-jam-bus-traffic-fever-7m-october/",
-          "source": "Mobidictum",
-          "priority": 1,
-          "published_at": "2026-12-17T13:59:19+03:00",
-          "time_display": "17.12 13:59",
-          "summary": "AppMagic data shows bus-themed puzzles now drive the parking jam trend, with Bus Traffic Fever! and Bus Fever Party! taking different monetization routes. The parking puzzle genre that Popcore’s Parking Jam 3D popularized in 2021 is still...",
-          "featured": false,
-          "is_new": false
-        },
-        {
-          "title": "G2A.com partners with PingPlayers to offer seamless game server hosting to 35 million users",
-          "url": "https://mobidictum.com/g2a-pingplayers-seamless-game-server-hosting/",
-          "source": "Mobidictum",
-          "priority": 1,
-          "published_at": "2026-12-17T13:17:31+03:00",
-          "time_display": "17.12 13:17",
-          "summary": "G2A.COM has announced an exclusive partnership with game server hosting provider PingPlayers, enabling gamers to purchase both games and multiplayer servers directly at checkout. The partnership marks the introduction of game server...",
           "featured": false,
           "is_new": false
         },
@@ -220,28 +186,6 @@
           "published_at": "2026-12-16T16:34:41+03:00",
           "time_display": "16.12 16:34",
           "summary": "The adtech giant is expanding its footprint in consumer advertising, particularly in the EU, with the proposed acquisition.",
-          "featured": false,
-          "is_new": false
-        },
-        {
-          "title": "Huawei Brings Global Event to Istanbul as AVOW Named Top Advertising Partner",
-          "url": "https://mobidictum.com/avow-huawei-appgallery-top-advertising-partner/",
-          "source": "Mobidictum",
-          "priority": 1,
-          "published_at": "2026-12-16T12:10:32+03:00",
-          "time_display": "16.12 12:10",
-          "summary": "Huawei recently brought its global product launch to Istanbul for the first time, unveiling eight new devices under the tagline “Widen the Wow”, including the HUAWEI Pura X Max foldable and the HUAWEI WATCH Air. That evening, at the...",
-          "featured": false,
-          "is_new": false
-        },
-        {
-          "title": "AVOW named UMIADS Global Agency Partner of the Year: Xiaomi gaming reach in Türkiye",
-          "url": "https://mobidictum.com/avow-umiads-global-agency-partner-year/",
-          "source": "Mobidictum",
-          "priority": 1,
-          "published_at": "2026-12-14T12:23:35+03:00",
-          "time_display": "14.12 12:23",
-          "summary": "AVOW has been named UMIADS Global Agency Partner of the Year. The recognition highlights its Xiaomi partnership and the role of mobile OEM advertising in reaching gaming audiences in Türkiye.",
           "featured": false,
           "is_new": false
         }
@@ -377,8 +321,7 @@
       "sources": [
         "PC Gamer",
         "Rock Paper Shotgun",
-        "Merlin'in Kazanı",
-        "Mobidictum"
+        "Merlin'in Kazanı"
       ],
       "items": [
         {
@@ -899,17 +842,6 @@
           "is_new": false
         },
         {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "source": "TechCrunch AI",
-          "priority": 1,
-          "published_at": "2026-12-19T02:43:27+03:00",
-          "time_display": "19.12 02:43",
-          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-          "featured": false,
-          "is_new": false
-        },
-        {
           "title": "The year AI got better, and the backlash got worse",
           "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
           "source": "The Verge AI",
@@ -939,6 +871,17 @@
           "published_at": "2026-12-19T16:00:00+03:00",
           "time_display": "19.12 16:00",
           "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "source": "TechCrunch AI",
+          "priority": 1,
+          "published_at": "2026-12-19T02:43:27+03:00",
+          "time_display": "19.12 02:43",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
           "featured": false,
           "is_new": false
         },
@@ -1095,28 +1038,6 @@
           "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
           "featured": false,
           "is_new": false
-        },
-        {
-          "title": "Market beyond your means",
-          "url": "https://openai.com/index/market-beyond-your-means",
-          "source": "OpenAI News",
-          "priority": 1,
-          "published_at": "2026-12-18T03:00:00+03:00",
-          "time_display": "18.12 03:00",
-          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-          "featured": false,
-          "is_new": false
-        },
-        {
-          "title": "From better models to faster inference with Etched",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "source": "OpenAI News",
-          "priority": 1,
-          "published_at": "2026-12-18T03:00:00+03:00",
-          "time_display": "18.12 03:00",
-          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-          "featured": false,
-          "is_new": false
         }
       ],
       "videos": [
@@ -1243,17 +1164,6 @@
           "is_new": false
         },
         {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "source": "TechCrunch",
-          "priority": 1,
-          "published_at": "2026-12-19T02:43:27+03:00",
-          "time_display": "19.12 02:43",
-          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-          "featured": false,
-          "is_new": false
-        },
-        {
           "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
           "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
           "source": "The Verge",
@@ -1327,6 +1237,17 @@
           "published_at": "2026-12-19T02:47:42+03:00",
           "time_display": "19.12 02:47",
           "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "source": "TechCrunch",
+          "priority": 1,
+          "published_at": "2026-12-19T02:43:27+03:00",
+          "time_display": "19.12 02:43",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
           "featured": false,
           "is_new": false
         },
@@ -2289,9 +2210,7 @@
       "icon": "newspaper",
       "sources": [
         "Anadolu Ajansı",
-        "NTV",
-        "Medyascope",
-        "Diken"
+        "NTV"
       ],
       "items": [
         {
@@ -2299,10 +2218,21 @@
           "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-20-aralik-2026-1756342",
           "source": "NTV",
           "priority": 1,
-          "published_at": "2026-12-20T02:30:00+03:00",
-          "time_display": "02:30",
+          "published_at": "2026-12-20T03:00:00+03:00",
+          "time_display": "03:00",
           "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 20 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne...",
           "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "published_at": "2026-12-20T02:52:34+03:00",
+          "time_display": "02:52",
+          "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+          "featured": false,
           "is_new": true
         },
         {
@@ -2612,20 +2542,29 @@
           "summary": "TRT Belgesel Kanal Koordinatörü Nurullah Dinçer, TRT Belgesel'in varoluş amacına değinerek, \"Bizim de bir hikaye anlatıcılığımız var. Bizim de kendi anlatmamız gereken hikayeler var ve biz bunu yeni yöntemle anlatabiliriz.\" dedi.",
           "featured": false,
           "is_new": false
-        },
-        {
-          "title": "Suriye, 4 barış gücü askerinin öldürülmesine dair BM liderliğinde uluslararası bağımsız soruşturma talep etti",
-          "url": "https://www.aa.com.tr/tr/dunya/suriye-4-baris-gucu-askerinin-oldurulmesine-dair-bm-liderliginde-uluslararasi-bagimsiz-sorusturma-talep-etti/4164660",
-          "source": "Anadolu Ajansı",
-          "priority": 1,
-          "published_at": "2026-12-19T17:28:17+03:00",
-          "time_display": "19.12 17:28",
-          "summary": "Suriye Dışişleri Bakanı Esad Hasan Şeybani, İsrail’in saldırısında barış gücünden 4 askerin öldürülmesi konusunda Birleşmiş Milletler (BM) liderliğinde bağımsız bir soruşturma açılması çağrısında bulundu.",
-          "featured": false,
-          "is_new": false
         }
       ],
       "videos": [
+        {
+          "title": "PİŞT UYUDUN MU? :) #1 (GECE DERTLEŞMESİ)",
+          "url": "https://www.youtube.com/watch?v=z9zPE5xrgZI",
+          "channel": "Neo & Toprak",
+          "thumbnail": "https://i3.ytimg.com/vi/z9zPE5xrgZI/hqdefault.jpg",
+          "published_at": "2026-12-20T03:02:49+03:00",
+          "time_display": "03:02",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "PİŞT UYUDUN MU? :) #1 (GECE DERTLEŞMESİ)",
+          "url": "https://www.youtube.com/watch?v=uq92i8CjkzM",
+          "channel": "Neo & Toprak",
+          "thumbnail": "https://i2.ytimg.com/vi/uq92i8CjkzM/hqdefault.jpg",
+          "published_at": "2026-12-20T02:58:32+03:00",
+          "time_display": "02:58",
+          "is_within_48h": true,
+          "is_new": true
+        },
         {
           "title": "Son Dakika: Van'da 5,7 Büyüklüğünde Deprem! | NTV",
           "url": "https://www.youtube.com/watch?v=BsCkeCMNon0",
@@ -2755,32 +2694,38 @@
           "time_display": "18.12 23:58",
           "is_within_48h": true,
           "is_new": false
-        },
-        {
-          "title": "'Made in Europe' Türkiye'nin otomotiv sektörünü nasıl etkileyecek?",
-          "url": "https://www.youtube.com/shorts/vgwMq_lVH0k",
-          "channel": "BBC News Türkçe",
-          "thumbnail": "https://i3.ytimg.com/vi/vgwMq_lVH0k/hqdefault.jpg",
-          "published_at": "2026-12-18T20:00:22+03:00",
-          "time_display": "18.12 20:00",
-          "is_within_48h": true,
-          "is_new": false
-        },
-        {
-          "title": "Sırbistan'daki patlama kaza mı sabotaj mı?",
-          "url": "https://www.youtube.com/watch?v=D6Mdc4ergRk",
-          "channel": "BBC News Türkçe",
-          "thumbnail": "https://i1.ytimg.com/vi/D6Mdc4ergRk/hqdefault.jpg",
-          "published_at": "2026-12-18T18:00:29+03:00",
-          "time_display": "18.12 18:00",
-          "is_within_48h": true,
-          "is_new": false
         }
       ],
       "videos_mode": "48h"
     }
   ],
   "videos": [
+    {
+      "title": "PİŞT UYUDUN MU? :) #1 (GECE DERTLEŞMESİ)",
+      "url": "https://www.youtube.com/watch?v=z9zPE5xrgZI",
+      "channel": "Neo & Toprak",
+      "thumbnail": "https://i3.ytimg.com/vi/z9zPE5xrgZI/hqdefault.jpg",
+      "published_at": "2026-12-20T03:02:49+03:00",
+      "time_display": "03:02",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "PİŞT UYUDUN MU? :) #1 (GECE DERTLEŞMESİ)",
+      "url": "https://www.youtube.com/watch?v=uq92i8CjkzM",
+      "channel": "Neo & Toprak",
+      "thumbnail": "https://i2.ytimg.com/vi/uq92i8CjkzM/hqdefault.jpg",
+      "published_at": "2026-12-20T02:58:32+03:00",
+      "time_display": "02:58",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
     {
       "title": "Son Dakika: Van'da 5,7 Büyüklüğünde Deprem! | NTV",
       "url": "https://www.youtube.com/watch?v=BsCkeCMNon0",
@@ -3273,8 +3218,7 @@
       "is_within_48h": true,
       "is_new": false,
       "categories": [
-        "world",
-        "turkey"
+        "world"
       ]
     },
     {
@@ -3327,8 +3271,7 @@
       "is_within_48h": true,
       "is_new": false,
       "categories": [
-        "world",
-        "turkey"
+        "world"
       ]
     },
     {
