@@ -2,8 +2,8 @@ name: Daily Gazette Update
 
 on:
   schedule:
-    # Her sabah Turkiye saatiyle 07:30 (UTC 04:30) otomatik calisir
-    - cron: "30 4 * * *"
+    # Her gun Turkiye saatiyle 07:17 ve 19:17 (UTC 04:17 ve 16:17) otomatik calisir
+    - cron: "17 4,16 * * *"
   push:
     branches:
       - main
