@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T03:06:19.263398+03:00",
-  "generated_at_display": "20.12.2026 03:06",
-  "previous_generated_at": "2026-12-20T02:39:05.690567+03:00",
-  "previous_generated_at_display": "20.12.2026 02:39",
+  "generated_at": "2026-12-20T03:22:03.175552+03:00",
+  "generated_at_display": "20.12.2026 03:22",
+  "previous_generated_at": "2026-12-20T03:06:19.263398+03:00",
+  "previous_generated_at_display": "20.12.2026 03:06",
   "categories": [
     {
       "key": "mobile_gaming",
@@ -10,6 +10,7 @@
       "icon": "mobile",
       "sources": [
         "PocketGamer.biz",
+        "Mobidictum",
         "MobileGamer.biz"
       ],
       "items": [
@@ -157,6 +158,17 @@
           "is_new": false
         },
         {
+          "title": "Steam crime games in GTA VI’s year: Schedule I takes over 70% of revenue",
+          "url": "https://mobidictum.com/steam-crime-games-gta-vi-schedule-i/",
+          "source": "Mobidictum",
+          "priority": 1,
+          "published_at": "2026-12-17T16:00:00+03:00",
+          "time_display": "17.12 16:00",
+          "summary": "AppMagic data on 55 crime games released on Steam in 2025-2026 shows Schedule I far ahead, while ROB RUN and co-op titles grew as GTA VI skipped PC. Grand Theft Auto VI has made a huge start on consoles. Sensor Tower’s VGI estimates...",
+          "featured": false,
+          "is_new": false
+        },
+        {
           "title": "On the podcast: EA-Savvy superteam forms, what the Clash creators did next, Scopely’s new investment, Stillfront’s sell-off, more",
           "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
           "source": "MobileGamer.biz",
@@ -164,6 +176,28 @@
           "published_at": "2026-12-17T14:00:00+03:00",
           "time_display": "17.12 14:00",
           "summary": "This week’s inside view of the mobile game business.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Bus puzzles inherit Parking Jam’s trend as Bus Traffic Fever! earns $7M in October",
+          "url": "https://mobidictum.com/parking-jam-bus-traffic-fever-7m-october/",
+          "source": "Mobidictum",
+          "priority": 1,
+          "published_at": "2026-12-17T13:59:19+03:00",
+          "time_display": "17.12 13:59",
+          "summary": "AppMagic data shows bus-themed puzzles now drive the parking jam trend, with Bus Traffic Fever! and Bus Fever Party! taking different monetization routes. The parking puzzle genre that Popcore’s Parking Jam 3D popularized in 2021 is still...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "G2A.com partners with PingPlayers to offer seamless game server hosting to 35 million users",
+          "url": "https://mobidictum.com/g2a-pingplayers-seamless-game-server-hosting/",
+          "source": "Mobidictum",
+          "priority": 1,
+          "published_at": "2026-12-17T13:17:31+03:00",
+          "time_display": "17.12 13:17",
+          "summary": "G2A.COM has announced an exclusive partnership with game server hosting provider PingPlayers, enabling gamers to purchase both games and multiplayer servers directly at checkout. The partnership marks the introduction of game server...",
           "featured": false,
           "is_new": false
         },
@@ -186,6 +220,28 @@
           "published_at": "2026-12-16T16:34:41+03:00",
           "time_display": "16.12 16:34",
           "summary": "The adtech giant is expanding its footprint in consumer advertising, particularly in the EU, with the proposed acquisition.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Huawei Brings Global Event to Istanbul as AVOW Named Top Advertising Partner",
+          "url": "https://mobidictum.com/avow-huawei-appgallery-top-advertising-partner/",
+          "source": "Mobidictum",
+          "priority": 1,
+          "published_at": "2026-12-16T12:10:32+03:00",
+          "time_display": "16.12 12:10",
+          "summary": "Huawei recently brought its global product launch to Istanbul for the first time, unveiling eight new devices under the tagline “Widen the Wow”, including the HUAWEI Pura X Max foldable and the HUAWEI WATCH Air. That evening, at the...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "AVOW named UMIADS Global Agency Partner of the Year: Xiaomi gaming reach in Türkiye",
+          "url": "https://mobidictum.com/avow-umiads-global-agency-partner-year/",
+          "source": "Mobidictum",
+          "priority": 1,
+          "published_at": "2026-12-14T12:23:35+03:00",
+          "time_display": "14.12 12:23",
+          "summary": "AVOW has been named UMIADS Global Agency Partner of the Year. The recognition highlights its Xiaomi partnership and the role of mobile OEM advertising in reaching gaming audiences in Türkiye.",
           "featured": false,
           "is_new": false
         }
@@ -321,9 +377,21 @@
       "sources": [
         "PC Gamer",
         "Rock Paper Shotgun",
-        "Merlin'in Kazanı"
+        "Merlin'in Kazanı",
+        "Mobidictum"
       ],
       "items": [
+        {
+          "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+          "source": "PC Gamer",
+          "priority": 1,
+          "published_at": "2026-12-20T03:19:38+03:00",
+          "time_display": "03:19",
+          "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+          "featured": true,
+          "is_new": true
+        },
         {
           "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
           "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
@@ -332,7 +400,7 @@
           "published_at": "2026-12-20T01:55:00+03:00",
           "time_display": "01:55",
           "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is...",
-          "featured": true,
+          "featured": false,
           "is_new": false
         },
         {
@@ -413,13 +481,13 @@
           "is_new": false
         },
         {
-          "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+          "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+          "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
           "source": "PC Gamer",
           "priority": 1,
           "published_at": "2026-12-19T21:00:00+03:00",
           "time_display": "19.12 21:00",
-          "summary": "Get clapped, Clocky.",
+          "summary": "A tale of two Dwangos.",
           "featured": false,
           "is_new": false
         },
@@ -435,13 +503,13 @@
           "is_new": false
         },
         {
-          "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-          "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+          "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
           "source": "PC Gamer",
           "priority": 1,
           "published_at": "2026-12-19T21:00:00+03:00",
           "time_display": "19.12 21:00",
-          "summary": "A tale of two Dwangos.",
+          "summary": "Get clapped, Clocky.",
           "featured": false,
           "is_new": false
         },
@@ -541,17 +609,6 @@
           "published_at": "2026-12-19T11:00:00+03:00",
           "time_display": "19.12 11:00",
           "summary": "Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend...",
-          "featured": false,
-          "is_new": false
-        },
-        {
-          "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-          "source": "PC Gamer",
-          "priority": 1,
-          "published_at": "2026-12-19T03:11:02+03:00",
-          "time_display": "19.12 03:11",
-          "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
           "featured": false,
           "is_new": false
         },
@@ -1042,12 +1099,42 @@
       ],
       "videos": [
         {
+          "title": "Bana 1 Saat Ver, Claude Code’u Sıfırdan Öğreteyim",
+          "url": "https://www.youtube.com/watch?v=KkaseXTgZvg",
+          "channel": "Avenox",
+          "thumbnail": "https://i4.ytimg.com/vi/KkaseXTgZvg/hqdefault.jpg",
+          "published_at": "2026-12-19T16:48:05+03:00",
+          "time_display": "19.12 16:48",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "OpenAI Bu Adama Sınırsız Token Mı Verdi? (xQc)",
+          "url": "https://www.youtube.com/watch?v=zz96-1rrq3Y",
+          "channel": "Maymun Aklı",
+          "thumbnail": "https://i3.ytimg.com/vi/zz96-1rrq3Y/hqdefault.jpg",
+          "published_at": "2026-12-19T13:15:06+03:00",
+          "time_display": "19.12 13:15",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
           "title": "Computers have 11 years left to learn how to count...",
           "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
           "channel": "Fireship",
           "thumbnail": "https://i2.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
           "published_at": "2026-12-18T20:06:49+03:00",
           "time_display": "18.12 20:06",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Yapay Zekaya Sahte Bir Dünya Kurdum ve Onu Bozdum - PART 2",
+          "url": "https://www.youtube.com/watch?v=gDtefnfPbCc",
+          "channel": "Maymun Aklı",
+          "thumbnail": "https://i4.ytimg.com/vi/gDtefnfPbCc/hqdefault.jpg",
+          "published_at": "2026-12-18T14:45:11+03:00",
+          "time_display": "18.12 14:45",
           "is_within_48h": true,
           "is_new": false
         }
@@ -2210,7 +2297,9 @@
       "icon": "newspaper",
       "sources": [
         "Anadolu Ajansı",
-        "NTV"
+        "NTV",
+        "Medyascope",
+        "Diken"
       ],
       "items": [
         {
@@ -2222,7 +2311,7 @@
           "time_display": "03:00",
           "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 20 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne...",
           "featured": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
@@ -2233,7 +2322,7 @@
           "time_display": "02:52",
           "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Akdeniz'de 4 büyüklüğünde deprem",
@@ -2553,7 +2642,7 @@
           "published_at": "2026-12-20T03:02:49+03:00",
           "time_display": "03:02",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "PİŞT UYUDUN MU? :) #1 (GECE DERTLEŞMESİ)",
@@ -2563,7 +2652,7 @@
           "published_at": "2026-12-20T02:58:32+03:00",
           "time_display": "02:58",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Son Dakika: Van'da 5,7 Büyüklüğünde Deprem! | NTV",
@@ -2708,7 +2797,7 @@
       "published_at": "2026-12-20T03:02:49+03:00",
       "time_display": "03:02",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2721,7 +2810,7 @@
       "published_at": "2026-12-20T02:58:32+03:00",
       "time_display": "02:58",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2914,6 +3003,19 @@
       ]
     },
     {
+      "title": "Bana 1 Saat Ver, Claude Code’u Sıfırdan Öğreteyim",
+      "url": "https://www.youtube.com/watch?v=KkaseXTgZvg",
+      "channel": "Avenox",
+      "thumbnail": "https://i4.ytimg.com/vi/KkaseXTgZvg/hqdefault.jpg",
+      "published_at": "2026-12-19T16:48:05+03:00",
+      "time_display": "19.12 16:48",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
       "title": "Ölüm Tehditlerine Boyun Eğmeyen Türk Avukat Almanya Cumhurbaşkanlığına Aday Oldu! | NTV",
       "url": "https://www.youtube.com/watch?v=2CILZ_CjzcI",
       "channel": "NTV",
@@ -2991,6 +3093,19 @@
       "is_new": false,
       "categories": [
         "turkey"
+      ]
+    },
+    {
+      "title": "OpenAI Bu Adama Sınırsız Token Mı Verdi? (xQc)",
+      "url": "https://www.youtube.com/watch?v=zz96-1rrq3Y",
+      "channel": "Maymun Aklı",
+      "thumbnail": "https://i3.ytimg.com/vi/zz96-1rrq3Y/hqdefault.jpg",
+      "published_at": "2026-12-19T13:15:06+03:00",
+      "time_display": "19.12 13:15",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
       ]
     },
     {
@@ -3311,6 +3426,19 @@
       "is_new": false,
       "categories": [
         "world"
+      ]
+    },
+    {
+      "title": "Yapay Zekaya Sahte Bir Dünya Kurdum ve Onu Bozdum - PART 2",
+      "url": "https://www.youtube.com/watch?v=gDtefnfPbCc",
+      "channel": "Maymun Aklı",
+      "thumbnail": "https://i4.ytimg.com/vi/gDtefnfPbCc/hqdefault.jpg",
+      "published_at": "2026-12-18T14:45:11+03:00",
+      "time_display": "18.12 14:45",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
       ]
     },
     {
