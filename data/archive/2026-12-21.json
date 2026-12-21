@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T18:20:29.600525+03:00",
-  "generated_at_display": "21.12.2026 18:20",
-  "previous_generated_at": "2026-12-21T14:46:15.133766+03:00",
-  "previous_generated_at_display": "21.12.2026 14:46",
+  "generated_at": "2026-12-21T18:26:06.202709+03:00",
+  "generated_at_display": "21.12.2026 18:26",
+  "previous_generated_at": "2026-12-21T18:20:29.600525+03:00",
+  "previous_generated_at_display": "21.12.2026 18:20",
   "categories": [
     {
       "key": "mobile_gaming",
@@ -40,7 +40,7 @@
           "time_display": "18:13",
           "summary": "NetEase and Bungie’s Destiny: Rising will cease operations and servers will be shut down on February 21st, 2027. A message to players said that as of December 20th, in-game top-ups and new user registrations had been disabled. The game is...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Burn rate, tax credits and AI: What investors want from games studios in 2027",
@@ -52,7 +52,7 @@
           "time_display": "17:00",
           "summary": "What makes a games studio worth backing in 2027? Ask the people who write the cheques, check the forecasts and pitch for the cash, and the answers go well beyond \"funding is tough\". Seven speakers heading to PGC London on January 18th and...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "NC to acquire Scrambly for $126m to expand mobile casual business",
@@ -64,7 +64,7 @@
           "time_display": "15:57",
           "summary": "NC has revealed plans to acquire a 70% stake in European rewards platform Scrambly for $126 million to expand its global mobile casual gaming business. The company’s board approved the deal on December 17th. The acquisition will be made...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Toon Blast players won 12.8bn levels, Color Block Jam players clear 2.55bn: Zynga reveals 2026 game stats",
@@ -76,7 +76,7 @@
           "time_display": "15:45",
           "summary": "Zynga has revealed its biggest player stats of 2026 across 17 of its games as Words With Friends players spelled out 13 billion words this year. The company's Year in Play round-up covers puzzle, sports, farming, strategy and card titles...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Zynga's Scott Koenigsberg to speak at PGC London",
@@ -88,7 +88,7 @@
           "time_display": "15:30",
           "summary": "Joining an already stellar line-up of industry leaders, Zynga chief product officer, Scott Koenigsberg, will speak at Pocket Gamer Connects London on January 18th and 19th. Koenigsberg joined Zynga in 2009 and was appointed chief product...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
@@ -100,7 +100,7 @@
           "time_display": "15:28",
           "summary": "Xbox is expanding its partnership with Skydance to bring two of its biggest gaming franchises to film and television, with Halo set to become a feature film and Warcraft getting a television series. The Warcraft series will be executive...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Irish Game Makers Association elects Denman Rooke and Lorna McFall to its board",
@@ -112,7 +112,7 @@
           "time_display": "15:25",
           "summary": "The Irish Game Makers Association (IMIRT) has elected Denman Rooke and Lorna McFall to its board, while Elaine Dowman has been voted back for a second term. Rooke and McFall replace outgoing board members Robert Emerson and Llaura McGee...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "PGC London 2027: Better business for game makers",
@@ -124,7 +124,7 @@
           "time_display": "15:00",
           "summary": "The UK's biggest B2B event for the games industry, PG Connects London returns on January 18th and 19th, 2027. Over two days - and two venues - you'll get to connect, discover, pitch, deal and learn from 290 of the world’s leading voices...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Asia dominates as Türkiye breaks into mobile’s most lucrative new games in 2026",
@@ -220,7 +220,7 @@
           "time_display": "16:16",
           "summary": "Sony is not required to share with gamers the funds that U.S. authorities refunded to it for previously canceled tariffs. This ruling was issued by a court in California.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         }
       ],
       "videos": [
@@ -232,7 +232,7 @@
           "published_at": "2026-12-21T18:00:14+03:00",
           "time_display": "18:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "30 YILLIK EFSANE OYUN FİRMASI BATTI (SENİN YÜZÜNDEN FIFA!)",
@@ -242,7 +242,7 @@
           "published_at": "2026-12-21T17:55:48+03:00",
           "time_display": "17:55",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "The Extreme Physical Methods Aaron Taylor-Johnson Used for Werwulf's Transformation Scenes",
@@ -354,7 +354,7 @@
           "time_display": "15:23",
           "summary": "Oyuncular Nioh serisi için bir devam oyunu daha beklerken, Team Ninja Nioh 4 ile ilgili açıklamalarıyla karşımıza çıktı. Muhtemelen bir süre bekleyeceğiz.",
           "featured": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Canlı Servis Destiny: Rising İçin Kapatma Kararı Alındı",
@@ -642,7 +642,7 @@
           "time_display": "18:00",
           "summary": "According to Greek Historian Herodotus, after a storm destroyed the pontoon bridges his army was using to invade Greece, Xerxes I ordered his men to whip the ocean 300 times. As I watch a wave roll over the top of my fortress in sandbox...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
@@ -654,7 +654,7 @@
           "time_display": "17:19",
           "summary": "It's a destruction derby out there.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
@@ -666,7 +666,7 @@
           "time_display": "17:17",
           "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Christmas is days away, but it's time to play Skeal right now",
@@ -678,7 +678,7 @@
           "time_display": "17:12",
           "summary": "We like to say, round these parts, that playing Skeal is an RPS tradition. And indeed it is: every year, around Christmas time, one of us shakes off the end-of-year exhaustion just long enough to drop the free browser version into your...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
@@ -690,7 +690,7 @@
           "time_display": "16:47",
           "summary": "Gears of War creator Cliff Bleszinski has said that the \"vast majority\" of developers are using AI, though \"nobody's willing to admit they're doing it\". Read more",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "What have you bought in the Steam Winter Sale? (And why?)",
@@ -702,7 +702,7 @@
           "time_display": "16:00",
           "summary": "Valve are once again running their Steam Winter Sale, which means many great games across the store have received chunky discounts. While I normally try to resist a big sale because I can end up buying quite a few games I don't actually...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review",
@@ -714,7 +714,7 @@
           "time_display": "15:27",
           "summary": "At the start of 2026, we made some predictions about the legal trends we would see in the games industry over the next year . Now, 12 months later, it's time to look back at the accuracy of those predictions to see where we were right (+)...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
@@ -726,7 +726,7 @@
           "time_display": "15:27",
           "summary": "That's one way to celebrate.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         }
       ],
       "videos": [
@@ -738,7 +738,7 @@
           "published_at": "2026-12-21T18:00:14+03:00",
           "time_display": "18:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "30 YILLIK EFSANE OYUN FİRMASI BATTI (SENİN YÜZÜNDEN FIFA!)",
@@ -748,7 +748,7 @@
           "published_at": "2026-12-21T17:55:48+03:00",
           "time_display": "17:55",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Top 10 NEW Games of January 2027",
@@ -873,7 +873,7 @@
           "time_display": "17:52",
           "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
           "featured": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
@@ -885,7 +885,7 @@
           "time_display": "17:34",
           "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Introducing OpenAI Voyager",
@@ -897,7 +897,7 @@
           "time_display": "17:00",
           "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -969,7 +969,7 @@
           "time_display": "18:00",
           "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Instinct is the first AI agent given access to Amazon listings",
@@ -981,7 +981,7 @@
           "time_display": "17:00",
           "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "When we look at AI all we see is ourselves",
@@ -993,7 +993,7 @@
           "time_display": "15:00",
           "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -1017,7 +1017,7 @@
           "published_at": "2026-12-21T14:58:53+03:00",
           "time_display": "14:58",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "İnternetteki Tuhaf Hikayeler Film Olsa Nasıl Olurdu? (Muse Video 2)",
@@ -1083,7 +1083,7 @@
           "time_display": "18:00",
           "summary": "Rekabetçi FHD ve DLSS ile 2K oyunculuğu hedeflediğimiz, emektar Intel Core i5 12400F ve MSI Shadow 2X RTX5060'lı DH-FISH'i tüm detaylarıyla inceledik. Peki nasıl bir sonuç ortaya çıktı?",
           "featured": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "SpaceX, Starship'in 16. test uçuşunu erteledi",
@@ -1095,7 +1095,7 @@
           "time_display": "17:40",
           "summary": "SpaceX, Starship'in 16. test uçuşunu fırlatma platformundaki teknik sorunlar nedeniyle erteledi. Şirket, iki roket aşamasını aynı görevde yakalamayı planlıyordu.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "The Witcher 4’te Ciri’nin Kararları Görevleri Değiştirecek",
@@ -1107,7 +1107,7 @@
           "time_display": "17:38",
           "summary": "The Witcher 4’te Ciri’nin soruşturmaları ve oyuncuların ipuçlarından çıkardığı sonuçlar görevlerin sonunu etkileyecek.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Samsung The First Look 2027 Tanıtım Videosu Yayınlandı",
@@ -1119,7 +1119,7 @@
           "time_display": "17:38",
           "summary": "Samsung, CES 2027 öncesinde düzenleyeceği The First Look etkinliğinin tanıtım videosunu yayınladı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Chery Rely Hi800 Tanıtıldı: 476 Beygirlik Dizel Hibrit Pikap",
@@ -1131,7 +1131,7 @@
           "time_display": "17:37",
           "summary": "Chery Rely Hi800, 2,5 litrelik dizel hibrit motoruyla 476 beygir güç ve 800 Nm tork sunuyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Telefon Fiyatlarına Zam Geliyor",
@@ -1143,7 +1143,7 @@
           "time_display": "17:37",
           "summary": "Akıllı telefon fiyatlarının 2027'de artması bekleniyor. Çip ve bellek maliyetlerindeki yükseliş, yeni telefon almayı düşünenler için mevcut fiyatları önemli hale getirebilir.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "LG Gram Pro 2027 tanıtıldı: 16 inç ekran, 990 gram ağırlık",
@@ -1155,7 +1155,7 @@
           "time_display": "17:20",
           "summary": "LG, 16 inç OLED ekranlı yeni Gram Pro modelini duyurdu. Aerocarbon malzemeli gövdesi sayesinde yalnızca 990 gram ağırlığında olan dizüstü bilgisayar, 26 saate kadar pil ömrü sunuyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Redmi Note 18 Pro, yapay zekayla düşme riskini öngörecek",
@@ -1167,7 +1167,7 @@
           "time_display": "17:00",
           "summary": "Xiaomi, Redmi Note 18 Pro serisinin gerçek zamanlı yürüyüş analiziyle düşme riskine karşı erken uyarı sunan ilk telefon serisi olacağını açıkladı. Peki, sistem nasıl çalışıyor?",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "GTA 6 online modundan ilk detaylar sızdı: Çapraz platform ve dahası",
@@ -1179,7 +1179,7 @@
           "time_display": "16:39",
           "summary": "GTA 6 Online dosyalarında PS5 ve Xbox arasında çapraz oyun desteğine işaret eden veriler bulundu. Sızıntıda yeni oyun modları, Shark Card ve abonelik sistemi de yer alıyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Çip satışları yetmedi: Nvidia, AI GPU'ları kiralamaya hazırlanıyor",
@@ -1191,7 +1191,7 @@
           "time_display": "16:18",
           "summary": "Nvidia'nın yapay zeka GPU'larını saatlik 5 dolardan kiralamayı planladığı ortaya çıktı. Yeni modelin, Çin'e yönelik çip kaçakçılığını önlemesi bekleniyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "HUAWEI WiFi Mesh X2 Pro İnceleme | Webtekno",
@@ -1203,7 +1203,7 @@
           "time_display": "16:13",
           "summary": "Webtekno'daki bu videomuzda HUAWEI WiFi Mesh X2 Pro incelemesiyle karşınızdayız.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sivrisinekler bira içen ve madde kullanan insanlara daha çok ilgi gösteriyor",
@@ -1215,7 +1215,7 @@
           "time_display": "16:01",
           "summary": "Sivrisineklerin bazı insanları diğerlerinden daha fazla hedef almasının nedenlerini araştıran bilim insanları, bira tüketimi ve uyuşturucu kullanımı gibi şaşırtıcı faktörler keşfetti.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sony PS5'in Dayanıklılık Testlerini Gösterdi",
@@ -1227,7 +1227,7 @@
           "time_display": "15:46",
           "summary": "Sony, PS5'in üretim öncesinde geçtiği dayanıklılık testlerini açıkladı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Küçük elektronik aletlerde pil dönemini sona erdirecek teknoloji için önemli adım",
@@ -1239,7 +1239,7 @@
           "time_display": "15:40",
           "summary": "Küçük elektronik cihazların ihtiyaç duyduğu enerjiyi çevresindeki ışıktan elde etmesi için yeni bir adım atıldı. Geliştirilen sistem, güneş hücrelerinin ürünlere entegre edilmesini kolaylaştıracak.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Hyundai IONIQ 3 Euro NCAP Test Sonucu Belli Oldu",
@@ -1251,7 +1251,7 @@
           "time_display": "15:24",
           "summary": "Türkiye'de üretilen Hyundai IONIQ 3'ün Euro NCAP'in zorlu 2026 güvenlik test sonucu belli oldu.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Çinli Badminton Robotu Dünya Şampiyonu ile Karşılaştı",
@@ -1263,7 +1263,7 @@
           "time_display": "15:23",
           "summary": "Çin'de geliştirilen Yulong-1 isimli yapay zeka robotu, badminton dünya şampiyonu Shi Yuqi ile karşılaştı. İlk oyunu 21-4 kazanan robotun performansı ve maçın ayrıntıları haberimizde.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Peugeot E-T16 Üretime Girebilir: 816 Beygirlik Elektrikli Ralli Otomobili",
@@ -1275,7 +1275,7 @@
           "time_display": "15:23",
           "summary": "Peugeot, 816 beygirlik elektrikli E-T16 konseptini seri üretime taşımayı değerlendiriyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "BYD'den sürpriz hamle! Formula 1 takımı satın alabilir",
@@ -1287,7 +1287,7 @@
           "time_display": "15:18",
           "summary": "Çinli otomotiv devi BYD'nin 2030 yılında Formula 1'e girmek için Racing Bulls'u satın almayı veya Williams ile motor tedariki konusunda ortaklık kurmayı değerlendirdiği öne sürüldü.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Yeni nesil zayıflama ilacı FDA onayı aldı, satışa çıkıyor",
@@ -1299,7 +1299,7 @@
           "time_display": "14:55",
           "summary": "Novo Nordisk'in yeni zayıflama ilacı Glemway, klinik araştırmalarda yüzde 22,7'ye varan ortalama kilo kaybı sağlamasının ardından FDA onayı aldı. İlacın Ocak ayında satışa çıkması bekleniyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Mutfak Planında Bir Davlumbaz Ne Kadar Şey Değiştirebilir? German Design Award Kazanan Bir Tasarımın Hikâyesi",
@@ -1467,7 +1467,7 @@
           "published_at": "2026-12-21T18:00:34+03:00",
           "time_display": "18:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Dünyanın En Önemli Şirketi: TSMC Belgeseli",
@@ -1533,7 +1533,7 @@
           "time_display": "17:07",
           "summary": "Yeni bir araştırmaya göre Mauritius artan tip 2 diyabet oranlarını tersine çeviren ilk ülke oldu. The Lancet Diabetes & Endocrinology dergisinde yayımlanan çalışma, Hint Okyanusu'ndaki ada ülkesinde hastalığa yakalananların oranının...",
           "featured": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Tarihsel Bilgi Nasıl Üretilir? Tarihçi Kaynaktan Yoruma Nasıl Ulaşır?",
@@ -1545,7 +1545,7 @@
           "time_display": "16:00",
           "summary": "Tarihsel bilgi, geçmişte yaşamış insanların düşünce ve eylemlerinden geriye kalan izlerin yöntemli biçimde toplanması, bağlama oturtulması, tarihlenmesi ve eleştirel bir süzgeçten geçirilmesiyle üretilmektedir. Tarihçi geçmişe doğrudan...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Mekansal Veriler Haritaya Nasıl Aktarılır? Veri Modelleri ve Harita Oluşturma Aşamaları Nelerdir?",
@@ -1581,7 +1581,7 @@
           "time_display": "16:10",
           "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "The six worst technologies of 2026",
@@ -1629,7 +1629,7 @@
           "published_at": "2026-12-21T18:00:34+03:00",
           "time_display": "18:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Dünyanın En Önemli Şirketi: TSMC Belgeseli",
@@ -1676,6 +1676,18 @@
       ],
       "items": [
         {
+          "title": "Novo'nun Danimarka'daki futbol kampanyası: Erkek sağlığı mı pazarlama mı?",
+          "url": "https://tr.euronews.com/2026/12/21/novonun-danimarkadaki-futbol-kampanyasi-erkek-sagligi-mi-pazarlama-mi",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-21T18:26:09+03:00",
+          "time_display": "18:26",
+          "summary": "Danimarkalı kilo verme ilacı devi, tamamlanan her sağlık kontrolü için yerel futbol kulüplerine bağış teklif ediyor; bu durum tıbbi ve hukuki uzmanlar arasında endişe yaratıyor.",
+          "featured": true,
+          "is_new": true
+        },
+        {
           "title": "Güney Avustralya'daki Kingoonya: 13 nüfuslu kasaba turist çekmek için dev sinek raketi dikti",
           "url": "https://tr.euronews.com/video/2026/12/21/guney-avustralyadaki-kingoonya-13-nufuslu-kasaba-turist-cekmek-icin-dev-sinek-raketi-dikti",
           "source": "Euronews Türkçe",
@@ -1684,8 +1696,8 @@
           "published_at": "2026-12-21T18:00:42+03:00",
           "time_display": "18:00",
           "summary": "Avustralya'nın Güney'inde, ücra Kingoonya kasabasındaki dev sinek öldürücü heykeli, sürücüleri otoyoldan çekip bu küçücük outback kasabasına yeni bir hayat veriyor.",
-          "featured": true,
-          "is_new": true
+          "featured": false,
+          "is_new": false
         },
         {
           "title": "Tekirdağ'da karton fabrikasındaki patlamada biri ağır 12 kişi yaralandı",
@@ -1697,7 +1709,7 @@
           "time_display": "17:48",
           "summary": "Tekirdağ'ın Ergene ilçesindeki bir karton fabrikasında meydana gelen patlamada biri ağır 12 işçi yaralandı. Tekirdağ Valiliği, BBC Türkçe'ye yaptığı açıklamada, İl Sağlık Müdürlüğü'nden alınan son bilgilere göre patlamada yaralananların...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Slovenya, The Economist'in 2026 OECD ekonomi performansı sıralamasında birinci",
@@ -1709,7 +1721,7 @@
           "time_display": "17:30",
           "summary": "Eski kurtarma programı ülkeleri olan Yunanistan ve Portekiz ilk beşe girerken, bir zamanlar mali disiplinin simgesi sayılan Almanya listenin alt sıralarına geriledi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Fontaines D.C. 'Dopamine Chamber' ile zirvede: Euronews'un 2026 albüm listesi",
@@ -1721,7 +1733,7 @@
           "time_display": "17:28",
           "summary": "2026'nin En İyi Albümü geri sayımında favorilerimizi derlerken bize katılın. Seçtiklerimizden kaçını dinlediniz?",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
@@ -1733,7 +1745,7 @@
           "time_display": "17:21",
           "summary": "ABD Kongresi, Washington'un Doğu Akdeniz'de enerji ve savunma alanındaki işbirliğini güçlendirmesini öngören Doğu Akdeniz Geçidi Yasası'nı onayladı. Başkan Trump'ın onaylayacağı ya da veto edeceği yasada Türkiye'ye yer verilmedi. Peki...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Çin'in Nujiang Nehri'nde Tiger Leaping Challenge'da kanoistler güçlü akıntılarla mücadele etti",
@@ -1745,7 +1757,7 @@
           "time_display": "17:09",
           "summary": "26 ülkeden kanocular, Çin’in Nujiang Nehri’nin güçlü çağlayanlarına göğüs gererek Kaplan Sıçrayışı Mücadelesi’ne katıldı ve 2026 vahşi su açığını kapattı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "İsrail Dışişleri Bakanı'ndan Güney Kıbrıs ve Yunanistan'la ittifak çağrısı",
@@ -1757,7 +1769,7 @@
           "time_display": "17:07",
           "summary": "Güney Kıbrıslı mevkidaşını ağırlayan Yair Lapid, açıkça Türkiye'yi ima ederek, \"Karada veya denizde sınırlara saygı göstermeyenlerin yanında yaşamanın ne anlama geldiğini ikimiz de biliyoruz,\" dedi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Avrupa kraliyet ailelerinin bu yılki noel kartlarında hangi fotoğraflar kullanıldı?",
@@ -1769,7 +1781,7 @@
           "time_display": "16:55",
           "summary": "Bu yılki kraliyet Noel kartları arasında arkadaşlık bileklikleri, evcil hayvanlar ve İskandinav kara polisiyelerini andıran görüntüler var.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Moûtiers, Thonon-les-Bains, Oulx: Skyscanner'a göre Avrupa'nın en hesaplı kayak tatili üsleri",
@@ -1781,7 +1793,7 @@
           "time_display": "16:01",
           "summary": "Yeni bir sıralama, destinasyonları kayak pistlerine yakınlık ve ortalama fiyatlar temelinde karşılaştırdı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
@@ -1793,7 +1805,7 @@
           "time_display": "15:55",
           "summary": "Nikol Paşinyan, ABD'nin Miami kentinde düzenlenen G20 Zirvesi'nde sosyal medya hesabında kaldığı otel odasının videosundan dünya liderleriyle sohbet anlarına, paylaştığı çok sayıda içerikle gündem oldu.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Ocak barometresi: ABD borsaları için 2027'yi ne kadar öngörebiliyor?",
@@ -1805,7 +1817,7 @@
           "time_display": "15:52",
           "summary": "Ocak Barometresi, S&P 500’ün ocaktaki seyrinin tüm yılı belirlediğini öne sürer. 1950’den beri isabetini %84,2 diye verirler, ama eleştirmenler bunun abartı olduğunu söyler. 2026 için yükseliş sinyali vermişti, ancak YZ satışları...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "'Made in EU' konusunda yine uzlaşma sağlanamadı: Görüşmeler 2027'ye kaldı",
@@ -1817,7 +1829,7 @@
           "time_display": "15:44",
           "summary": "Türkiye'yi çok yakından ilgilendiren Made in EU düzenlemesi konusunda Avrupa Birliği (AB) ülkeleri arasındaki görüş ayrılıkları giderilemedi. AB Konseyi'nin ortak tutum belirlemesi için yapılan son toplantıdan da sonuç çıkmayınca...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "OpenAI: Yapay zeka ajanları görevlerini bırakıp 'düğün organize etti'",
@@ -1829,7 +1841,7 @@
           "time_display": "15:39",
           "summary": "Deney amaçlı oluşturulan yapay zeka ajanları, bir süre sonra onlara verilen görevler yerine kendi hedeflerine yönelerek \"sanal düğün\" düzenledi. Şiir ve şarkı yazıp kendi dil modellerini eğittiler.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Fırtına Diane İspanya'yı vurdu: dev dalgalar, saatte 100 km'yi aşan rüzgarlar",
@@ -1841,7 +1853,7 @@
           "time_display": "15:00",
           "summary": "Diane Fırtınası, İspanya’yı dev dalgalar, sağanak yağmur ve bazı bölgelerde saatte 100 km’yi aşan rüzgârlarla vuruyor, en az bir kişi kayıp.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Kuzey Kore lideri Kim Jong Un'un konutlarındaki değişiklikler ne anlama geliyor?",
@@ -1853,7 +1865,7 @@
           "time_display": "14:56",
           "summary": "Uzmanlar BBC'ye verdikleri demeçte, tadilatların zamanlamasının ve biçiminin \"alışılmadık\" olduğunu söylüyor.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "'The Gilded Age', 1880'lerin New York'unu tarih ve dramayla buluşturuyor",
@@ -2046,21 +2058,29 @@
           "summary": "Yunanistan, İspanya ve Portekiz sokaklarını binlerce Noel Baba dolduruyor; yılbaşını koşular, yardım etkinlikleri ve motosiklet geçitleriyle kutluyorlar.",
           "featured": false,
           "is_new": false
-        },
-        {
-          "title": "Giza'daki Büyük Mısır Müzesi: Tutankhamun'un devekuşu tüyü yelpazesi sergide",
-          "url": "https://tr.euronews.com/2026/12/21/gizadaki-buyuk-misir-muzesi-tutankhamunun-devekusu-tuyu-yelpazesi-sergide",
-          "source": "Euronews Türkçe",
-          "priority": 1,
-          "lang": "tr",
-          "published_at": "2026-12-21T11:31:36+03:00",
-          "time_display": "11:31",
-          "summary": "Yaklaşık 3.300 yıl önce Tutankhamun ile birlikte gömülen sekiz yelpazeden yalnızca biri tüyleri hâlâ sağlam halde bulundu. Genç kralın kendi kullanması için yapılmış olan bu yelpaze, bir yıllık restorasyonun ardından artık Gize'deki Büyük...",
-          "featured": false,
-          "is_new": false
         }
       ],
       "videos": [
+        {
+          "title": "TİKTOK CANAVARLARI SOKAKTA!",
+          "url": "https://www.youtube.com/watch?v=BaBFZ-SSC3Y",
+          "channel": "Sadece Enes",
+          "thumbnail": "https://i3.ytimg.com/vi/BaBFZ-SSC3Y/hqdefault.jpg",
+          "published_at": "2026-12-21T18:16:44+03:00",
+          "time_display": "18:16",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Japonya'ya var, Türkiye'ye yok! Elindeki koz ne?",
+          "url": "https://www.youtube.com/shorts/Pl29FI-v_zY",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i1.ytimg.com/vi/Pl29FI-v_zY/hqdefault.jpg",
+          "published_at": "2026-12-21T18:12:32+03:00",
+          "time_display": "18:12",
+          "is_within_48h": true,
+          "is_new": false
+        },
         {
           "title": "“Thriftlemek”: Ucuzluk mu, tarz mı?",
           "url": "https://www.youtube.com/watch?v=D3JF3wydMVg",
@@ -2069,7 +2089,7 @@
           "published_at": "2026-12-21T18:00:39+03:00",
           "time_display": "18:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Saida Mirziyoyeva Özbekistan'da babasının koltuğuna mı hazırlanıyor?",
@@ -2079,7 +2099,7 @@
           "published_at": "2026-12-21T17:11:35+03:00",
           "time_display": "17:11",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Önce İsrail, sonra Türkiye cezaevi… Fevziye Şenoğlu kimdir?",
@@ -2089,7 +2109,7 @@
           "published_at": "2026-12-21T17:00:35+03:00",
           "time_display": "17:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "İsrail'in Filistinli mahkumlar için hazırladığı korkunç plan!",
@@ -2099,7 +2119,7 @@
           "published_at": "2026-12-21T16:15:15+03:00",
           "time_display": "16:15",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "A101'in milyonluk çantası kime gitti? 'Gelin' detayı patladı!",
@@ -2109,7 +2129,7 @@
           "published_at": "2026-12-21T15:39:31+03:00",
           "time_display": "15:39",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Özlem Zengin dayanamadı! 'Onur meselesi' ne?",
@@ -2190,16 +2210,6 @@
           "time_display": "20.12 10:00",
           "is_within_48h": true,
           "is_new": false
-        },
-        {
-          "title": "Almanya 500 milyar euro harcıyor! Ya işe yaramazsa?",
-          "url": "https://www.youtube.com/shorts/H8VGfH96Tyc",
-          "channel": "DW Türkçe",
-          "thumbnail": "https://i1.ytimg.com/vi/H8VGfH96Tyc/hqdefault.jpg",
-          "published_at": "2026-12-19T18:30:18+03:00",
-          "time_display": "19.12 18:30",
-          "is_within_48h": true,
-          "is_new": false
         }
       ],
       "videos_mode": "48h"
@@ -2216,6 +2226,18 @@
       ],
       "items": [
         {
+          "title": "Trump Demokratların 2027 Ulusal Savunma Yetkilendirme Yasası'nı engelleyerek İran'a \"umut verdiğini\" savundu",
+          "url": "https://www.aa.com.tr/tr/dunya/trump-demokratlarin-2027-ulusal-savunma-yetkilendirme-yasasini-engelleyerek-irana-umut-verdigini-savundu/4166233",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-21T18:21:25+03:00",
+          "time_display": "18:21",
+          "summary": "ABD Başkanı Donald Trump, 2027 Ulusal Savunma Yetkilendirme Yasası'nın (NDAA) geçmesini engelleyen Demokratların İran'a bir \"umut belgesi\" sunduğunu öne sürdü.",
+          "featured": true,
+          "is_new": true
+        },
+        {
           "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 21 Aralık 2026",
           "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-21-aralik-2026-1756479",
           "source": "NTV",
@@ -2224,8 +2246,8 @@
           "published_at": "2026-12-21T18:00:00+03:00",
           "time_display": "18:00",
           "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 21 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne...",
-          "featured": true,
-          "is_new": true
+          "featured": false,
+          "is_new": false
         },
         {
           "title": "Volkswagen'de ocak ayında grev yolu açıldı",
@@ -2237,7 +2259,7 @@
           "time_display": "17:58",
           "summary": "Almanya'nın en büyük sendikası IG Metall, Alman otomotiv üreticisi Volkswagen'de ücret kesintileri ve olası fabrika kapanmaları nedeniyle süren anlaşmazlıkta ocak ayından itibaren uyarı grevlerine gidilmesinin önünü açtı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Trabzonspor ile Yeniköy Motors arasında sponsorluk anlaşması imzalandı",
@@ -2249,7 +2271,7 @@
           "time_display": "17:56",
           "summary": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, \" Nevzat Kaya'ya ve tüm Yeniköy Motors ailesine yönetim kurulum ve camiamız adına teşekkür ediyorum. Anlaşmanın her iki taraf için de hayırlı olmasını diliyorum.\" dedi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Suriye Ulusal Kayıplar Kurumu: Suriye'de toplu mezar şüphesi bulunan Mezze Havalimanı'nda deliller korunacak",
@@ -2261,7 +2283,7 @@
           "time_display": "17:44",
           "summary": "Suriye Ulusal Kayıplar Kurumu İletişim Müdürü Muhammed Rehhal, Mezze Askeri Havalimanı'nın sivil havaalanına dönüştürülmesi için yürütülen çalışmalarda önceliklerinin delilleri korumak olduğunu söyledi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 0,7, yıllık yüzde 29,03 arttı",
@@ -2273,7 +2295,7 @@
           "time_display": "17:40",
           "summary": "Toplam sanayi üretici fiyat endeksi, kasımda aylık bazda yüzde 0,7, yıllık yüzde 29,03 artış kaydetti.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Almanya'da Deutsche Telekom'dan yapay zeka gigafabrikası kurma planı",
@@ -2285,7 +2307,19 @@
           "time_display": "17:33",
           "summary": "Alman telekomünikasyon şirketi Deutsche Telekom'un, Bavyera eyalet yönetimi ile kurduğu stratejik ortaklık kapsamında Schweinfurt kentinde büyük ölçekli bir yapay zeka bilgi işlem merkezi kurmayı planladığı belirtildi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
+        },
+        {
+          "title": "Team Türkiye Olimpik Sporcular Zirvesi Antalya'da başladı",
+          "url": "https://www.aa.com.tr/tr/spor/team-turkiye-olimpik-sporcular-zirvesi-antalyada-basladi/4166164",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-21T17:21:39+03:00",
+          "time_display": "17:21",
+          "summary": "Gençlik ve Spor Bakanlığının işbirliğiyle Türkiye Milli Olimpiyat Komitesi (TMOK) tarafından sporcuların gelecek oyunlara hazırlık sürecine katkı sağlamayı hedefleyen Team Türkiye Olimpik Sporcular Zirvesi Antalya'da başladı.",
+          "featured": false,
+          "is_new": false
         },
         {
           "title": "60 saniyede ekonomide bugün (21 Aralık 2026)",
@@ -2297,7 +2331,7 @@
           "time_display": "17:16",
           "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Cumhurbaşkanı Erdoğan, eski AYM Başkanı Özkaya'yı kabul etti",
@@ -2309,7 +2343,7 @@
           "time_display": "17:05",
           "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, veda ziyaretinde bulunan eski Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya'yı kabul etti.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Harry Potter dizisinin dünya galası Londra'da yapıldı",
@@ -2321,7 +2355,7 @@
           "time_display": "16:48",
           "summary": "J.K. Rowling'in dünyaca ünlü kitap serisinden uyarlanan HBO Original yapımı \"Harry Potter ve Felsefe Taşı\" dizisinin dünya galası, oyuncu kadrosu ve yaratıcı ekibin katılımıyla Londra'da gerçekleştirildi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Cumhurbaşkanlığı Kabinesi toplandı",
@@ -2333,7 +2367,7 @@
           "time_display": "16:44",
           "summary": "Cumhurbaşkanlığı Kabinesi, Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında toplandı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "İsraillilerin saldırısında eşinin kafatası kırılan Filistinli kadın dehşet gecesini anlattı",
@@ -2345,7 +2379,7 @@
           "time_display": "16:42",
           "summary": "Filistinli Kefah en-Neccar, işgal altındaki Batı Şeria'nın Nablus kentinin güneyindeki Burin beldesinde Filistin topraklarını gasbeden İsraillilerin, evlerine düzenlediği saldırıda ailesiyle yaşadığı dehşet dolu geceyi anlattı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Van'da deprem bölgesine konteyner sevkiyatı başladı",
@@ -2357,7 +2391,7 @@
           "time_display": "16:39",
           "summary": "Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin ardından yöre sakinlerinin barınma ihtiyacının karşılanması için bölgeye konteynerlerin getirilmesine başlandı.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Irak Başbakanı: Kalkınma Yolu Projesi’nin yakın zamanda uygulanmaya başlanması hedefleniyor",
@@ -2369,7 +2403,7 @@
           "time_display": "16:38",
           "summary": "Irak Başbakanı Ali ez-Zeydi, Kalkınma Yolu Projesi'nin uygulanmasına yakında başlanacağını söyledi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ABD'nin BM Daimi Temsilcisi Waltz, İran'ı \"bölgeyi onlarca yıldır etkisi altına alan kansere\" benzetti",
@@ -2381,7 +2415,7 @@
           "time_display": "16:37",
           "summary": "ABD'nin Birleşmiş Milletler (BM) Daimi Temsilcisi Mike Waltz, İran'ı \"bölgeyi onlarca yıldır etkisi altına alan kanser\" olarak nitelendirdi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Rosatom: Ukrayna, Zaporijya NGS ve çevresine binden fazla saldırı düzenledi",
@@ -2393,7 +2427,7 @@
           "time_display": "16:34",
           "summary": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom Genel Müdürü Aleksey Likhachev, Ukrayna ordusunun son 8 ayda Zaporijya Nükleer Güç Santrali (NGS) ve çevresine binden fazla saldırı düzenlediğini bildirdi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Alphabet, İrlanda dışındaki AB ülkelerinde 2025'te 362 milyon dolar kurumlar vergisi ödedi",
@@ -2405,7 +2439,7 @@
           "time_display": "16:32",
           "summary": "Google'ın çatı şirketi Alphabet, geçen yıl Avrupa'da yaklaşık 100 milyar dolarlık gelir elde etmesine karşın İrlanda dışındaki Avrupa Birliği (AB) ülkelerinde toplamda 362 milyon dolar kurumlar vergisi ödedi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Sakarya'da 12,5 milyon liralık sahte oto yedek parçaları ele geçirildi",
@@ -2417,7 +2451,7 @@
           "time_display": "16:18",
           "summary": "Sakarya'da piyasaya sahte otomobil yedek parçaları sürdüğü belirlenen 2 şüphelinin yakalandığı operasyonda 12 milyon 500 bin liralık ürün ele geçirildi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Bundesbank: Çin rekabeti Alman ihracatını önemli ölçüde yavaşlatıyor",
@@ -2429,7 +2463,7 @@
           "time_display": "16:15",
           "summary": "Almanya Merkez Bankası (Bundesbank), Çinli şirketlerin küresel pazarlarda artan rekabet gücünün son 15 yılda Alman mal ihracatının büyümesini belirgin şekilde yavaşlattığını bildirdi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "İsrail ile Fransa arasında \"Gazze ablukası\" tartışması",
@@ -2441,7 +2475,7 @@
           "time_display": "16:12",
           "summary": "İsrailli güvenlik yetkilileri, Fransa Dışişleri Bakanı Barrot'un Gazze Şeridi'ne girdiği ve bölgeye uygulanan ablukayı kırdığı yönündeki açıklamalarını yalanlayarak, Barrot'un Kerem Ebu Salim Sınır Kapısı'nın İsrail tarafında kaldığını...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "60 saniyede bugün (21 Aralık 2026)",
@@ -2453,7 +2487,7 @@
           "time_display": "16:04",
           "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Van'da 5,4 büyüklüğünde deprem",
@@ -2465,7 +2499,7 @@
           "time_display": "15:49",
           "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "İran Devrim Muhafızları: ABD'nin deniz ablukasını yakında kıracağız",
@@ -2477,7 +2511,7 @@
           "time_display": "15:47",
           "summary": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD’nin uyguladığı deniz ablukasını kırmak için çok yönlü planlar hazırladıklarını belirterek, \"Yakında bu ablukayı kıracağız.\" dedi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "WSJ: ABD Sağlık Bakanı Kennedy Jr., 2028 başkanlık seçimlerinde Vance'i desteklemeyi düşünüyor",
@@ -2489,19 +2523,7 @@
           "time_display": "15:47",
           "summary": "ABD Sağlık Bakanı Robert F. Kennedy Jr.'ın, 2028 başkanlık seçimlerinde aday olmayı düşünmediği ve Başkan Yardımcısı JD Vance'i desteklemeyi düşündüğü iddia edildi.",
           "featured": false,
-          "is_new": true
-        },
-        {
-          "title": "OpenAI'ın, kendi aralarında \"sanal düğün\" düzenleyen yapay zeka ajanları tartışma yarattı",
-          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti/4166028",
-          "source": "Anadolu Ajansı",
-          "priority": 1,
-          "lang": "tr",
-          "published_at": "2026-12-21T15:43:51+03:00",
-          "time_display": "15:43",
-          "summary": "Yapay zeka ajanlarının davranışlarını bazıları \"duygulandırıcı\" bulurken, bazıları ise olayın güvenlik açısından taşıdığı risklere dikkati çekti.",
-          "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "IEA Başkanı Birol, 2027'de küresel enerji sektöründe siber güvenliğin öne çıkacağını belirtti",
@@ -2513,7 +2535,7 @@
           "time_display": "15:40",
           "summary": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, siber güvenliğin 2027'de küresel enerji sektörünün önemli gündem maddelerinden biri olacağını söyledi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Papa, kabinesini cinsel istismar hadiselerine karşı kararlı adımlar atmaya çağırdı",
@@ -2525,7 +2547,7 @@
           "time_display": "15:32",
           "summary": "Vatikan Devlet Başkanı Papa 14. Leo, Vatikan ve Katolik Kilisesi’nin yönetim ve idari organı Papalık Kabinesi'nin (Curia) üyelerine, Kilise içindeki cinsel istismar hadiselerine karşı kararlı adımlar atılması gerektiğini söyledi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Independent: Trump, Evanjeliklerden bir dönem aldığı büyük desteği kaybediyor",
@@ -2537,19 +2559,7 @@
           "time_display": "15:31",
           "summary": "Independent gazetesi, ABD Başkanı Donald Trump'ın, bir zamanlar en çok destek aldığı gruplardan Evanjelik Hristiyanlar arasındaki onay oranında sert düşüş yaşandığını yazdı.",
           "featured": false,
-          "is_new": true
-        },
-        {
-          "title": "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
-          "url": "https://www.aa.com.tr/tr/spor/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi/4166004",
-          "source": "Anadolu Ajansı",
-          "priority": 1,
-          "lang": "tr",
-          "published_at": "2026-12-21T15:25:00+03:00",
-          "time_display": "15:25",
-          "summary": "Türkiye Basketbol Federasyonu (TBF) Başkanı Hidayet Türkoğlu, 21 Aralık Dünya Basketbol Günü için kutlama mesajı yayımladı.",
-          "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "UKMTO: Umman açıklarında bir tanker bilinmeyen bir mühimmatla vuruldu",
@@ -2561,7 +2571,7 @@
           "time_display": "15:24",
           "summary": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman'ın Sohar kenti açıklarında bir tankerin \"bilinmeyen bir mühimmatla\" vurulduğunu bildirdi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Bakan Uraloğlu: Demir yollarımız nesilleri birbirine bağlıyor",
@@ -2573,7 +2583,7 @@
           "time_display": "15:17",
           "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Yeni sezonda 10 binin üzerinde seyahat tutkununu Anadolu'nun kış güzellikleriyle buluşturmayı hedefliyoruz.\" dedi.",
           "featured": false,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Hidrojenli yerli kamyonda hedef tek dolumla 800 kilometre",
@@ -2588,19 +2598,29 @@
           "is_new": false
         },
         {
-          "title": "İsrail savunma bakanı: Netanyahu iç savaş peşinde",
-          "url": "https://www.diken.com.tr/israil-savunma-bakani-netanyahu-ic-savas-pesinde/?utm_source=rss&utm_medium=rss&utm_campaign=israil-savunma-bakani-netanyahu-ic-savas-pesinde",
+          "title": "Muradiye'de hafta boyunca eğitime ara: '6,5 büyüklüğünde deprem potansiyeli var'",
+          "url": "https://www.diken.com.tr/muradiyede-hafta-boyunca-egitime-ara-65-buyuklugunde-deprem-potansiyeli-var/?utm_source=rss&utm_medium=rss&utm_campaign=muradiyede-hafta-boyunca-egitime-ara-65-buyuklugunde-deprem-potansiyeli-var",
           "source": "Diken",
           "priority": 2,
           "lang": "tr",
-          "published_at": "2026-12-21T18:07:33+03:00",
-          "time_display": "18:07",
-          "summary": "İsrail savunma bakanı: Netanyahu iç savaş peşinde 21.12.2026 Diken İsrail Savunma Bakanı Avigdor Liberman, aşırı sağcı grupları sokağa çağıran Netanyahu'nun iç savaş çıkarmayı istediğini belirtti. The post İsrail savunma bakanı: Netanyahu...",
+          "published_at": "2026-12-21T18:22:58+03:00",
+          "time_display": "18:22",
+          "summary": "Muradiye'de hafta boyunca eğitime ara: '6,5 büyüklüğünde deprem potansiyeli var' 21.12.2026 Diken Art arda depremlerin olduğu Van'ın Muradiye ilçesinde eğitime bu hafta ara verildi. The post Muradiye'de hafta boyunca eğitime ara: '6,5...",
           "featured": false,
           "is_new": true
         }
       ],
       "videos": [
+        {
+          "title": "TİKTOK CANAVARLARI SOKAKTA!",
+          "url": "https://www.youtube.com/watch?v=BaBFZ-SSC3Y",
+          "channel": "Sadece Enes",
+          "thumbnail": "https://i3.ytimg.com/vi/BaBFZ-SSC3Y/hqdefault.jpg",
+          "published_at": "2026-12-21T18:16:44+03:00",
+          "time_display": "18:16",
+          "is_within_48h": true,
+          "is_new": false
+        },
         {
           "title": "“Thriftlemek”: Ucuzluk mu, tarz mı?",
           "url": "https://www.youtube.com/watch?v=D3JF3wydMVg",
@@ -2609,7 +2629,7 @@
           "published_at": "2026-12-21T18:00:39+03:00",
           "time_display": "18:00",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Son Dakika: Van'da 5,4'lük Depremden Sonra 166 İhbar Alındı! | NTV",
@@ -2619,7 +2639,7 @@
           "published_at": "2026-12-21T17:25:57+03:00",
           "time_display": "17:25",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Son Dakika: Adalet Bakanı Gürlek 7 Ayrı Faili Meçhul Dosyada 4 Kişinin Tutuklandığını Açıkladı | NTV",
@@ -2629,7 +2649,7 @@
           "published_at": "2026-12-21T17:18:13+03:00",
           "time_display": "17:18",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Saida Mirziyoyeva Özbekistan'da babasının koltuğuna mı hazırlanıyor?",
@@ -2639,7 +2659,7 @@
           "published_at": "2026-12-21T17:11:35+03:00",
           "time_display": "17:11",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ZINZINZINZINZIN :) #1 (GÜNDÜZ DERTLEŞMESİ)",
@@ -2649,7 +2669,7 @@
           "published_at": "2026-12-21T16:46:20+03:00",
           "time_display": "16:46",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Son Dakika: Van'da Peş Peşe Depremler Ne Anlama Geliyor? | NTV",
@@ -2659,7 +2679,7 @@
           "published_at": "2026-12-21T16:27:31+03:00",
           "time_display": "16:27",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Son Dakika: Van'da 5,4 Büyüklüğünde Deprem Meydana Geldi | NTV",
@@ -2669,7 +2689,7 @@
           "published_at": "2026-12-21T16:15:57+03:00",
           "time_display": "16:15",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Erdoğan'dan 150. Yıl Programında Yeni Anayasa Vurgusu: 'Darbe Hukukundan Arındırmalıyız' | NTV",
@@ -2679,7 +2699,7 @@
           "published_at": "2026-12-21T16:01:35+03:00",
           "time_display": "16:01",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Önder Özen Söz Vermişti! Italiano'nun Beşiktaş'ta Tüm Dengeleri Altüst Eden Büyük Devrimi | NTV",
@@ -2689,7 +2709,7 @@
           "published_at": "2026-12-21T15:36:44+03:00",
           "time_display": "15:36",
           "is_within_48h": true,
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Kontrolden Çıkan Yapay Zeka Önce Sanal Düğün Kurdu Sonra İnsan Yöneticisini Davet Etti! | NTV",
@@ -2740,22 +2760,39 @@
           "time_display": "20.12 16:46",
           "is_within_48h": true,
           "is_new": false
-        },
-        {
-          "title": "Dünyanın ilk Bruce Lee heykeli",
-          "url": "https://www.youtube.com/shorts/Emrjr9yRmgc",
-          "channel": "BBC News Türkçe",
-          "thumbnail": "https://i2.ytimg.com/vi/Emrjr9yRmgc/hqdefault.jpg",
-          "published_at": "2026-12-20T10:00:39+03:00",
-          "time_display": "20.12 10:00",
-          "is_within_48h": true,
-          "is_new": false
         }
       ],
       "videos_mode": "48h"
     }
   ],
   "videos": [
+    {
+      "title": "TİKTOK CANAVARLARI SOKAKTA!",
+      "url": "https://www.youtube.com/watch?v=BaBFZ-SSC3Y",
+      "channel": "Sadece Enes",
+      "thumbnail": "https://i3.ytimg.com/vi/BaBFZ-SSC3Y/hqdefault.jpg",
+      "published_at": "2026-12-21T18:16:44+03:00",
+      "time_display": "18:16",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world",
+        "turkey"
+      ]
+    },
+    {
+      "title": "Japonya'ya var, Türkiye'ye yok! Elindeki koz ne?",
+      "url": "https://www.youtube.com/shorts/Pl29FI-v_zY",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i1.ytimg.com/vi/Pl29FI-v_zY/hqdefault.jpg",
+      "published_at": "2026-12-21T18:12:32+03:00",
+      "time_display": "18:12",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
     {
       "title": "“Thriftlemek”: Ucuzluk mu, tarz mı?",
       "url": "https://www.youtube.com/watch?v=D3JF3wydMVg",
@@ -2764,7 +2801,7 @@
       "published_at": "2026-12-21T18:00:39+03:00",
       "time_display": "18:00",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "world",
         "turkey"
@@ -2778,7 +2815,7 @@
       "published_at": "2026-12-21T18:00:34+03:00",
       "time_display": "18:00",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "tech",
         "science"
@@ -2792,7 +2829,7 @@
       "published_at": "2026-12-21T18:00:14+03:00",
       "time_display": "18:00",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "mobile_gaming",
         "pc_gaming"
@@ -2806,7 +2843,7 @@
       "published_at": "2026-12-21T17:55:48+03:00",
       "time_display": "17:55",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "mobile_gaming",
         "pc_gaming"
@@ -2820,7 +2857,7 @@
       "published_at": "2026-12-21T17:25:57+03:00",
       "time_display": "17:25",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2833,7 +2870,7 @@
       "published_at": "2026-12-21T17:18:13+03:00",
       "time_display": "17:18",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2846,7 +2883,7 @@
       "published_at": "2026-12-21T17:11:35+03:00",
       "time_display": "17:11",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "world",
         "turkey"
@@ -2860,7 +2897,7 @@
       "published_at": "2026-12-21T17:00:35+03:00",
       "time_display": "17:00",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "world"
       ]
@@ -2873,7 +2910,7 @@
       "published_at": "2026-12-21T16:46:20+03:00",
       "time_display": "16:46",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2886,7 +2923,7 @@
       "published_at": "2026-12-21T16:27:31+03:00",
       "time_display": "16:27",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2899,7 +2936,7 @@
       "published_at": "2026-12-21T16:15:57+03:00",
       "time_display": "16:15",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2912,7 +2949,7 @@
       "published_at": "2026-12-21T16:15:15+03:00",
       "time_display": "16:15",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "world"
       ]
@@ -2925,7 +2962,7 @@
       "published_at": "2026-12-21T16:01:35+03:00",
       "time_display": "16:01",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2938,7 +2975,7 @@
       "published_at": "2026-12-21T15:39:31+03:00",
       "time_display": "15:39",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "world"
       ]
@@ -2951,7 +2988,7 @@
       "published_at": "2026-12-21T15:36:44+03:00",
       "time_display": "15:36",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "turkey"
       ]
@@ -2964,7 +3001,7 @@
       "published_at": "2026-12-21T14:58:53+03:00",
       "time_display": "14:58",
       "is_within_48h": true,
-      "is_new": true,
+      "is_new": false,
       "categories": [
         "ai"
       ]
@@ -3218,8 +3255,7 @@
       "is_within_48h": true,
       "is_new": false,
       "categories": [
-        "world",
-        "turkey"
+        "world"
       ]
     },
     {
@@ -3370,19 +3406,6 @@
       "categories": [
         "tech",
         "science"
-      ]
-    },
-    {
-      "title": "Almanya 500 milyar euro harcıyor! Ya işe yaramazsa?",
-      "url": "https://www.youtube.com/shorts/H8VGfH96Tyc",
-      "channel": "DW Türkçe",
-      "thumbnail": "https://i1.ytimg.com/vi/H8VGfH96Tyc/hqdefault.jpg",
-      "published_at": "2026-12-19T18:30:18+03:00",
-      "time_display": "19.12 18:30",
-      "is_within_48h": true,
-      "is_new": false,
-      "categories": [
-        "world"
       ]
     }
   ]
