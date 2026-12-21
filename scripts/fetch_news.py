@@ -38,9 +38,9 @@ ARCHIVE_DIR = ROOT_DIR / "data" / "archive"
 ARCHIVE_INDEX_PATH = ARCHIVE_DIR / "index.json"
 ARCHIVE_RETENTION_DAYS = 14
 
-MAX_ITEMS_PER_CATEGORY = 30
-FALLBACK_PER_SOURCE = 5
-MIN_24H_ITEMS = 6
+MAX_ITEMS_PER_CATEGORY = 32
+FALLBACK_PER_SOURCE = 3
+MIN_FRESH_ITEMS = 4
 MAX_VIDEOS_PER_CATEGORY = 15
 FALLBACK_VIDEOS_PER_CATEGORY = 4
 VIDEO_WINDOW_HOURS = 48
@@ -264,6 +264,27 @@ def fetch_single_youtube_channel(
         return []
 
 
+def load_previous_days_urls(today_str: str) -> set[str]:
+    """Onceki gunlerin arsivlerinde yer almis haber URL'lerini toplar (dun gorulenler bugun tekrar gelmesin)."""
+    seen: set[str] = set()
+    if not ARCHIVE_DIR.exists():
+        return seen
+    for archive_file in sorted(ARCHIVE_DIR.glob("????-??-??.json"), reverse=True):
+        if archive_file.stem >= today_str:
+            continue
+        try:
+            with archive_file.open("r", encoding="utf-8") as f:
+                data = json.load(f)
+            for cat in data.get("categories", []):
+                for item in cat.get("items", []):
+                    norm = normalize_url(item.get("url", ""))
+                    if norm:
+                        seen.add(norm)
+        except Exception:
+            continue
+    return seen
+
+
 def is_excluded(title: str, summary: str, exclude_keywords: list[str]) -> bool:
     """Istenmeyen promosyon/kod spam iceriklerini eler."""
     if not exclude_keywords:
@@ -279,6 +300,7 @@ def fetch_category_data(
     prev_dt: datetime | None,
     yt_cache: dict[str, list[dict[str, Any]]],
     global_exclude: list[str],
+    past_day_urls: set[str],
 ) -> dict[str, Any]:
     """Tek bir kategorideki RSS haberlerini ve kategoriye ait YouTube videolarini ceker."""
     label = cat_config.get("label", cat_key)
@@ -295,12 +317,13 @@ def fetch_category_data(
     active_sources: list[str] = []
 
     cutoff_24h = now - timedelta(hours=24)
-    cutoff_48h = now - timedelta(hours=48)
+    cutoff_36h = now - timedelta(hours=36)
 
     for src in sources:
         src_name = src.get("name", "Bilinmeyen Kaynak")
         src_url = src.get("url", "")
         priority = int(src.get("priority", 2))
+        lang = str(src.get("lang", "en")).lower()
         if not src_url:
             continue
 
@@ -325,7 +348,7 @@ def fetch_category_data(
 
                 dt = parse_entry_datetime(entry)
                 if dt is None:
-                    dt = now - timedelta(hours=36)
+                    dt = now - timedelta(hours=30)
                 elif dt > now + timedelta(minutes=15):
                     dt = now
 
@@ -335,13 +358,16 @@ def fetch_category_data(
                     "url": link,
                     "source": src_name,
                     "priority": priority,
+                    "lang": lang,
                     "published_at": dt.isoformat(),
                     "time_display": format_time_display(dt, now),
                     "summary": summary,
                     "featured": False,
                     "is_new": bool(prev_dt and dt > prev_dt),
+                    "is_seen_past_day": norm_link in past_day_urls,
                     "_ts": dt.timestamp(),
                     "_dt": dt,
+                    "_lang_rank": 0 if lang == "tr" else 1,
                 }
                 src_collected.append(item)
                 all_items.append(item)
@@ -351,38 +377,55 @@ def fetch_category_data(
             if src_collected:
                 active_sources.append(src_name)
             print(
-                f"  [OK]   {cat_key:<14} | {src_name:<20} -> {len(src_collected)} haber"
+                f"  [OK]   {cat_key:<14} | {src_name:<22} -> {len(src_collected)} haber"
             )
 
         except (urllib.error.URLError, TimeoutError, Exception) as exc:
             print(
-                f"  [HATA] {cat_key:<14} | {src_name:<20} -> {type(exc).__name__}: {exc}",
+                f"  [HATA] {cat_key:<14} | {src_name:<22} -> {type(exc).__name__}: {exc}",
                 file=sys.stderr,
             )
 
-    # Son 24-48 saat filtreleme + yedekleme (fallback)
-    items_24h = [i for i in all_items if i["_dt"] >= cutoff_24h]
-    items_48h = [i for i in all_items if i["_dt"] >= cutoff_48h]
+    # Onceki gunlerin arsivinde yer almis haberleri ele (dun gorulenler bugun tekrar cikmasin)
+    fresh_unseen = [i for i in all_items if not i["is_seen_past_day"]]
+    fresh_24h = [i for i in fresh_unseen if i["_dt"] >= cutoff_24h]
+    fresh_36h = [i for i in fresh_unseen if i["_dt"] >= cutoff_36h]
 
-    if len(items_24h) >= MIN_24H_ITEMS:
-        selected = items_48h
-    else:
+    if len(fresh_24h) >= MIN_FRESH_ITEMS:
+        selected = fresh_24h
+    elif len(fresh_36h) >= MIN_FRESH_ITEMS:
+        selected = fresh_36h
+    elif fresh_unseen:
+        # Yeni haber sayisi azsa sadece henuz gorulmemis en guncel haberleri al
         selected_map: dict[str, dict[str, Any]] = {}
-        for item in items_48h:
-            selected_map[normalize_url(item["url"])] = item
         for src_list in per_source_items.values():
-            for item in src_list[:FALLBACK_PER_SOURCE]:
+            unseen_src = [x for x in src_list if not x["is_seen_past_day"]]
+            for item in unseen_src[:FALLBACK_PER_SOURCE]:
                 selected_map[normalize_url(item["url"])] = item
         selected = list(selected_map.values())
+    else:
+        # Kategori tamamen bos kalmasin diye en guncel 4 haber (fallback)
+        selected = sorted(all_items, key=lambda x: x["_ts"], reverse=True)[:4]
 
-    # Featured (one cikan) haber secimi: priority: 1 son 24 saatteki en guncel 1 haber
+    # Featured (one cikan) haber secimi:
+    # Once son 24 saatteki priority:1 Turkce kaynaklar, yoksa priority:1 herhangi, yoksa en guncel
     featured_item: dict[str, Any] | None = None
+    p1_tr_24h = [
+        i
+        for i in selected
+        if i["priority"] == 1 and i["_lang_rank"] == 0 and i["_dt"] >= cutoff_24h
+    ]
     p1_24h = [i for i in selected if i["priority"] == 1 and i["_dt"] >= cutoff_24h]
-    if p1_24h:
+    if p1_tr_24h:
+        featured_item = max(p1_tr_24h, key=lambda x: x["_ts"])
+    elif p1_24h:
         featured_item = max(p1_24h, key=lambda x: x["_ts"])
     else:
+        p1_tr = [i for i in selected if i["priority"] == 1 and i["_lang_rank"] == 0]
         p1_any = [i for i in selected if i["priority"] == 1]
-        if p1_any:
+        if p1_tr:
+            featured_item = max(p1_tr, key=lambda x: x["_ts"])
+        elif p1_any:
             featured_item = max(p1_any, key=lambda x: x["_ts"])
         elif selected:
             featured_item = max(selected, key=lambda x: x["_ts"])
@@ -390,13 +433,13 @@ def fetch_category_data(
     if featured_item is not None:
         featured_item["featured"] = True
 
-    # Alt akis: son 24 saatte priority agirligi, daha eskilerde saf kronolojik
+    # Alt akis: son 24 saatte Turkce + priority agirligi, daha eskilerde saf kronolojik
     rest = [i for i in selected if i is not featured_item]
     recent_rest = [i for i in rest if i["_dt"] >= cutoff_24h]
     older_rest = [i for i in rest if i["_dt"] < cutoff_24h]
 
-    recent_rest.sort(key=lambda x: (x["priority"], -x["_ts"]))
-    older_rest.sort(key=lambda x: -x["_ts"])
+    recent_rest.sort(key=lambda x: (x["_lang_rank"], x["priority"], -x["_ts"]))
+    older_rest.sort(key=lambda x: (x["_lang_rank"], -x["_ts"]))
 
     ordered = ([featured_item] if featured_item else []) + recent_rest + older_rest
     ordered = ordered[:MAX_ITEMS_PER_CATEGORY]
@@ -407,6 +450,7 @@ def fetch_category_data(
             "url": item["url"],
             "source": item["source"],
             "priority": item["priority"],
+            "lang": item["lang"],
             "published_at": item["published_at"],
             "time_display": item["time_display"],
             "summary": item["summary"],
@@ -480,10 +524,13 @@ def main() -> int:
     categories_out: list[dict[str, Any]] = []
     all_videos_map: dict[str, dict[str, Any]] = {}
     global_exclude = config.get("exclude_keywords", [])
+    today_str = now.strftime("%Y-%m-%d")
+    past_day_urls = load_previous_days_urls(today_str)
+    print(f"Onceki gunlerden elenecek arsiv URL sayisi: {len(past_day_urls)}")
 
     for cat_key, cat_config in config.get("categories", {}).items():
         cat_data = fetch_category_data(
-            cat_key, cat_config, now, prev_dt, yt_cache, global_exclude
+            cat_key, cat_config, now, prev_dt, yt_cache, global_exclude, past_day_urls
         )
         categories_out.append(cat_data)
         for v in cat_data["videos"]:

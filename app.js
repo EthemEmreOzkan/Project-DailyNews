@@ -1,5 +1,5 @@
 /* ==========================================================================
-   THE DAILY GAZETTE — Statik Arayüz Mantığı (Sıfır Bağımlılık)
+   THE DAILY GAZETTE — Statik Arayüz Mantığı (v2 — Tek Merkezli Reset & Sanat)
    ========================================================================== */
 
 (function () {
@@ -12,7 +12,6 @@
   const SAVED_STORAGE_KEY = "daily_gazette_saved_urls_v1";
   const MAX_HISTORY = 1200;
 
-  // Notion tarzi minimal dokuman ve onay SVG ikonlari
   const DOC_ICON_SVG = `
     <svg class="doc-glyph" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
       <path d="M4 2.25h5.2L12.5 5.5v8.25H4V2.25Z" stroke-linejoin="round"/>
@@ -28,7 +27,6 @@
     </svg>
   `;
 
-  // Monokrom siyah-beyaz kategori SVG ikonlari (Notion stili)
   const CATEGORY_ICONS = {
     mobile: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="4.25" y="1.75" width="7.5" height="12.5" rx="1.5"/><path d="M7.25 11.75h1.5"/></svg>`,
     gamepad: `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="1.75" y="4.5" width="12.5" height="7" rx="3"/><path d="M5.25 6.75v2.5M4 8h2.5"/><circle cx="10.5" cy="7.3" r="0.6" fill="currentColor"/><circle cx="11.7" cy="8.7" r="0.6" fill="currentColor"/></svg>`,
@@ -42,18 +40,55 @@
   };
 
   function renderCategoryIcon(iconKey) {
-    if (iconKey && CATEGORY_ICONS[iconKey]) {
-      return CATEGORY_ICONS[iconKey];
+    return CATEGORY_ICONS[iconKey] || CATEGORY_ICONS.newspaper;
+  }
+
+  /* ------------------------------------------------------------------------
+     Stabil URL Normalizasyonu & localStorage Yonetimi
+     ------------------------------------------------------------------------ */
+
+  function canonicalUrl(rawUrl) {
+    if (!rawUrl) return "";
+    try {
+      const u = new URL(String(rawUrl).trim());
+      ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "ref", "fbclid", "gclid"].forEach(
+        (p) => u.searchParams.delete(p)
+      );
+      u.hash = "";
+      const path = u.pathname.replace(/\/+$/, "") || "/";
+      return `${u.protocol}//${u.host.toLowerCase()}${path}${u.search}`;
+    } catch {
+      return String(rawUrl).trim().replace(/\/+$/, "");
     }
-    return CATEGORY_ICONS.newspaper;
+  }
+
+  function loadUrlSet(key) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return new Set();
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return new Set();
+      return new Set(parsed.map(canonicalUrl).filter(Boolean));
+    } catch {
+      return new Set();
+    }
+  }
+
+  function saveUrlSet(key, setObj) {
+    try {
+      const arr = Array.from(setObj).slice(-MAX_HISTORY);
+      localStorage.setItem(key, JSON.stringify(arr));
+    } catch {
+      // localStorage erisilemezse sessizce gec
+    }
   }
 
   const state = {
     data: null,
-    selectedIssue: "latest", // "latest" | "YYYY-MM-DD"
+    selectedIssue: "latest",
     archiveDates: [],
     activeCategory: DEFAULT_CATEGORY,
-    videoScope: "category", // "category" | "all"
+    videoScope: "category",
     searchQuery: "",
     selectedSource: "all",
     unreadOnly: false,
@@ -79,70 +114,168 @@
     savedOnlyToggle: document.getElementById("saved-only-toggle"),
     savedCountBadge: document.getElementById("saved-count-badge"),
     filterStatus: document.getElementById("filter-status"),
-    resetReadBtn: document.getElementById("reset-read-btn"),
+    resetMenuWrap: document.getElementById("reset-menu-wrap"),
+    resetMenuTrigger: document.getElementById("reset-menu-trigger"),
+    resetMenuDropdown: document.getElementById("reset-menu-dropdown"),
     categoryNav: document.getElementById("category-nav"),
     activeSectionIcon: document.getElementById("active-section-icon"),
     activeSectionTitle: document.getElementById("active-section-title"),
     activeSectionMeta: document.getElementById("active-section-meta"),
-    markCategoryReadBtn: document.getElementById("mark-category-read-btn"),
     newsContainer: document.getElementById("news-container"),
     videoList: document.getElementById("video-list"),
     videoCount: document.getElementById("video-count"),
     videoSubcaption: document.getElementById("video-subcaption"),
     scopeButtons: document.querySelectorAll(".scope-btn"),
+    toast: document.getElementById("toast"),
   };
 
-  /* ------------------------------------------------------------------------
-     localStorage Yardimcilari
-     ------------------------------------------------------------------------ */
+  let toastTimer = null;
 
-  function loadUrlSet(key) {
-    try {
-      const raw = localStorage.getItem(key);
-      if (!raw) return new Set();
-      const parsed = JSON.parse(raw);
-      return new Set(Array.isArray(parsed) ? parsed : []);
-    } catch {
-      return new Set();
-    }
+  function showToast(msg) {
+    if (!els.toast) return;
+    els.toast.textContent = msg;
+    els.toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      els.toast.hidden = true;
+    }, 2600);
   }
 
-  function saveUrlSet(key, setObj) {
-    try {
-      const arr = Array.from(setObj).slice(-MAX_HISTORY);
-      localStorage.setItem(key, JSON.stringify(arr));
-    } catch {
-      // localStorage doluysa sessizce gec
-    }
+  function isReadUrl(url) {
+    return state.readUrls.has(canonicalUrl(url));
+  }
+
+  function isSavedUrl(url) {
+    return state.savedUrls.has(canonicalUrl(url));
   }
 
   function markAsRead(url) {
-    if (!url || state.readUrls.has(url)) return;
-    state.readUrls.add(url);
+    const key = canonicalUrl(url);
+    if (!key || state.readUrls.has(key)) return;
+    state.readUrls.add(key);
     saveUrlSet(READ_STORAGE_KEY, state.readUrls);
     renderAll();
   }
 
   function toggleRead(url) {
-    if (!url) return;
-    if (state.readUrls.has(url)) {
-      state.readUrls.delete(url);
+    const key = canonicalUrl(url);
+    if (!key) return;
+    if (state.readUrls.has(key)) {
+      state.readUrls.delete(key);
     } else {
-      state.readUrls.add(url);
+      state.readUrls.add(key);
     }
     saveUrlSet(READ_STORAGE_KEY, state.readUrls);
     renderAll();
   }
 
   function toggleSaved(url) {
-    if (!url) return;
-    if (state.savedUrls.has(url)) {
-      state.savedUrls.delete(url);
+    const key = canonicalUrl(url);
+    if (!key) return;
+    if (state.savedUrls.has(key)) {
+      state.savedUrls.delete(key);
     } else {
-      state.savedUrls.add(url);
+      state.savedUrls.add(key);
     }
     saveUrlSet(SAVED_STORAGE_KEY, state.savedUrls);
     renderAll();
+  }
+
+  /* ------------------------------------------------------------------------
+     Tek Merkezli Stabil Reset / Temizle Aksiyonlari
+     ------------------------------------------------------------------------ */
+
+  function setResetMenuOpen(open) {
+    els.resetMenuDropdown.hidden = !open;
+    els.resetMenuTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function collectAllCurrentIssueUrls() {
+    const urls = new Set();
+    if (!state.data) return urls;
+    (state.data.categories || []).forEach((cat) => {
+      (cat.items || []).forEach((i) => urls.add(canonicalUrl(i.url)));
+      (cat.videos || []).forEach((v) => urls.add(canonicalUrl(v.url)));
+    });
+    (state.data.videos || []).forEach((v) => urls.add(canonicalUrl(v.url)));
+    return urls;
+  }
+
+  function handleResetAction(action) {
+    setResetMenuOpen(false);
+
+    if (action === "mark-category") {
+      const cat = getActiveCategoryObj();
+      if (!cat) return;
+      let added = 0;
+      (cat.items || []).forEach((item) => {
+        const key = canonicalUrl(item.url);
+        if (!state.readUrls.has(key)) {
+          state.readUrls.add(key);
+          added += 1;
+        }
+      });
+      saveUrlSet(READ_STORAGE_KEY, state.readUrls);
+      renderAll();
+      showToast(
+        added > 0
+          ? `${cat.label}: ${added} haber okundu işaretlendi.`
+          : `${cat.label} zaten tamamen okunmuş.`
+      );
+      return;
+    }
+
+    if (action === "mark-all") {
+      const currentUrls = collectAllCurrentIssueUrls();
+      let added = 0;
+      currentUrls.forEach((key) => {
+        if (!state.readUrls.has(key)) {
+          state.readUrls.add(key);
+          added += 1;
+        }
+      });
+      saveUrlSet(READ_STORAGE_KEY, state.readUrls);
+      renderAll();
+      showToast(
+        added > 0
+          ? `Bugünkü akıştan ${added} içerik okundu işaretlendi.`
+          : "Bugünkü tüm içerikler zaten okunmuş."
+      );
+      return;
+    }
+
+    if (action === "prune-old") {
+      const currentUrls = collectAllCurrentIssueUrls();
+      const before = state.readUrls.size;
+      const kept = new Set();
+      state.readUrls.forEach((url) => {
+        if (currentUrls.has(url)) kept.add(url);
+      });
+      const removed = before - kept.size;
+      state.readUrls = kept;
+      saveUrlSet(READ_STORAGE_KEY, state.readUrls);
+      renderAll();
+      showToast(
+        removed > 0
+          ? `Eski günlerden ${removed} önbellek kaydı temizlendi.`
+          : "Temizlenecek eski gün kaydı bulunamadı."
+      );
+      return;
+    }
+
+    if (action === "reset-all") {
+      if (state.readUrls.size === 0) {
+        showToast("Okundu geçmişi zaten boş.");
+        return;
+      }
+      if (!window.confirm("Tüm okundu ve izlendi işaretleri sıfırlansın mı?")) {
+        return;
+      }
+      state.readUrls.clear();
+      saveUrlSet(READ_STORAGE_KEY, state.readUrls);
+      renderAll();
+      showToast("Tüm okundu ve izlendi geçmişi sıfırlandı.");
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -187,9 +320,9 @@
   }
 
   function passesCommonFilters(item) {
-    if (state.unreadOnly && state.readUrls.has(item.url)) return false;
+    if (state.unreadOnly && isReadUrl(item.url)) return false;
     if (state.newOnly && !item.is_new) return false;
-    if (state.savedOnly && !state.savedUrls.has(item.url)) return false;
+    if (state.savedOnly && !isSavedUrl(item.url)) return false;
     return true;
   }
 
@@ -251,7 +384,7 @@
         const featured =
           cat.items.find((item) => item.featured) || cat.items[0] || null;
         const unreadCount = cat.items.filter(
-          (item) => !state.readUrls.has(item.url)
+          (item) => !isReadUrl(item.url)
         ).length;
 
         return `
@@ -305,9 +438,15 @@
     `;
   }
 
+  function renderLangTag(lang) {
+    if (!lang) return "";
+    const code = String(lang).toUpperCase();
+    return `<span class="meta-lang ${code === "TR" ? "is-tr" : ""}">${escapeHtml(code)}</span>`;
+  }
+
   function renderNewsCardHtml(item, categoryLabel) {
-    const isRead = state.readUrls.has(item.url);
-    const isSaved = state.savedUrls.has(item.url);
+    const isRead = isReadUrl(item.url);
+    const isSaved = isSavedUrl(item.url);
 
     return `
       <article class="news-card ${isRead ? "is-read" : ""}">
@@ -328,6 +467,7 @@
                 ? `<span class="meta-category-tag">${escapeHtml(categoryLabel)}</span>`
                 : ""
             }
+            ${renderLangTag(item.lang)}
             <span class="meta-source">${escapeHtml(item.source)}</span>
             <span class="meta-dot">•</span>
             <span>${escapeHtml(item.time_display)}</span>
@@ -354,7 +494,6 @@
     const query = normalizeText(state.searchQuery.trim());
     const isSearching = query.length > 0;
 
-    // Global arama veya tum kategorilerden Kaydedilenler gorunumu
     if (isSearching || state.savedOnly) {
       const matches = [];
       (state.data.categories || []).forEach((cat) => {
@@ -377,7 +516,6 @@
         ? `Arama: "${state.searchQuery.trim()}"`
         : "Kaydedilen Haberler";
       els.activeSectionMeta.textContent = `${matches.length} haber`;
-      els.markCategoryReadBtn.hidden = true;
 
       if (matches.length === 0) {
         els.newsContainer.innerHTML = `<div class="empty-state">${
@@ -398,7 +536,6 @@
       return;
     }
 
-    // Normal kategori gorunumu
     const cat = getActiveCategoryObj();
     if (!cat) {
       els.newsContainer.innerHTML = `<div class="empty-state">Kategori verisi bulunamadı.</div>`;
@@ -414,11 +551,6 @@
     els.activeSectionTitle.textContent = cat.label;
     els.activeSectionMeta.textContent = `${items.length} haber`;
 
-    const hasUnreadInCat = (cat.items || []).some(
-      (item) => !state.readUrls.has(item.url)
-    );
-    els.markCategoryReadBtn.hidden = !hasUnreadInCat;
-
     if (items.length === 0) {
       els.newsContainer.innerHTML = `<div class="empty-state">Seçili filtrelere uygun haber bulunamadı.</div>`;
       return;
@@ -426,8 +558,8 @@
 
     const featured = items.find((item) => item.featured) || items[0];
     const rest = items.filter((item) => item !== featured);
-    const featuredRead = state.readUrls.has(featured.url);
-    const featuredSaved = state.savedUrls.has(featured.url);
+    const featuredRead = isReadUrl(featured.url);
+    const featuredSaved = isSavedUrl(featured.url);
 
     const featuredHtml = `
       <article class="featured-article ${featuredRead ? "is-read" : ""}">
@@ -456,6 +588,7 @@
         </a>
         <div class="card-footer-row">
           <div class="meta-row">
+            ${renderLangTag(featured.lang)}
             <span class="meta-source">${escapeHtml(featured.source)}</span>
             <span class="meta-dot">•</span>
             <span>${escapeHtml(featured.time_display)}</span>
@@ -534,8 +667,8 @@
 
     els.videoList.innerHTML = videos
       .map((v) => {
-        const isWatched = state.readUrls.has(v.url);
-        const isSaved = state.savedUrls.has(v.url);
+        const isWatched = isReadUrl(v.url);
+        const isSaved = isSavedUrl(v.url);
 
         return `
           <article class="video-card ${isWatched ? "is-read" : ""}">
@@ -556,7 +689,7 @@
                 ${
                   isWatched
                     ? `<span class="watched-overlay"><span class="watched-overlay-pill">✓ İZLENDİ</span></span>`
-                    : ""
+                    : `<span class="play-hint" aria-hidden="true">▶</span>`
                 }
               </a>
               <div class="video-info">
@@ -596,8 +729,6 @@
   }
 
   function renderFilterStatus() {
-    const readCount = state.readUrls.size;
-    els.resetReadBtn.hidden = readCount === 0;
     els.clearSearchBtn.hidden = state.searchQuery.length === 0;
     els.savedCountBadge.textContent = String(state.savedUrls.size);
 
@@ -617,7 +748,7 @@
     }
 
     if (state.searchQuery.trim().length > 0) {
-      els.filterStatus.textContent = "Global arama aktif";
+      els.filterStatus.textContent = "Global arama";
     } else if (state.savedOnly) {
       els.filterStatus.textContent = "Kaydedilenler";
     } else if (state.unreadOnly || state.newOnly || state.selectedSource !== "all") {
@@ -651,7 +782,6 @@
       els.savedOnlyToggle.checked = false;
     }
     renderAll();
-    // Kategori degisince orta ve sag sutunun kaydirmasini basa al
     els.newsContainer.scrollTop = 0;
     els.videoList.scrollTop = 0;
   }
@@ -672,13 +802,11 @@
       });
     });
 
-    // Arsiv sayisi degisimi
     els.archiveSelect.addEventListener("change", (e) => {
       state.selectedIssue = e.target.value || "latest";
       loadIssueData(state.selectedIssue);
     });
 
-    // Veriyi onbelleksiz yenile
     els.refreshDataBtn.addEventListener("click", () => {
       loadArchiveIndex();
       loadIssueData(state.selectedIssue, true);
@@ -696,66 +824,24 @@
       renderAll();
     });
 
-    // Klavye kisayollari: "/" arama, "1-6" kategoriler, "Esc" temizle
-    document.addEventListener("keydown", (e) => {
-      const inField = ["INPUT", "TEXTAREA", "SELECT"].includes(
-        document.activeElement.tagName
-      );
-      if (e.key === "/" && !inField) {
-        e.preventDefault();
-        els.searchInput.focus();
-      } else if (e.key === "Escape" && document.activeElement === els.searchInput) {
-        if (state.searchQuery) {
-          state.searchQuery = "";
-          els.searchInput.value = "";
-          renderAll();
-        }
-        els.searchInput.blur();
-      } else if (!inField && !e.ctrlKey && !e.altKey && !e.metaKey && /^[1-9]$/.test(e.key)) {
-        const idx = Number(e.key) - 1;
-        const cats = state.data && state.data.categories ? state.data.categories : [];
-        if (cats[idx]) {
-          selectCategory(cats[idx].key);
-        }
-      }
+    // Tek merkezli Temizle menusu
+    els.resetMenuTrigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isOpen = !els.resetMenuDropdown.hidden;
+      setResetMenuOpen(!isOpen);
     });
 
-    els.sourceFilter.addEventListener("change", (e) => {
-      state.selectedSource = e.target.value;
-      renderAll();
+    els.resetMenuDropdown.addEventListener("click", (e) => {
+      const btn = e.target.closest(".reset-menu-item");
+      if (!btn) return;
+      handleResetAction(btn.getAttribute("data-reset-action"));
     });
 
-    els.unreadOnlyToggle.addEventListener("change", (e) => {
-      state.unreadOnly = e.target.checked;
-      renderAll();
-    });
-
-    els.newOnlyToggle.addEventListener("change", (e) => {
-      state.newOnly = e.target.checked;
-      renderAll();
-    });
-
-    els.savedOnlyToggle.addEventListener("change", (e) => {
-      state.savedOnly = e.target.checked;
-      renderAll();
-    });
-
-    els.resetReadBtn.addEventListener("click", () => {
-      state.readUrls.clear();
-      saveUrlSet(READ_STORAGE_KEY, state.readUrls);
-      renderAll();
-    });
-
-    els.markCategoryReadBtn.addEventListener("click", () => {
-      const cat = getActiveCategoryObj();
-      if (!cat) return;
-      (cat.items || []).forEach((item) => state.readUrls.add(item.url));
-      saveUrlSet(READ_STORAGE_KEY, state.readUrls);
-      renderAll();
-    });
-
-    // Link tiklama -> okundu/izlendi, hizli butonlar -> toggle
     document.addEventListener("click", (e) => {
+      if (!els.resetMenuDropdown.hidden && !els.resetMenuWrap.contains(e.target)) {
+        setResetMenuOpen(false);
+      }
+
       const toggleReadBtn = e.target.closest(".js-toggle-read");
       if (toggleReadBtn) {
         e.preventDefault();
@@ -784,6 +870,53 @@
       if (link) {
         markAsRead(link.getAttribute("data-url"));
       }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      const inField = ["INPUT", "TEXTAREA", "SELECT"].includes(
+        document.activeElement.tagName
+      );
+      if (e.key === "Escape") {
+        if (!els.resetMenuDropdown.hidden) {
+          setResetMenuOpen(false);
+          return;
+        }
+        if (document.activeElement === els.searchInput) {
+          if (state.searchQuery) {
+            state.searchQuery = "";
+            els.searchInput.value = "";
+            renderAll();
+          }
+          els.searchInput.blur();
+        }
+      } else if (e.key === "/" && !inField) {
+        e.preventDefault();
+        els.searchInput.focus();
+      } else if (!inField && !e.ctrlKey && !e.altKey && !e.metaKey && /^[1-9]$/.test(e.key)) {
+        const idx = Number(e.key) - 1;
+        const cats = state.data && state.data.categories ? state.data.categories : [];
+        if (cats[idx]) selectCategory(cats[idx].key);
+      }
+    });
+
+    els.sourceFilter.addEventListener("change", (e) => {
+      state.selectedSource = e.target.value;
+      renderAll();
+    });
+
+    els.unreadOnlyToggle.addEventListener("change", (e) => {
+      state.unreadOnly = e.target.checked;
+      renderAll();
+    });
+
+    els.newOnlyToggle.addEventListener("change", (e) => {
+      state.newOnly = e.target.checked;
+      renderAll();
+    });
+
+    els.savedOnlyToggle.addEventListener("change", (e) => {
+      state.savedOnly = e.target.checked;
+      renderAll();
     });
   }
 
@@ -826,7 +959,7 @@
         renderArchiveOptions();
       }
     } catch {
-      // Arsiv henuz yoksa sessizce sadece Guncel kalsin
+      // Arsiv henuz yoksa sessizce devam et
     }
   }
 

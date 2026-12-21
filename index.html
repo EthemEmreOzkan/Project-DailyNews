@@ -17,18 +17,20 @@
     <!-- Sabit Ust Masthead -->
     <header class="masthead">
       <div class="masthead-meta masthead-left">
-        <span id="today-date">Yükleniyor...</span>
+        <span id="today-date" class="dateline">Yükleniyor...</span>
         <div class="archive-picker-wrap">
-          <label for="archive-select" class="archive-label">Sayı:</label>
+          <label for="archive-select" class="archive-label">Sayı</label>
           <select id="archive-select" class="archive-select" title="Son 14 günün sayılarına geç">
             <option value="latest">Güncel</option>
           </select>
         </div>
       </div>
+
       <div class="masthead-brand">
         <h1 class="masthead-title">THE DAILY GAZETTE</h1>
-        <p class="masthead-edition">KİŞİSEL GÜNLÜK BÜLTEN</p>
+        <p class="masthead-edition">KİŞİSEL GÜNLÜK BÜLTEN · GAMEDEV, TECH &amp; GÜNDEM</p>
       </div>
+
       <div class="masthead-meta masthead-right">
         <div class="update-row">
           <span id="last-updated">Son Güncelleme: —</span>
@@ -46,7 +48,7 @@
       </div>
     </header>
 
-    <!-- Sabit Sorgu ve Filtre Paneli -->
+    <!-- Sabit Sorgu, Filtre ve Tek Merkezli Temizle Paneli -->
     <section class="query-bar" aria-label="Arama ve Filtreler">
       <div class="search-wrap">
         <span class="search-icon" aria-hidden="true">⌕</span>
@@ -93,15 +95,39 @@
 
         <span id="filter-status" class="filter-status"></span>
 
-        <button
-          type="button"
-          id="reset-read-btn"
-          class="text-action-btn"
-          title="Okundu ve izlendi işaretlerini sıfırla"
-          hidden
-        >
-          Geçmişi sıfırla
-        </button>
+        <!-- Tek Merkezli Stabil Reset / Temizle Menusu -->
+        <div class="reset-menu-wrap" id="reset-menu-wrap">
+          <button
+            type="button"
+            id="reset-menu-trigger"
+            class="reset-menu-trigger"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            title="Okundu ve eski gün önbellek yönetimi"
+          >
+            <span>Temizle</span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <div id="reset-menu-dropdown" class="reset-menu-dropdown" role="menu" hidden>
+            <button type="button" class="reset-menu-item" data-reset-action="mark-category" role="menuitem">
+              <span class="reset-item-title">Bu kategoriyi okundu yap</span>
+              <span class="reset-item-desc">Aktif kategorideki tüm haberleri kapat</span>
+            </button>
+            <button type="button" class="reset-menu-item" data-reset-action="mark-all" role="menuitem">
+              <span class="reset-item-title">Tüm bugünkü akışı okundu yap</span>
+              <span class="reset-item-desc">Tüm kategoriler ve videoları okundu işaretle</span>
+            </button>
+            <div class="reset-menu-divider"></div>
+            <button type="button" class="reset-menu-item" data-reset-action="prune-old" role="menuitem">
+              <span class="reset-item-title">Eski günlerin verilerini temizle</span>
+              <span class="reset-item-desc">Bugünkü listede olmayan eski kayıtları sil</span>
+            </button>
+            <button type="button" class="reset-menu-item is-danger" data-reset-action="reset-all" role="menuitem">
+              <span class="reset-item-title">Tüm okundu geçmişini sıfırla</span>
+              <span class="reset-item-desc">Tüm okundu/izlendi işaretlerini kaldır</span>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -118,7 +144,7 @@
         </div>
       </aside>
 
-      <!-- Orta Sutun: Manset + 2 Sutunlu Haber Akisi -->
+      <!-- Orta Sutun: Manset + 2 Sutunlu Gazete Haber Akisi -->
       <section class="col-pane col-center" aria-label="Haber Akışı">
         <div class="center-header">
           <div class="center-header-title">
@@ -127,14 +153,6 @@
           </div>
           <div class="center-header-actions">
             <span id="active-section-meta" class="section-meta"></span>
-            <button
-              type="button"
-              id="mark-category-read-btn"
-              class="mini-btn"
-              title="Bu kategorideki tüm haberleri okundu işaretle"
-            >
-              ✓ Tümünü okundu yap
-            </button>
           </div>
         </div>
 
@@ -166,6 +184,9 @@
       </aside>
     </main>
   </div>
+
+  <!-- Minimal Bildirim Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="app.js" defer></script>
 </body>

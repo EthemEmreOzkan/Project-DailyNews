@@ -18,19 +18,46 @@
       "icon": "mobile",
       "sources": [
         {
-          "name": "PocketGamer.biz",
-          "url": "https://www.pocketgamer.biz/rss/",
-          "priority": 1
-        },
-        {
           "name": "Mobidictum",
           "url": "https://mobidictum.com/feed/",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
+        },
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/rss/",
+          "priority": 1,
+          "lang": "en"
         },
         {
           "name": "MobileGamer.biz",
           "url": "https://mobilegamer.biz/feed/",
-          "priority": 2
+          "priority": 1,
+          "lang": "en"
+        },
+        {
+          "name": "Deconstructor of Fun",
+          "url": "https://www.deconstructoroffun.com/blog?format=rss",
+          "priority": 1,
+          "lang": "en"
+        },
+        {
+          "name": "GameAnalytics",
+          "url": "https://www.gameanalytics.com/blog/rss.xml",
+          "priority": 2,
+          "lang": "en"
+        },
+        {
+          "name": "Naavik",
+          "url": "https://naavik.co/feed/",
+          "priority": 2,
+          "lang": "en"
+        },
+        {
+          "name": "Game World Observer",
+          "url": "https://gameworldobserver.com/feed",
+          "priority": 2,
+          "lang": "en"
         }
       ],
       "youtube": [
@@ -49,6 +76,14 @@
         {
           "name": "Disket Kutusu",
           "channel_id": "UCCD5FzMEqbAI_w1OpRWzahQ"
+        },
+        {
+          "name": "3DMadMax",
+          "channel_id": "UCEPkaFE311rKy9xQ3dW52sg"
+        },
+        {
+          "name": "Vali",
+          "channel_id": "UCUz1aQETeiD7GoWj1BQFhxQ"
         },
         {
           "name": "Pocket Gamer",
@@ -65,24 +100,64 @@
       "icon": "gamepad",
       "sources": [
         {
-          "name": "PC Gamer",
-          "url": "https://www.pcgamer.com/rss/",
-          "priority": 1
-        },
-        {
-          "name": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/feed",
-          "priority": 1
+          "name": "IGN Türkiye",
+          "url": "https://tr.ign.com/feed.xml",
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "Merlin'in Kazanı",
           "url": "https://www.merlininkazani.com/rss",
-          "priority": 2
+          "priority": 1,
+          "lang": "tr"
+        },
+        {
+          "name": "Turuncu Levye",
+          "url": "https://www.turunculevye.com/feed/",
+          "priority": 1,
+          "lang": "tr"
+        },
+        {
+          "name": "SaveButonu",
+          "url": "https://savebutonu.com/feed/",
+          "priority": 2,
+          "lang": "tr"
         },
         {
           "name": "Mobidictum",
           "url": "https://mobidictum.com/feed/",
-          "priority": 2
+          "priority": 2,
+          "lang": "tr"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/rss.xml",
+          "priority": 1,
+          "lang": "en"
+        },
+        {
+          "name": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/feed",
+          "priority": 2,
+          "lang": "en"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/rss/",
+          "priority": 2,
+          "lang": "en"
+        },
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/feed",
+          "priority": 2,
+          "lang": "en"
+        },
+        {
+          "name": "Unity Blog",
+          "url": "https://blog.unity.com/feed",
+          "priority": 2,
+          "lang": "en"
         }
       ],
       "youtube": [
@@ -101,6 +176,14 @@
         {
           "name": "Disket Kutusu",
           "channel_id": "UCCD5FzMEqbAI_w1OpRWzahQ"
+        },
+        {
+          "name": "3DMadMax",
+          "channel_id": "UCEPkaFE311rKy9xQ3dW52sg"
+        },
+        {
+          "name": "Vali",
+          "channel_id": "UCUz1aQETeiD7GoWj1BQFhxQ"
         },
         {
           "name": "gameranx",
@@ -123,17 +206,20 @@
         {
           "name": "OpenAI News",
           "url": "https://openai.com/news/rss.xml",
-          "priority": 1
+          "priority": 1,
+          "lang": "en"
         },
         {
           "name": "TechCrunch AI",
           "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-          "priority": 1
+          "priority": 1,
+          "lang": "en"
         },
         {
           "name": "The Verge AI",
           "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-          "priority": 2
+          "priority": 2,
+          "lang": "en"
         }
       ],
       "youtube": [
@@ -166,23 +252,40 @@
         {
           "name": "Webtekno",
           "url": "https://www.webtekno.com/rss.xml",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
+        },
+        {
+          "name": "DonanımHaber",
+          "url": "https://www.donanimhaber.com/rss/tum/",
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/feed/",
-          "priority": 1
+          "priority": 2,
+          "lang": "en"
         },
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/rss/index.xml",
-          "priority": 2
+          "priority": 2,
+          "lang": "en"
         }
       ],
       "youtube": [
         {
           "name": "Webtekno",
           "channel_id": "UCIw9uiVhJtpzkyQLOOpbjrg"
+        },
+        {
+          "name": "Arman Acar",
+          "channel_id": "UC1fpSmUMbvnihyKbEZ3ncgg"
+        },
+        {
+          "name": "Bebar Bilim",
+          "channel_id": "UCDTSUkdlbcgEU-IGH_mHgmw"
         },
         {
           "name": "Evrim Ağacı",
@@ -209,25 +312,37 @@
         {
           "name": "Evrim Ağacı",
           "url": "https://evrimagaci.org/rss.xml",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "MIT Technology Review",
           "url": "https://www.technologyreview.com/feed/",
-          "priority": 1
+          "priority": 1,
+          "lang": "en"
         },
         {
           "name": "Quanta Magazine",
           "url": "https://api.quantamagazine.org/feed/",
-          "priority": 2
+          "priority": 2,
+          "lang": "en"
         },
         {
           "name": "Aeon",
           "url": "https://aeon.co/feed.rss",
-          "priority": 2
+          "priority": 2,
+          "lang": "en"
         }
       ],
       "youtube": [
+        {
+          "name": "Bebar Bilim",
+          "channel_id": "UCDTSUkdlbcgEU-IGH_mHgmw"
+        },
+        {
+          "name": "Arman Acar",
+          "channel_id": "UC1fpSmUMbvnihyKbEZ3ncgg"
+        },
         {
           "name": "Evrim Ağacı",
           "channel_id": "UCatnasFAiXUvWwH8NlSdd3A"
@@ -249,22 +364,26 @@
         {
           "name": "BBC Türkçe",
           "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "Euronews Türkçe",
           "url": "https://tr.euronews.com/rss",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "DW Türkçe",
           "url": "https://rss.dw.com/xml/rss-tur-all",
-          "priority": 2
+          "priority": 2,
+          "lang": "tr"
         },
         {
           "name": "The Guardian World",
           "url": "https://www.theguardian.com/world/rss",
-          "priority": 2
+          "priority": 2,
+          "lang": "en"
         }
       ],
       "youtube": [
@@ -289,22 +408,26 @@
         {
           "name": "Anadolu Ajansı",
           "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "NTV",
           "url": "https://www.ntv.com.tr/son-dakika.rss",
-          "priority": 1
+          "priority": 1,
+          "lang": "tr"
         },
         {
           "name": "Medyascope",
           "url": "https://medyascope.tv/feed/",
-          "priority": 2
+          "priority": 2,
+          "lang": "tr"
         },
         {
           "name": "Diken",
           "url": "https://www.diken.com.tr/feed/",
-          "priority": 2
+          "priority": 2,
+          "lang": "tr"
         }
       ],
       "youtube": [
