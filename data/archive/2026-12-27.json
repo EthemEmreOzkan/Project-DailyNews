@@ -1,0 +1,3035 @@
+{
+  "generated_at": "2026-12-27T14:08:34.002566+03:00",
+  "generated_at_display": "27.12.2026 14:08",
+  "previous_generated_at": "2026-12-26T23:07:13.210027+03:00",
+  "previous_generated_at_display": "26.12.2026 23:07",
+  "categories": [
+    {
+      "key": "mobile_gaming",
+      "label": "Mobil Oyun",
+      "icon": "mobile",
+      "sources": [
+        "Mobidictum",
+        "PocketGamer.biz",
+        "MobileGamer.biz",
+        "Deconstructor of Fun",
+        "GameAnalytics",
+        "Naavik",
+        "Game World Observer"
+      ],
+      "items": [
+        {
+          "title": "Netflix tests instantly playable mini-games on Android",
+          "url": "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/",
+          "source": "PocketGamer.biz",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-18T18:46:00+03:00",
+          "time_display": "18.12 18:46",
+          "summary": "Netflix has started testing instantly playable mini-games on mobile for select members in the US. As reported by What's on Netflix, the trial is limited to Android and covers a handful of bite-sized titles, at least five of which share...",
+          "featured": true,
+          "is_new": false
+        },
+        {
+          "title": "Official: Electronic Arts and Savvy Games Group Announce Merger",
+          "url": "https://gameworldobserver.com/2026/12/16/official-electronic-arts-and-savvy-games-group-announce-merger",
+          "source": "Game World Observer",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-16T17:14:19+03:00",
+          "time_display": "16.12 17:14",
+          "summary": "Now it’s Savvy Entertainment.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Nintendo is tightening the rules of the eShop — the company has taken on the fight against clones and low-quality games",
+          "url": "https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games",
+          "source": "Game World Observer",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-15T16:30:26+03:00",
+          "time_display": "15.12 16:30",
+          "summary": "Nintendo is set to update the guidelines for publishing games in its digital store, eShop. Simon Carless, the founder of GameDiscoverCo, shared a screenshot of the company’s documentation, and its authenticity was confirmed by Game...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Unreal Engine 5.9 has been released, featuring support for AI agents",
+          "url": "https://gameworldobserver.com/2026/12/14/unreal-engine-5-9-has-been-released-featuring-support-for-ai-agents",
+          "source": "Game World Observer",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-14T15:21:50+03:00",
+          "time_display": "14.12 15:21",
+          "summary": "Late last week, Epic Games released an enhanced version of Unreal Engine. Considering the company’s enthusiasm towards neural networks, it’s no surprise that this time, among other things, they decided to equip the engine with tools for...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Dressmaker Is a Glass of Water in Hell",
+          "url": "https://www.deconstructoroffun.com/blog/dressmaker-is-a-glass-of-water-in-hell",
+          "source": "Deconstructor of Fun",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-09T18:17:29+03:00",
+          "time_display": "09.12 18:17",
+          "summary": "Mobile stopped serving women gamers. Phillip Black talks with Dressmaker co-creators Sabrina Becker and Jonathan Hau-Yoon about how a five-person team proved the demand on Steam.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "How AI Is Rewriting the Game Porting Playbook",
+          "url": "https://naavik.co/ai-gaming/how-ai-is-rewriting-the-game-porting-playbook/",
+          "source": "Naavik",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-08T16:14:49+03:00",
+          "time_display": "08.12 16:14",
+          "summary": "Autumn 2026 featured an avalanche of AI-assisted game mashups shared across X in one entertaining meme after the next, as agentic decompilation gave users a quick way to reverse engineer games. Then came the biggest game launch in...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Zynga’s CPO Gets Told No for a Living",
+          "url": "https://www.deconstructoroffun.com/blog/zyngas-cpo-gets-told-no-for-a-living",
+          "source": "Deconstructor of Fun",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-07T23:19:54+03:00",
+          "time_display": "07.12 23:19",
+          "summary": "Zynga CPO Scott Koenigsberg on why a games company needs a CPO, whether AI shrinks the PM job, and why he never pushes his studios, even when he thinks they are wrong.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "GTA VI and Take-Two’s Post-Launch Future",
+          "url": "https://naavik.co/weekly-digest/gta-vi-and-take-twos-post-launch-future/",
+          "source": "Naavik",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-06T17:04:42+03:00",
+          "time_display": "06.12 17:04",
+          "summary": "Rockstar announced that GTA VI generated $3.79B in first-day retail sales. In context, GTA V took three days to cross $1B, although GTA V’s far more remarkable achievement came afterward. Based on our analysis of Take-Two’s annual...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Century Games Is Playing Puzzle Like It’s 4X",
+          "url": "https://www.deconstructoroffun.com/blog/century-games-playing-puzzle-like-its-4x",
+          "source": "Deconstructor of Fun",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-04T22:46:18+03:00",
+          "time_display": "04.12 22:46",
+          "summary": "Century Games became the world's second biggest mobile games publisher on 4X. Now it is using 4X money and methods to build a puzzle business.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "The Future of UA Creatives in Mobile F2P",
+          "url": "https://naavik.co/f2p-mobile/the-future-of-ua-creatives-in-mobile-f2p/",
+          "source": "Naavik",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-04T17:26:54+03:00",
+          "time_display": "04.12 17:26",
+          "summary": "The volume of new video creatives entering the mobile F2P market has risen sharply since Q1 2025. Across the global top-200 grossing games between Q1 2022 and Q3 2026, approximately 451K distinct video assets were first observed in Q3...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Ad ARPDAU is rising: The top performers climbed 54%. — GameAnalytics",
+          "url": "https://www.gameanalytics.com/blog/ad-arpdau-is-rising-2026",
+          "source": "GameAnalytics",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-01T17:03:25+03:00",
+          "time_display": "01.12 17:03",
+          "summary": "Ad revenue per DAU is up at every tier of the mobile market in 2026, with the top performers climbing fastest. Here’s what’s driving it.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Mobile playtime per DAU is down: Session length is what moved — GameAnalytics",
+          "url": "https://www.gameanalytics.com/blog/mobile-playtime-decline-session-length-not-frequency",
+          "source": "GameAnalytics",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-01T17:03:25+03:00",
+          "time_display": "01.12 17:03",
+          "summary": "Mobile daily playtime is down from two years ago. The decline isn’t about how often players open games. It’s about how long they stay per visit.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Why holiday seasons don’t drive mobile game spending the way you’d expect — GameAnalytics",
+          "url": "https://www.gameanalytics.com/blog/holiday-seasons-and-monetization",
+          "source": "GameAnalytics",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-01T17:03:25+03:00",
+          "time_display": "01.12 17:03",
+          "summary": "Black Friday and the broader holiday season reshape retail revenue every year. In mobile games, the impact is far smaller than most studios assume. Here’s what the data shows across Black Friday, Cyber Monday, Christmas, and the stretch...",
+          "featured": false,
+          "is_new": false
+        }
+      ],
+      "videos": [
+        {
+          "title": "The Young People - Official Teaser Trailer (2027) Heather Graham, Johnny Knoxville, Nicole Kidman",
+          "url": "https://www.youtube.com/watch?v=WwBNnw9VaeA",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/WwBNnw9VaeA/hqdefault.jpg",
+          "published_at": "2026-12-27T06:00:25+03:00",
+          "time_display": "06:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Armatus - Official Launch Trailer",
+          "url": "https://www.youtube.com/watch?v=OyBBiAV-t_I",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/OyBBiAV-t_I/hqdefault.jpg",
+          "published_at": "2026-12-27T05:00:14+03:00",
+          "time_display": "05:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Mirthwood - Official Seafarers DLC Release Date Announcement Trailer",
+          "url": "https://www.youtube.com/watch?v=kfEbeoaOJ3U",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/kfEbeoaOJ3U/hqdefault.jpg",
+          "published_at": "2026-12-27T04:00:35+03:00",
+          "time_display": "04:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Toxic Frontier - Official Demo Trailer",
+          "url": "https://www.youtube.com/watch?v=9b6wK_OU_D4",
+          "channel": "IGN",
+          "thumbnail": "https://i2.ytimg.com/vi/9b6wK_OU_D4/hqdefault.jpg",
+          "published_at": "2026-12-27T03:00:33+03:00",
+          "time_display": "03:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Muramasa: Revenant Blades - Official Kisuke Gameplay Trailer",
+          "url": "https://www.youtube.com/watch?v=vEEavfVOvwA",
+          "channel": "IGN",
+          "thumbnail": "https://i3.ytimg.com/vi/vEEavfVOvwA/hqdefault.jpg",
+          "published_at": "2026-12-27T02:00:40+03:00",
+          "time_display": "02:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Inkhaven - Official Announcement Trailer",
+          "url": "https://www.youtube.com/watch?v=eoobna6dIGg",
+          "channel": "IGN",
+          "thumbnail": "https://i2.ytimg.com/vi/eoobna6dIGg/hqdefault.jpg",
+          "published_at": "2026-12-27T01:00:24+03:00",
+          "time_display": "01:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "GTA 6: What Happens If Jason Neglects Lucia?",
+          "url": "https://www.youtube.com/watch?v=dNR8rJsg8nc",
+          "channel": "IGN",
+          "thumbnail": "https://i1.ytimg.com/vi/dNR8rJsg8nc/hqdefault.jpg",
+          "published_at": "2026-12-26T23:00:40+03:00",
+          "time_display": "26.12 23:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "GTA 6: Just Starting Out? Get These Powerful Weapons for FREE!",
+          "url": "https://www.youtube.com/watch?v=yWZjGpmnVic",
+          "channel": "IGN",
+          "thumbnail": "https://i2.ytimg.com/vi/yWZjGpmnVic/hqdefault.jpg",
+          "published_at": "2026-12-26T20:00:32+03:00",
+          "time_display": "26.12 20:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Villains - Exclusive Trailer (2027) Craig Fairbrass",
+          "url": "https://www.youtube.com/watch?v=C91GUTiiyGI",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/C91GUTiiyGI/hqdefault.jpg",
+          "published_at": "2026-12-26T19:00:07+03:00",
+          "time_display": "26.12 19:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Slay the Spire 2 - Everything Major Added Since Launch",
+          "url": "https://www.youtube.com/watch?v=oyJOtEbCJCw",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/oyJOtEbCJCw/hqdefault.jpg",
+          "published_at": "2026-12-26T19:00:01+03:00",
+          "time_display": "26.12 19:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "BUNU OYNADIĞIMA PİŞMANIM! 2026 YILININ EN İYİ VE EN KÖTÜ 32 OYUNUNU SEÇTİM!",
+          "url": "https://www.youtube.com/watch?v=vMDoOWct6F4",
+          "channel": "Enis Kirazoğlu",
+          "thumbnail": "https://i3.ytimg.com/vi/vMDoOWct6F4/hqdefault.jpg",
+          "published_at": "2026-12-26T17:19:14+03:00",
+          "time_display": "26.12 17:19",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "WITCHER 4'TEN DAHA ÇOK BEKLENEN BİR OYUN VAR!",
+          "url": "https://www.youtube.com/watch?v=oiT17eQRqes",
+          "channel": "Orhun Kayaalp",
+          "thumbnail": "https://i4.ytimg.com/vi/oiT17eQRqes/hqdefault.jpg",
+          "published_at": "2026-12-26T14:31:23+03:00",
+          "time_display": "26.12 14:31",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "HER GERİ DÖNÜŞ EFSANE OLAMAYABİLİYOR | Nerenin Pikseli #54",
+          "url": "https://www.youtube.com/watch?v=ydXHMSjhB60",
+          "channel": "Disket Kutusu",
+          "thumbnail": "https://i2.ytimg.com/vi/ydXHMSjhB60/hqdefault.jpg",
+          "published_at": "2026-12-25T18:30:19+03:00",
+          "time_display": "25.12 18:30",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    },
+    {
+      "key": "pc_gaming",
+      "label": "PC Oyunu",
+      "icon": "gamepad",
+      "sources": [
+        "IGN Türkiye",
+        "Merlin'in Kazanı",
+        "Turuncu Levye",
+        "SaveButonu",
+        "Mobidictum",
+        "Game Developer",
+        "GamesIndustry.biz",
+        "PC Gamer",
+        "Rock Paper Shotgun",
+        "Unity Blog"
+      ],
+      "items": [
+        {
+          "title": "Final Fantasy X Gelişmiş PC Sürümü ile Daha Modern Hale Geldi",
+          "url": "https://www.merlininkazani.com/final-fantasy-x-gelismis-pc-surumu-ile-daha-modern-hale-geldi-haber-265396",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:23:00+03:00",
+          "time_display": "13:23",
+          "summary": "Oyuncu topluluğunun çabaları ile hazırlanan Final Fantasy X gelişmiş PC sürümü ile modern özellikler oyuna dahil edildi. Artık göze daha çok hitap ediyor.",
+          "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "Yeni STALKER Path Tracing Modu Duyuruldu! İşte Detaylar",
+          "url": "https://www.merlininkazani.com/yeni-stalker-path-tracing-modu-duyuruldu-iste-detaylar-haber-265395",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:01:00+03:00",
+          "time_display": "11:01",
+          "summary": "Orijinal oyundaki yağmur efektini çok daha gerçekçi bir hale getirecek olan yeni STALKER Path Tracing modu geliyor. 2027 yılında yayınlanması planlanıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Capcom'un Yapmadığını Modcular Yaptı! İlk Dead Rising'e Co-op Geldi",
+          "url": "https://www.merlininkazani.com/capcom-un-yapmadigini-modcular-yapti-ilk-dead-rising-e-co-op-geldi-haber-265394",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T09:19:00+03:00",
+          "time_display": "09:19",
+          "summary": "Dead Rising, yıllar sonra hayran yapımı bir modla bölünmüş ekran desteğine kavuştu. Üstelik oyuncular zombilere karşı farklı karakterlerle mücadele edebiliyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Rockstar'ın Yapmadığını Hayranları Yaptı! Red Dead Redemption 2'ye Zombiler Geldi",
+          "url": "https://www.merlininkazani.com/rockstar-in-yapmadigini-hayranlari-yapti-red-dead-redemption-2-ye-zombiler-geldi-haber-265393",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T09:14:00+03:00",
+          "time_display": "09:14",
+          "summary": "Red Dead Redemption 2, Undead Damnation moduyla bu kez zombi istilasına sahne oluyor. Modda oyuncuları zombilerin yanı sıra başka yaratıklar da bekliyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Clayface Film İncelemesi: Her İnsan Hem Masum Hem Canavardır",
+          "url": "https://www.merlininkazani.com/clayface-sinema-265392",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T08:51:00+03:00",
+          "time_display": "08:51",
+          "summary": "DC evreninin karanlık yüzüne odaklanan Clayface, Matt Hagen'ın trajik hikayesini beden korkusuyla buluşturuyor. Peki bu farklı yaklaşım ne kadar işe yarıyor?",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Yapay Zekayla Üç Saatte Geliştirilen FPS Oyunu TORDAM Yayınlandı",
+          "url": "https://www.merlininkazani.com/yapay-zekayla-uc-saatte-gelistirilen-fps-oyunu-tordam-yayinlandi-haber-265391",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T08:39:00+03:00",
+          "time_display": "08:39",
+          "summary": "TORDAM, yapay zeka araçları kullanılarak üç saatte geliştirildi. Tarayıcı üzerinden oynanabilen FPS oyunu, arkadaşlarınızla karşılaşmanıza da imkan tanıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "PlayStation'ın Efsane Oyunu LittleBigPlanet Android'e Geldi!",
+          "url": "https://www.merlininkazani.com/playstation-in-efsane-oyunu-littlebigplanet-android-e-geldi-haber-265390",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T07:18:00+03:00",
+          "time_display": "07:18",
+          "summary": "LittleBigPlanet, hayran yapımı yeni projeyle Android cihazlara taşındı. Üstelik serinin farklı oyunlarını mobil cihazlarda oynamak için alternatifler de var.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Steam Deck Satışlarında Büyük Çöküş!",
+          "url": "https://www.merlininkazani.com/steam-deck-satislarinda-buyuk-cokus-teknoloji-265389",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T07:15:00+03:00",
+          "time_display": "07:15",
+          "summary": "Steam Deck satışları, 2026 yılında ciddi bir gerileme yaşamış olabilir. El konsoluna ilişkin tahminler, bu düşüşün arkasındaki olası nedenleri de gösteriyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Sony'nin Yapmadığını Modcular Yaptı! PS5 Artık PS3 Disklerini Açıyor",
+          "url": "https://www.merlininkazani.com/sony-nin-yapmadigini-modcular-yapti-ps5-artik-ps3-disklerini-aciyor-haber-265388",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T07:11:00+03:00",
+          "time_display": "07:11",
+          "summary": "PS5, hayran yapımı bir emülatör sayesinde artık orijinal PS3 disklerini çalıştırabiliyor. Üstelik proje, eski oyunlara günümüz teknolojilerini de getiriyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Zeverland Erken Erişim Tarihi Açıklandı",
+          "url": "https://www.merlininkazani.com/zeverland-erken-erisim-tarihi-aciklandi-haber-265387",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T05:14:00+03:00",
+          "time_display": "05:14",
+          "summary": "Zeverland erken erişim tarihi sonunda açıklandı. Zombi istilası sırasında hayatta kalmaya çalışacağımız yapım, oyunculara oldukça özgür bir deneyim sunacak.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "AfterZero: The Last Drive'ın Yeni Oynanış Fragmanı Yayınlandı",
+          "url": "https://www.merlininkazani.com/afterzero-the-last-drive-in-yeni-oynanis-fragmani-yayinlandi-haber-265386",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T05:11:00+03:00",
+          "time_display": "05:11",
+          "summary": "AfterZero: The Last Drive için yayınlanan fragman, oyuncuların dondurucu soğukta hayatta kalabilmek adına kullanacağı aracın yeteneklerini gözler önüne seriyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Werwulf'un Gizlenen Kurt Adam Tasarımı Sızdırıldı",
+          "url": "https://www.merlininkazani.com/werwulf-un-gizlenen-kurt-adam-tasarimi-sizdirildi-sinema-265385",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T05:07:00+03:00",
+          "time_display": "05:07",
+          "summary": "Werwulf, tanıtım sürecinde büyük bir özenle gizlenen kurt adam tasarımıyla merak uyandırmıştı. Sızdırılan yeni görüntüler, sonunda bu gizemi ortadan kaldırdı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "500 Bin Steam Yorumu İncelendi! Oyuncular Yapay Zekaya Ne Diyor?",
+          "url": "https://www.merlininkazani.com/500-bin-steam-yorumu-incelendi-oyuncular-yapay-zekaya-ne-diyor-haber-265384",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T05:02:00+03:00",
+          "time_display": "05:02",
+          "summary": "500 bini aşkın Steam yorumunu inceleyen araştırmacılar, oyuncuların yapay zeka konusundaki düşüncelerini ortaya çıkardı. Sonuçlarda ilginç ayrıntılar da var.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "179 TL Değerindeki Epic Games Store Oyunları Ücretsiz Oldu",
+          "url": "https://www.merlininkazani.com/179-tl-degerindeki-epic-games-store-oyunlari-ucretsiz-oldu-haber-265383",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T01:01:00+03:00",
+          "time_display": "01:01",
+          "summary": "Günlük ücretsiz oyunların yanı sıra, psikolojik korku türündeki Epic Games Store oyunları da sınırlı süreli ücretsiz hale getirildi. Zaman varken kaçırmayın.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Rockstar Games GTA 6'ya Çaktırmadan Yeni Özellik Eklemiş",
+          "url": "https://www.merlininkazani.com/rockstar-games-gta-6-ya-caktirmadan-yeni-ozellik-eklemis-haber-265381",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T00:43:00+03:00",
+          "time_display": "00:43",
+          "summary": "Tex2 tarafından rapor edilene göre, oyuncuların uzun zamandır şikayet ettiği bir özellik için, Rockstar Games GTA 6'ya dikkat çeken bir ayarı ekliyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "1000 TL Değerindeki Epic Games Store Oyunu Ücretsiz Oldu",
+          "url": "https://www.merlininkazani.com/1000-tl-degerindeki-epic-games-store-oyunu-ucretsiz-oldu-haber-265382",
+          "source": "Merlin'in Kazanı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T00:00:00+03:00",
+          "time_display": "00:00",
+          "summary": "Bugünün ücretsiz Epic Games Store oyunu bizlere bir kez daha farklı bir deneyim sunacak. Müziğin yasak olduğu bir dönemde geçen oyunu kaçırmamanızı öneriyoruz.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "The third RPS Christmas Cracker 2026",
+          "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+          "source": "Rock Paper Shotgun",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T13:00:00+03:00",
+          "time_display": "13:00",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Best deals on gaming laptops",
+          "url": "https://www.pcgamer.com/gaming-laptop-deals/",
+          "source": "PC Gamer",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T15:15:06+03:00",
+          "time_display": "26.12 15:15",
+          "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+          "source": "PC Gamer",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T15:00:00+03:00",
+          "time_display": "26.12 15:00",
+          "summary": "Yes, the new Intel handheld chips are really that good right now.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
+          "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+          "source": "Rock Paper Shotgun",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T15:00:00+03:00",
+          "time_display": "26.12 15:00",
+          "summary": "Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why Troubleshooter: Abandoned...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+          "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+          "source": "GamesIndustry.biz",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T14:55:00+03:00",
+          "time_display": "26.12 14:55",
+          "summary": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more",
+          "featured": false,
+          "is_new": false
+        }
+      ],
+      "videos": [
+        {
+          "title": "The Young People - Official Teaser Trailer (2027) Heather Graham, Johnny Knoxville, Nicole Kidman",
+          "url": "https://www.youtube.com/watch?v=WwBNnw9VaeA",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/WwBNnw9VaeA/hqdefault.jpg",
+          "published_at": "2026-12-27T06:00:25+03:00",
+          "time_display": "06:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Armatus - Official Launch Trailer",
+          "url": "https://www.youtube.com/watch?v=OyBBiAV-t_I",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/OyBBiAV-t_I/hqdefault.jpg",
+          "published_at": "2026-12-27T05:00:14+03:00",
+          "time_display": "05:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Mirthwood - Official Seafarers DLC Release Date Announcement Trailer",
+          "url": "https://www.youtube.com/watch?v=kfEbeoaOJ3U",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/kfEbeoaOJ3U/hqdefault.jpg",
+          "published_at": "2026-12-27T04:00:35+03:00",
+          "time_display": "04:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Toxic Frontier - Official Demo Trailer",
+          "url": "https://www.youtube.com/watch?v=9b6wK_OU_D4",
+          "channel": "IGN",
+          "thumbnail": "https://i2.ytimg.com/vi/9b6wK_OU_D4/hqdefault.jpg",
+          "published_at": "2026-12-27T03:00:33+03:00",
+          "time_display": "03:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Muramasa: Revenant Blades - Official Kisuke Gameplay Trailer",
+          "url": "https://www.youtube.com/watch?v=vEEavfVOvwA",
+          "channel": "IGN",
+          "thumbnail": "https://i3.ytimg.com/vi/vEEavfVOvwA/hqdefault.jpg",
+          "published_at": "2026-12-27T02:00:40+03:00",
+          "time_display": "02:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Inkhaven - Official Announcement Trailer",
+          "url": "https://www.youtube.com/watch?v=eoobna6dIGg",
+          "channel": "IGN",
+          "thumbnail": "https://i2.ytimg.com/vi/eoobna6dIGg/hqdefault.jpg",
+          "published_at": "2026-12-27T01:00:24+03:00",
+          "time_display": "01:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "GTA 6: What Happens If Jason Neglects Lucia?",
+          "url": "https://www.youtube.com/watch?v=dNR8rJsg8nc",
+          "channel": "IGN",
+          "thumbnail": "https://i1.ytimg.com/vi/dNR8rJsg8nc/hqdefault.jpg",
+          "published_at": "2026-12-26T23:00:40+03:00",
+          "time_display": "26.12 23:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "GTA 6: Just Starting Out? Get These Powerful Weapons for FREE!",
+          "url": "https://www.youtube.com/watch?v=yWZjGpmnVic",
+          "channel": "IGN",
+          "thumbnail": "https://i2.ytimg.com/vi/yWZjGpmnVic/hqdefault.jpg",
+          "published_at": "2026-12-26T20:00:32+03:00",
+          "time_display": "26.12 20:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Villains - Exclusive Trailer (2027) Craig Fairbrass",
+          "url": "https://www.youtube.com/watch?v=C91GUTiiyGI",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/C91GUTiiyGI/hqdefault.jpg",
+          "published_at": "2026-12-26T19:00:07+03:00",
+          "time_display": "26.12 19:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Slay the Spire 2 - Everything Major Added Since Launch",
+          "url": "https://www.youtube.com/watch?v=oyJOtEbCJCw",
+          "channel": "IGN",
+          "thumbnail": "https://i4.ytimg.com/vi/oyJOtEbCJCw/hqdefault.jpg",
+          "published_at": "2026-12-26T19:00:01+03:00",
+          "time_display": "26.12 19:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "GTA 6: 30 Details That Go WAY Too Far",
+          "url": "https://www.youtube.com/watch?v=HFQ-nVgok_s",
+          "channel": "gameranx",
+          "thumbnail": "https://i1.ytimg.com/vi/HFQ-nVgok_s/hqdefault.jpg",
+          "published_at": "2026-12-26T17:30:50+03:00",
+          "time_display": "26.12 17:30",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "BUNU OYNADIĞIMA PİŞMANIM! 2026 YILININ EN İYİ VE EN KÖTÜ 32 OYUNUNU SEÇTİM!",
+          "url": "https://www.youtube.com/watch?v=vMDoOWct6F4",
+          "channel": "Enis Kirazoğlu",
+          "thumbnail": "https://i3.ytimg.com/vi/vMDoOWct6F4/hqdefault.jpg",
+          "published_at": "2026-12-26T17:19:14+03:00",
+          "time_display": "26.12 17:19",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "WITCHER 4'TEN DAHA ÇOK BEKLENEN BİR OYUN VAR!",
+          "url": "https://www.youtube.com/watch?v=oiT17eQRqes",
+          "channel": "Orhun Kayaalp",
+          "thumbnail": "https://i4.ytimg.com/vi/oiT17eQRqes/hqdefault.jpg",
+          "published_at": "2026-12-26T14:31:23+03:00",
+          "time_display": "26.12 14:31",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "This Survival Game Looks TOO Real, New STAR WARS Game Project & MORE",
+          "url": "https://www.youtube.com/watch?v=EscdXEM9VaQ",
+          "channel": "gameranx",
+          "thumbnail": "https://i2.ytimg.com/vi/EscdXEM9VaQ/hqdefault.jpg",
+          "published_at": "2026-12-25T20:00:01+03:00",
+          "time_display": "25.12 20:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "HER GERİ DÖNÜŞ EFSANE OLAMAYABİLİYOR | Nerenin Pikseli #54",
+          "url": "https://www.youtube.com/watch?v=ydXHMSjhB60",
+          "channel": "Disket Kutusu",
+          "thumbnail": "https://i2.ytimg.com/vi/ydXHMSjhB60/hqdefault.jpg",
+          "published_at": "2026-12-25T18:30:19+03:00",
+          "time_display": "25.12 18:30",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    },
+    {
+      "key": "ai",
+      "label": "Yapay Zeka",
+      "icon": "sparkle",
+      "sources": [
+        "OpenAI News",
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "items": [
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch AI",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-27T00:30:32+03:00",
+          "time_display": "00:30",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-21T03:00:00+03:00",
+          "time_display": "21.12 03:00",
+          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "OpenAI News",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-21T03:00:00+03:00",
+          "time_display": "21.12 03:00",
+          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI News",
+          "priority": 1,
+          "lang": "en",
+          "published_at": "2026-12-18T03:00:00+03:00",
+          "time_display": "18.12 03:00",
+          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+          "featured": false,
+          "is_new": false
+        }
+      ],
+      "videos": [
+        {
+          "title": "ChatGPT mi Claude mu Daha İyi Editör? (Astra 6.3 vs Opus 5.6)",
+          "url": "https://www.youtube.com/watch?v=RXTO7IyiGYM",
+          "channel": "Maymun Aklı",
+          "thumbnail": "https://i3.ytimg.com/vi/RXTO7IyiGYM/hqdefault.jpg",
+          "published_at": "2026-12-27T13:52:11+03:00",
+          "time_display": "13:52",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Türk Uçaklarıyla Açık Dünya Oyunu Yaptım!",
+          "url": "https://www.youtube.com/watch?v=ajI02Duojzk",
+          "channel": "Maymun Aklı",
+          "thumbnail": "https://i2.ytimg.com/vi/ajI02Duojzk/hqdefault.jpg",
+          "published_at": "2026-12-26T22:38:07+03:00",
+          "time_display": "26.12 22:38",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "This is what AI should be doing",
+          "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+          "channel": "Two Minute Papers",
+          "thumbnail": "https://i2.ytimg.com/vi/i7cGwjQCk64/hqdefault.jpg",
+          "published_at": "2026-12-26T12:19:22+03:00",
+          "time_display": "26.12 12:19",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "ChatGPT'nin Patronu Sam Altman Neye Hazırlanıyor?",
+          "url": "https://www.youtube.com/watch?v=9JtKK1SPp3I",
+          "channel": "Maymun Aklı",
+          "thumbnail": "https://i2.ytimg.com/vi/9JtKK1SPp3I/hqdefault.jpg",
+          "published_at": "2026-12-26T10:45:06+03:00",
+          "time_display": "26.12 10:45",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+          "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+          "channel": "Two Minute Papers",
+          "thumbnail": "https://i4.ytimg.com/vi/gizPI5W0L4g/hqdefault.jpg",
+          "published_at": "2026-12-26T10:06:07+03:00",
+          "time_display": "26.12 10:06",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Yapay Zekaya Bugün Başlasam Bunu Yapardım! (GEÇ KALMADIN)",
+          "url": "https://www.youtube.com/watch?v=bkTi5g-1AJg",
+          "channel": "Maymun Aklı",
+          "thumbnail": "https://i3.ytimg.com/vi/bkTi5g-1AJg/hqdefault.jpg",
+          "published_at": "2026-12-25T18:03:28+03:00",
+          "time_display": "25.12 18:03",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    },
+    {
+      "key": "tech",
+      "label": "Teknoloji",
+      "icon": "chip",
+      "sources": [
+        "Webtekno",
+        "DonanımHaber",
+        "TechCrunch",
+        "The Verge"
+      ],
+      "items": [
+        {
+          "title": "Hyundai'nin uygun fiyatlı yeni elektrikli otomobili IONIQ P görüntülendi",
+          "url": "https://www.donanimhaber.com/hyundai-nin-uygun-fiyatli-yeni-elektriklisi-ioniq-p-goruntulendi--214703",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T14:00:00+03:00",
+          "time_display": "14:00",
+          "summary": "Güney Koreli otomotiv devi Hyundai, elektrikli araç ailesinin en uygun fiyatlı yeni üyesi IONIQ P'yi tanıtmaya hazırlanıyor. Resmi tanıtımına kısa bir süre kalan araç, test sürüşünde görüntülendi.",
+          "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "A101 marketler Volta EV2 ve RA7 On-Road ATV satacak",
+          "url": "https://www.donanimhaber.com/31-aralik-a101-aktuel-katalogunda-neler-var--214711",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:35:00+03:00",
+          "time_display": "13:35",
+          "summary": "31 Aralık A101 Aktüel teknoloji ürünleri arasında Volta markasına ait EV2 elektrikli mini araç ve HiSun RA7 Guardian on-road ATV modeli yer alıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Windows 3.1'in kaynak kodu 34 yıl sonra sızdırıldı",
+          "url": "https://www.donanimhaber.com/windows-3-1-in-kaynak-kodu-34-yil-sonra-sizdirildi--214709",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:00:00+03:00",
+          "time_display": "13:00",
+          "summary": "Microsoft'un 1992 yılında kullanıma sunduğu Windows 3.1'in kaynak kodu, çıkışından 34 yıl sonra internette ortaya çıktı. Dosyalar, 25 Aralık'ta Internet Archive dijital kütüphanesinde yayımlandı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Sebzeleri Taze Tutmak İçin Soğuk Tek Başına Yeterli mi? hyperFresh Çekmecesinde Nemin Rolü",
+          "url": "https://www.webtekno.com/siemens-hyperfresh-sebze-cekmecesinde-nem-neden-onemli-h229649.html",
+          "source": "Webtekno",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:45:50+03:00",
+          "time_display": "12:45",
+          "summary": "Buzdolabında sakladığınız meyve ve sebzelerin tazeliği yalnızca sıcaklığa bağlı değil. Siemens buzdolaplarındaki hyperFresh tazelik çekmecesi, meyve ve sebzeleri ideal nem koşullarında tutuyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Dondurucuda Bir Türlü Yer Bulamadığınız Büyük Ürünleri Nasıl Sığdırırsınız? bigBox ve varioZone ile Ayarlanabilen İç Hacim",
+          "url": "https://www.webtekno.com/siemens-bigbox-variozone-dondurucu-raf-cekmecesi-h229646.html",
+          "source": "Webtekno",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:45:23+03:00",
+          "time_display": "12:45",
+          "summary": "Dondurucuda boşluk var ama büyük ürün yine de sığmıyor mu? bigBox çekmecesi ve varioZone, aynı iç hacmi iki farklı biçimde kullanmanızı sağlıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Nubia donanımda geriye giden tabletini tanıttı",
+          "url": "https://www.donanimhaber.com/nubia-pad-se-10-1-tanitildi-iste-ozellikleri-ve-fiyati--214705",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:30:00+03:00",
+          "time_display": "12:30",
+          "summary": "Nubia Pad SE 10.1 tablet modelinde 8 yıllık bir UNISOC işlemci, 4GB RAM, 8MP arka kamera, 6500mAh batarya, standart şarj hızı gibi özellikler yer alıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Mobil RTX 5060 vs RTX 5070 | Casper Excalibur G915 Oyun Performansı",
+          "url": "https://www.donanimhaber.com/casper-excalibur-g915-oyun-performansi--214639",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:00:33+03:00",
+          "time_display": "12:00",
+          "summary": "Oyuncu dizüstü bilgisayarları dünyasının en popüler ekran kartları Nvidia GeForce RTX 5060 ve RTX 5070 modellerini aynı şartlarda oyun performanslarını karşılaştırdık.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Elektrikte serbest tüketici limiti 2027'de 300 kWh seviyesine düşürüldü",
+          "url": "https://www.donanimhaber.com/elektrikte-serbest-tuketici-limiti-300-kwh-oldu-ne-olacak--214707",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:54:09+03:00",
+          "time_display": "11:54",
+          "summary": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılı serbest tüketici limitini 500 kWh'den 300 kWh'ye düşürdü. Yeni düzenlemeyle elektrik tedarikçisini seçme hakkının kapsamı genişliyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Moore Threads yeni ekran kartını tanıtıyor: 50 kat daha hızlı RT",
+          "url": "https://www.donanimhaber.com/moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt--214702",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:30:00+03:00",
+          "time_display": "11:30",
+          "summary": "Moore Threads, yeni nesil Lushan GPU'sunu 29 Aralık'ta tanıtacak. Şirket, ekran kartında 50 kat ışın izleme ve 64 kat yapay zekâ performansı artışı vadediyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Epic Games Store'un 11. ücretsiz oyunu erişime açıldı",
+          "url": "https://www.donanimhaber.com/epic-games-store-un-11-ucretsiz-oyunu-erisime-acildi--214701",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:30:00+03:00",
+          "time_display": "10:30",
+          "summary": "Epic Games Store, yılbaşına özel düzenlediği ücretsiz oyun fırsatlarına başladı. Son olarak etkinliğin 11. gizemli oyunu erişime açıldı. İşte bugünün ücretsizi...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Fiyat performans oyuncu laptop önerileri",
+          "url": "https://www.donanimhaber.com/fiyat-performans-oyuncu-laptop-tavsiyeleri--214622",
+          "source": "DonanımHaber",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T09:30:00+03:00",
+          "time_display": "09:30",
+          "summary": "Fiyat performans oyuncu laptop arayanlar için Casper Excalibur, ASUS, HP, MSI ve Acer modellerini bir araya getirdik. İşte farklı bütçelere uygun oyuncu bilgisayarları.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "source": "TechCrunch",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T00:30:32+03:00",
+          "time_display": "00:30",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "It’s a tough time for influencers",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "source": "TechCrunch",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T23:56:38+03:00",
+          "time_display": "26.12 23:56",
+          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T19:00:00+03:00",
+          "time_display": "26.12 19:00",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+          "source": "TechCrunch",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T18:00:00+03:00",
+          "time_display": "26.12 18:00",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "source": "The Verge",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T16:00:00+03:00",
+          "time_display": "26.12 16:00",
+          "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump...",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "source": "The Verge",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-26T15:00:00+03:00",
+          "time_display": "26.12 15:00",
+          "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town...",
+          "featured": false,
+          "is_new": false
+        }
+      ],
+      "videos": [
+        {
+          "title": "Dördüncü Boyutun 140 Yıllık Hikâyesi - Dördüncü Boyut Nedir? Neden Göremiyoruz?",
+          "url": "https://www.youtube.com/watch?v=TMAng4Hu0zU",
+          "channel": "Bebar Bilim",
+          "thumbnail": "https://i1.ytimg.com/vi/TMAng4Hu0zU/hqdefault.jpg",
+          "published_at": "2026-12-27T09:00:19+03:00",
+          "time_display": "09:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Hi Sam Altman, I’m Back",
+          "url": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
+          "channel": "Linus Tech Tips",
+          "thumbnail": "https://i2.ytimg.com/vi/AOaLcLb3pEw/hqdefault.jpg",
+          "published_at": "2026-12-26T20:45:30+03:00",
+          "time_display": "26.12 20:45",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Ekmek Buzdolabında Neden Daha Çabuk Bayatlıyor?",
+          "url": "https://www.youtube.com/shorts/3u12FumRpW0",
+          "channel": "Evrim Ağacı",
+          "thumbnail": "https://i4.ytimg.com/vi/3u12FumRpW0/hqdefault.jpg",
+          "published_at": "2026-12-26T09:00:18+03:00",
+          "time_display": "26.12 09:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Biz Daha Biz Olmadan Önce de Birbirimize Bakıyormuşuz",
+          "url": "https://www.youtube.com/shorts/wIDqPSeRsoo",
+          "channel": "Bebar Bilim",
+          "thumbnail": "https://i4.ytimg.com/vi/wIDqPSeRsoo/hqdefault.jpg",
+          "published_at": "2026-12-25T18:00:15+03:00",
+          "time_display": "25.12 18:00",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    },
+    {
+      "key": "science",
+      "label": "Bilim",
+      "icon": "atom",
+      "sources": [
+        "Evrim Ağacı",
+        "MIT Technology Review",
+        "Quanta Magazine",
+        "Aeon"
+      ],
+      "items": [
+        {
+          "title": "Hayvanlarda Sinir Sistemi Nasıl Farklılaşır? Omurgasız ve Omurgalılarda Yapı Nasıldır?",
+          "url": "https://evrimagaci.org/hayvanlarda-sinir-sistemi-nasil-farklilasir-omurgasiz-ve-omurgalilarda-yapi-nasildir-24484",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:00:00+03:00",
+          "time_display": "13:00",
+          "summary": "Hayvanlarda sinir sistemi, bir organizmanın bütün nöronlarını kapsayan ve bu hücrelerin vücut planına göre farklı biçimlerde örgütlenmesiyle çeşitlenen bir iletişim ağıdır. Bu mimari, hiç nöronu bulunmayan süngerlerden knidlilerdeki ağsı...",
+          "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "Gazların Özellikleri Nelerdir? Kinetik Moleküler Teori Gaz Davranışını Nasıl Açıklar?",
+          "url": "https://evrimagaci.org/gazlarin-ozellikleri-nelerdir-kinetik-molekuler-teori-gaz-davranisini-nasil-aciklar-24450",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:00:00+03:00",
+          "time_display": "10:00",
+          "summary": "Gazların özellikleri, sabit bir şekle sahip olmadan bulundukları kabı tamamen doldurmaları, kolayca sıkıştırılabilmeleri, kütle taşımaları ve kap duvarlarına basınç uygulamalarıdır.[6][8] Kinetik moleküler teori ise bu makroskobik...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Düzlem Aynada Görüntü Nasıl Oluşur? Düzlem Aynada Görüntünün Özellikleri Nelerdir?",
+          "url": "https://evrimagaci.org/duzlem-aynada-goruntu-nasil-olusur-duzlem-aynada-goruntunun-ozellikleri-nelerdir-24551",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T04:59:57+03:00",
+          "time_display": "04:59",
+          "summary": "Düzlem aynada görüntü, gerçek cismin her noktasından gelip yansıyan ışınların geri uzantılarının bu noktaya karşılık gelen ayrı bir görüntü noktasında kesişmesiyle oluşmaktadır. Bu görüntü sanaldır. Aynı zamanda düzdür, cisimle aynı...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Işığın Yayılma Özellikleri Nelerdir? Işık Neden Doğrusal Yayılır?",
+          "url": "https://evrimagaci.org/isigin-yayilma-ozellikleri-nelerdir-isik-neden-dogrusal-yayilir-24550",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T03:19:10+03:00",
+          "time_display": "03:19",
+          "summary": "Işığın yayılma özellikleri, elektromanyetik ışımanın homojen ve saydam bir ortamda her yöne doğru, düz çizgiler boyunca ilerlemesi temeline dayanmaktadır. Bir mum alevinden ya da Güneş'ten çıkan ışık, maddesel bir ortama gereksinim...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Yerleşmelerin Fonksiyonları Nelerdir? Şehirler Fonksiyonlarına Göre Nasıl Sınıflandırılır?",
+          "url": "https://evrimagaci.org/yerlesmelerin-fonksiyonlari-nelerdir-sehirler-fonksiyonlarina-gore-nasil-siniflandirilir-24549",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T03:14:54+03:00",
+          "time_display": "03:14",
+          "summary": "Yerleşmelerin fonksiyonları, bir yerleşmenin kendi sakinleri, yakın çevresi, bölgesi veya ülkesi için yürüttüğü temel faaliyetlerin bütünüdür. Başlıca yerleşme fonksiyonları tarım, madencilik, sanayi, ticaret, ulaşım, yönetim, askeri...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Türkiye'nin Turizm Potansiyeli Nedir? Türkiye'nin Başlıca Turizm Varlıkları Nelerdir?",
+          "url": "https://evrimagaci.org/turkiyenin-turizm-potansiyeli-nedir-turkiyenin-baslica-turizm-varliklari-nelerdir-24548",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T03:10:51+03:00",
+          "time_display": "03:10",
+          "summary": "Türkiye'nin turizm potansiyeli, ülkenin dört denize yayılan 8.300 kilometreyi aşan kıyıları, çeşitlilik gösteren iklim koşulları, zengin yer şekilleri ve binlerce yıllık kültürel mirasının bir araya gelmesiyle oluşan yüksek ziyaretçi...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Çanakkale'deki Işıldaktepe Altı Tümülüsü Efsanevi Kahraman Aias'ın Mezarı Olabilir!",
+          "url": "https://evrimagaci.org/canakkaledeki-isildaktepe-alti-tumulusu-efsanevi-kahraman-aiasin-mezari-olabilir-24547",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T02:42:59+03:00",
+          "time_display": "02:42",
+          "summary": "Çanakkale Boğazı'nın Anadolu kıyısında, Işıldak Tepe'nin altında ve antik Rhoiteion kenti yakınındaki Işıldaktepe Altı kazısı, alanın höyük (yerleşim tepesi) değil, bilinçli inşa edilmiş bir tümülüs (yığma mezar tepesi) olduğunu gösterdi...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Kasırga, Tayfun ve Hortum Arasındaki Fark Nedir?",
+          "url": "https://evrimagaci.org/kasirga-tayfun-ve-hortum-arasindaki-fark-nedir-24546",
+          "source": "Evrim Ağacı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T02:22:38+03:00",
+          "time_display": "02:22",
+          "summary": "Kasırga ve tayfun aynı meteorolojik olayın bölgesel adlarıdır, hortum ise tek bir gök gürültülü fırtınanın içinden yere uzanan, şiddetle dönen dar bir hava sütunudur.[4] Haber bültenlerinde sıkça yan yana anılan bu hava olayları...",
+          "featured": false,
+          "is_new": true
+        }
+      ],
+      "videos": [
+        {
+          "title": "Dördüncü Boyutun 140 Yıllık Hikâyesi - Dördüncü Boyut Nedir? Neden Göremiyoruz?",
+          "url": "https://www.youtube.com/watch?v=TMAng4Hu0zU",
+          "channel": "Bebar Bilim",
+          "thumbnail": "https://i1.ytimg.com/vi/TMAng4Hu0zU/hqdefault.jpg",
+          "published_at": "2026-12-27T09:00:19+03:00",
+          "time_display": "09:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Ekmek Buzdolabında Neden Daha Çabuk Bayatlıyor?",
+          "url": "https://www.youtube.com/shorts/3u12FumRpW0",
+          "channel": "Evrim Ağacı",
+          "thumbnail": "https://i4.ytimg.com/vi/3u12FumRpW0/hqdefault.jpg",
+          "published_at": "2026-12-26T09:00:18+03:00",
+          "time_display": "26.12 09:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Biz Daha Biz Olmadan Önce de Birbirimize Bakıyormuşuz",
+          "url": "https://www.youtube.com/shorts/wIDqPSeRsoo",
+          "channel": "Bebar Bilim",
+          "thumbnail": "https://i4.ytimg.com/vi/wIDqPSeRsoo/hqdefault.jpg",
+          "published_at": "2026-12-25T18:00:15+03:00",
+          "time_display": "25.12 18:00",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    },
+    {
+      "key": "world",
+      "label": "Dünya Gündemi",
+      "icon": "globe",
+      "sources": [
+        "BBC Türkçe",
+        "Euronews Türkçe",
+        "DW Türkçe",
+        "The Guardian World"
+      ],
+      "items": [
+        {
+          "title": "İsrail'de hükümet karşıtı protestolarda en az 31 polis yaralandı, 29 kişi gözaltına alındı",
+          "url": "https://tr.euronews.com/2026/12/27/israilde-hukumet-karsiti-protestolarda-en-az-31-polis-yaralandi-29-kisi-gozaltina-alindi",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:31:47+03:00",
+          "time_display": "13:31",
+          "summary": "İsrail'in yeni Başbakanı Gadi Eisenkot, 'Meşru protestolar ile tehlikeli kışkırtmalar arasında net bir çizgi çekmek liderliğimizin görevidir' dedi.",
+          "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "'Doğum kontrol iğnesi beynimde dört tümör oluşmasına yol açtı'",
+          "url": "https://www.bbc.com/turkce/articles/cr2kle1wzv7xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:58:48+03:00",
+          "time_display": "12:58",
+          "summary": "Michelle, Depo-Provera'nın üreticisi Pfizer'a karşı açılan davaya katılan yüzlerce kadından biri.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Hizbullah'ın en üst düzey askeri komutanı İsrail hava saldırısında öldürüldü",
+          "url": "https://www.bbc.com/turkce/articles/cq700k8k0rxyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:17:48+03:00",
+          "time_display": "12:17",
+          "summary": "Gadi Eisenkot'un bu ayın başlarında başbakan olmasından bu yana İsrail'in Hizbullah'a yönelik en önemli saldırısında Hizbullah'ın üst düzey askeri komutanı öldürüldü.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Yangın, savaş ve küresel kriz: Nostradamus yorumcularına göre 2027 kehanetleri",
+          "url": "https://tr.euronews.com/2026/12/27/yangin-savas-ve-kuresel-kriz-nostradamus-yorumcularina-gore-2027-kehanetleri",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:16:58+03:00",
+          "time_display": "12:16",
+          "summary": "Nostradamus’un kehanetlerine yönelik güncel yorumlar, 2027 yılı için yangınlardan küresel borç krizine, siyasi çekişmelerden gizemli bir hazineye uzanan çeşitli senaryoları gündeme taşıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Zelenskiy'den yılbaşı öncesinde Rusya'nın büyük çaplı saldırı düzenleyebileceği uyarısı",
+          "url": "https://tr.euronews.com/2026/12/27/zelenskiyden-yilbasi-oncesinde-rusyanin-buyuk-capli-saldiri-duzenleyebilecegi-uyarisi",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:34:41+03:00",
+          "time_display": "11:34",
+          "summary": "Zelenskiy, Rusya'nın Noel döneminde yürürlüğe giren ilk ateşkesin hemen öncesinde Ukrayna'ya yönelik geniş çaplı bir saldırı düzenlediğini, ateşkesin sona ermesinden “bir saatten kısa süre sonra” saldırılarına yeniden başladığını söyledi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Fon soruşturması: Erdoğan'ın eski danışmanı Ertan Aydın tahliye edildi",
+          "url": "https://tr.euronews.com/2026/12/27/fon-sorusturmasi-erdoganin-eski-danismani-ertan-aydin-tahliye-edildi",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:29:34+03:00",
+          "time_display": "11:29",
+          "summary": "Fon soruşturması kapsamında tutuklanan Ertan Aydın tahliye edildi. Erdoğan ve Davutoğlu'nun başbakanlıkları döneminde danışmanlık görevi üstlenen Aydın aynı zamanda, 2023 yılındaki Cumhurbaşkanlığı seçimleri kampanyasında kullanılan...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Köpekbalığı, kopuk kol ve 90 yıldır çözülemeyen gizemli cinayet",
+          "url": "https://www.bbc.com/turkce/articles/c6eww2y1xjeeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:21:11+03:00",
+          "time_display": "11:21",
+          "summary": "1935'te Avustralya'daki bir akvaryumda tutulan bir kaplan köpekbalığının kopmuş bir insan kolunu kustuğunu görenler dehşete kapıldı. Olay, 90 yılı aşkın süre geçmesine rağmen hala çözülemeyen gizemli bir cinayet vakasının başlangıcı oldu.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Venedik Bienali için tasarlanan koleksiyon kadınlık ve annelikten ilham aldı",
+          "url": "https://tr.euronews.com/2026/12/27/venedik-bienali-icin-tasarlanan-koleksiyon-kadinlik-ve-annelikten-ilham-aldi",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:12:42+03:00",
+          "time_display": "11:12",
+          "summary": "Lilli Jahilo’nın Merike Estna için tasarladığı koleksiyon, ressamın Venedik Bienali boyunca izleyici önünde gerçekleştirdiği canlı performansın bir parçasına dönüştü. Kıyafetler, sanatçının büyük ölçekli eserini üretme sürecine eşlik etti.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Filistinli yetkili BBC'ye konuştu: İsrail'in suikast girişimi endişesiyle Türkiye Hamas liderini koruma altına aldı",
+          "url": "https://www.bbc.com/turkce/articles/c6j991npv203o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:58:58+03:00",
+          "time_display": "10:58",
+          "summary": "Yetkili, Türkiye'nin Hamas lideri Halil el-Hayya'ya İsrail'in suikast planına işaret eden gizli mesajları takip ettiklerini söylediğini iddia ediyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Polonya savaş uçakları Baltık Denizi üzerinde Rus keşif uçağını önledi",
+          "url": "https://tr.euronews.com/2026/12/27/polonya-savas-ucaklari-baltik-denizi-uzerinde-rus-kesif-ucagini-onledi",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:56:14+03:00",
+          "time_display": "10:56",
+          "summary": "Polonya savaş uçakları, ülkenin kıyılarına yakın Baltık Denizi üzerinde görülen Rus Il-20 tipi keşif uçağını önledi. Olay, Noel'in ertesi günü olarak bilinen 26 Aralık Cumartesi günü, Leba'nın yaklaşık 140 kilometre kuzeyinde...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "İsrail'in Lübnan'a düzenlediği saldırıda Hizbullah'ın üst düzey komutanı öldürüldü",
+          "url": "https://tr.euronews.com/2026/12/27/israilin-lubnana-duzenledigi-saldirida-hizbullahin-ust-duzey-komutani-olduruldu",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:40:24+03:00",
+          "time_display": "10:40",
+          "summary": "İsrail ordusu, Hizbullah'ın askeri kanadının üst düzey isimlerinden Bilal Ebu İsa'yı Beyrut'un güneyindeki bir saldırıda hedef aldığını açıkladı. Hizbullah da Ebu İsa'nın öldüğünü doğruladı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "En eski mağara resminden, Türkiye'de bulunan en eski batığa 2026'da bilimdeki keşifler",
+          "url": "https://www.bbc.com/turkce/articles/c8n55z2514kqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:33:37+03:00",
+          "time_display": "10:33",
+          "summary": "Minik parçacıklardan antik gemi batıklarına kadar bu yıl, sevinçle karşılayabileceğimiz pek çok keşfe sahne oldu.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "ABD Büyükelçisi: Küba rejimi 'sallantıda'",
+          "url": "https://www.bbc.com/turkce/articles/cmqlldr2leqqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:22:26+03:00",
+          "time_display": "10:22",
+          "summary": "BM Büyükelçisi Mike Waltz'ın açıklamaları, ABD'nin Küba'ya karşı askeri harekât düzenlemeyi düşündüğüne dair spekülasyonların arttığı bir dönemde geldi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Fransa’da unutulmuş aile filmleri dijitalleştirilerek korunuyor",
+          "url": "https://tr.euronews.com/2026/12/27/fransadaki-ofnibus-ekibi-eski-aile-filmlerine-dijital-ortamda-ikinci-hayat",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:17:56+03:00",
+          "time_display": "10:17",
+          "summary": "Fransa’da gezici arşivciler, eski 8 mm makaraları ve video kasetlerini dijitalleştirerek unutulmuş aile filmlerini kurtarıyor. Bu kayıtlar, kuşaklar boyunca gündelik yaşama ışık tutarken ailelerin geçmişleriyle yeniden bağ kurmasına...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Libya'nın gelecekteki lideri olarak gösterilen komutan: Saddam Hafter kimdir?",
+          "url": "https://www.bbc.com/turkce/articles/cvy00l4g51w8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:02:10+03:00",
+          "time_display": "10:02",
+          "summary": "Saddam Hafter'in Doğu Libya güçlerinin başkomutanı olarak atanması beklenmedik bir durum değildi. Adı, son yıllarda hem diplomatik çevrelerde hem de silahlı kuvvetler arasında giderek daha sık geçiyordu.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Nvidia 2026'yı rekor gelir ve yeni yapay zeka platformuyla kapadı: Denetim baskısı artıyor",
+          "url": "https://tr.euronews.com/2026/12/27/nvidia-2026yi-rekor-gelir-ve-yeni-yapay-zeka-platformuyla-kapadi-denetim-baskisi-artiyor",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:00:17+03:00",
+          "time_display": "10:00",
+          "summary": "Yeni nesil yapay zeka çiplerinden ve robotikteki ilerlemelerden artan rekabet ile düzenleyici incelemelere kadar, 2027’de Nvidia’yı bekleyen zorluklar bunlar.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "2026'da seyahati sarsan gelişmeler: İran savaşı, AB sınır sistemi, rekor uçuş",
+          "url": "https://tr.euronews.com/2026/12/27/2026da-seyahati-sarsan-gelismeler-iran-savasi-ab-sinir-sistemi-rekor-ucus",
+          "source": "Euronews Türkçe",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T09:00:56+03:00",
+          "time_display": "09:00",
+          "summary": "Geçtiğimiz 12 ayda seyahat ve turizm dünyasını şekillendiren en büyük olay ve gelişmelere geriye dönük kapsamlı bir bakış sunuyoruz.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Almanya'da Noel'de yine banka soygunu: Alarm bu sefer çaldı",
+          "url": "https://www.dw.com/tr/almanya-da-noel-de-yine-banka-soygunu-alarm-bu-sefer-çaldı/a-80300475?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:10:00+03:00",
+          "time_display": "13:10",
+          "summary": "Almanya'da geçen yıl Noel tatilinde bir bankanın emanet kasalarının boşaltıldığı soygunu hatırlatan yeni bir girişim engellendi. Rheinberg'de bir bankanın duvarları delinirken alarmın çalması üzerine hırsızlar kaçtı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
+          "url": "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:36:00+03:00",
+          "time_display": "11:36",
+          "summary": "İsrail'de Netanyahu yanlılarının yeni hükümete karşı düzenlediği gösteriler üçüncü haftasında da şiddete sahne oldu. Arap İsraillilere yönelik saldırılar sürerken eski siyasetçiler iç savaş uyarısı yaptı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Çocuklukta şeker tüketimi kanser riskini nasıl etkiliyor?",
+          "url": "https://www.dw.com/tr/çocuklukta-şeker-tüketimi-kanser-riskini-nasıl-etkiliyor/a-80230978?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:12:00+03:00",
+          "time_display": "10:12",
+          "summary": "Araştırmalar, hamilelikte ve çocuğun hayatının ilk yıllarında şeker tüketimini sınırlamanın önemini ortaya koyuyor. Düşük şeker tüketimi, onlarca yıl sonra bile obezite, diyabet ve kanser riskini azaltabiliyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Uzayda silahlanma yarışı: Uydular neden hedefte?",
+          "url": "https://www.dw.com/tr/uzayda-silahlanma-yarışı-uydular-neden-hedefte/a-80160567?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-27T10:09:00+03:00",
+          "time_display": "10:09",
+          "summary": "ABD, Rusya, Çin ve şimdi de Almanya: Giderek daha fazla ülke uzayda silahlanmak istiyor. Peki uydular neden başlıca hedef konumunda ve uzayda kullanılabilecek silahlar birbirinden nasıl ayrılıyor?",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Fon soruşturması: Erdoğan'ın eski danışmanı Ertan Aydın serbest",
+          "url": "https://www.dw.com/tr/fon-soruşturması-erdoğan-ın-eski-danışmanı-ertan-aydın-serbest/a-80298509?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-26T18:51:00+03:00",
+          "time_display": "26.12 18:51",
+          "summary": "\"Fon soruşturması\" kapsamında tutuklanan eski AKP milletvekili Ertan Aydın, eski Takasbank Genel Müdürü Yunus Arıncı ve Tera Portföy Genel Müdürü Alper Öztürk'ün adli kontrol şartıyla tahliye edildiği bildirildi.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Kongo'da Ebola'dan ölenlerin sayısı 7 bini aştı",
+          "url": "https://www.dw.com/tr/kongo-da-ebola-dan-ölenlerin-sayısı-7-bini-aştı/a-80298321?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-26T17:25:00+03:00",
+          "time_display": "26.12 17:25",
+          "summary": "Orta Afrika ülkelerinden Kongo'da etkili olan Ebola salgını, 7 binden fazla insanın ölümüne neden oldu. Ülkenin doğusundaki bazı bölgelerde hastalığa yakalananların yüzde 60'ı hayatını kaybediyor.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Cezaevindeki MS hastası Tayfun Kahraman: Kötü bir sona sürükleniyorum",
+          "url": "https://www.dw.com/tr/cezaevindeki-ms-hastası-tayfun-kahraman-kötü-bir-sona-sürükleniyorum/a-80297942?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-26T15:49:00+03:00",
+          "time_display": "26.12 15:49",
+          "summary": "Yaklaşık beş yıldır cezaevinde olan MS hastası Tayfun Kahraman, AYM'nin ikinci ihlal kararının uygulanmamasına ilişkin \"Kötü bir sona sürükleniyorum\" dedi. Ancak kızı Vera için \"yaşamak üzere inat edeceğini\" vurguladı.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Trump tehdit etmişti: Küba açıklarında ABD savaş gemisi",
+          "url": "https://www.dw.com/tr/trump-tehdit-etmişti-küba-açıklarında-abd-savaş-gemisi/a-80297851?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-26T14:52:00+03:00",
+          "time_display": "26.12 14:52",
+          "summary": "ABD Başkanı Donald Trump'ın askerî operasyonu gündeme getirdiği Küba açıklarında bir Amerikan savaş gemisi görüntülendi. Çin ise ABD'yi Küba konusunda net bir dille uyardı.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Kuzey Kıbrıs'ta birleşme yanlısı partiler koalisyon hükümeti kuruyor",
+          "url": "https://www.dw.com/tr/kuzey-kıbrıs-ta-birleşme-yanlısı-partiler-koalisyon-hükümeti-kuruyor/a-80297848?maca=tur-rss-tur-all-1495-xml-mrss",
+          "source": "DW Türkçe",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-26T14:32:00+03:00",
+          "time_display": "26.12 14:32",
+          "summary": "Kuzey Kıbrıs'ta seçimlerin galibi CTP, koalisyon hükümeti için TDP ile anlaştı. Böylece Ada'nın Türk tarafında 2019'dan bu yana ilk kez hem cumhurbaşkanı hem de hükümet, federasyon yanlısı bir çizgide buluşmuş olacak.",
+          "featured": false,
+          "is_new": false
+        },
+        {
+          "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+          "source": "The Guardian World",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T13:34:07+03:00",
+          "time_display": "13:34",
+          "summary": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+          "source": "The Guardian World",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T13:00:47+03:00",
+          "time_display": "13:00",
+          "summary": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedy When Charles Dickens published the first monthly instalment of his hefty tome Bleak House, the 25,000 print run sold out on day...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "source": "The Guardian World",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T12:45:53+03:00",
+          "time_display": "12:45",
+          "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+          "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+          "source": "The Guardian World",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T11:00:45+03:00",
+          "time_display": "11:00",
+          "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "source": "The Guardian World",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T10:15:17+03:00",
+          "time_display": "10:15",
+          "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+          "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+          "source": "The Guardian World",
+          "priority": 2,
+          "lang": "en",
+          "published_at": "2026-12-27T10:00:46+03:00",
+          "time_display": "10:00",
+          "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will...",
+          "featured": false,
+          "is_new": true
+        }
+      ],
+      "videos": [
+        {
+          "title": "Sedat Peker ismi için sıraya girdiler… 50 gram altın detayı!",
+          "url": "https://www.youtube.com/shorts/BqzM4LUPf0I",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i3.ytimg.com/vi/BqzM4LUPf0I/hqdefault.jpg",
+          "published_at": "2026-12-27T12:00:21+03:00",
+          "time_display": "12:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Bu köyün tüm sakinleri demans hastası",
+          "url": "https://www.youtube.com/shorts/i68TKVp7lQU",
+          "channel": "BBC News Türkçe",
+          "thumbnail": "https://i2.ytimg.com/vi/i68TKVp7lQU/hqdefault.jpg",
+          "published_at": "2026-12-27T10:00:32+03:00",
+          "time_display": "10:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "800 kişilik köy nasıl 'Las Vegas' oldu?",
+          "url": "https://www.youtube.com/shorts/ARCD8IY0iIw",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i2.ytimg.com/vi/ARCD8IY0iIw/hqdefault.jpg",
+          "published_at": "2026-12-27T10:00:05+03:00",
+          "time_display": "10:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Mehmet Şimşek'i eleştiren esnafa soruşturma!",
+          "url": "https://www.youtube.com/shorts/XUIt8uIhhkk",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i1.ytimg.com/vi/XUIt8uIhhkk/hqdefault.jpg",
+          "published_at": "2026-12-26T20:00:05+03:00",
+          "time_display": "26.12 20:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Suçsuz hükümlü 20 yıl sonra beraat etti, hakim gözyaşlarını tutamadı",
+          "url": "https://www.youtube.com/shorts/wXwQYOYfHAU",
+          "channel": "BBC News Türkçe",
+          "thumbnail": "https://i4.ytimg.com/vi/wXwQYOYfHAU/hqdefault.jpg",
+          "published_at": "2026-12-26T20:00:04+03:00",
+          "time_display": "26.12 20:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Limak ve Çalık'a \"soygun\" iddiası! 9,9 milyon euro...",
+          "url": "https://www.youtube.com/shorts/DzAF9abBrno",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i1.ytimg.com/vi/DzAF9abBrno/hqdefault.jpg",
+          "published_at": "2026-12-26T19:00:37+03:00",
+          "time_display": "26.12 19:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Evsiz adamın sayesinde nasıl 200 bin euro birikti?",
+          "url": "https://www.youtube.com/shorts/gp_PZJO4hPo",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i4.ytimg.com/vi/gp_PZJO4hPo/hqdefault.jpg",
+          "published_at": "2026-12-26T18:00:34+03:00",
+          "time_display": "26.12 18:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "ERDOĞAN'I BEKLEYEN ZOR KARAR: İSRAİL",
+          "url": "https://www.youtube.com/watch?v=CjyCHxtpBXI",
+          "channel": "Sadece Enes",
+          "thumbnail": "https://i4.ytimg.com/vi/CjyCHxtpBXI/hqdefault.jpg",
+          "published_at": "2026-12-26T17:33:37+03:00",
+          "time_display": "26.12 17:33",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Almanya’da 1 milyon yolcu beklendi, 37 bin geldi! Sonra?",
+          "url": "https://www.youtube.com/shorts/Nb3DAN_BciQ",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i3.ytimg.com/vi/Nb3DAN_BciQ/hqdefault.jpg",
+          "published_at": "2026-12-26T16:00:08+03:00",
+          "time_display": "26.12 16:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Erdoğan ve Aliyev arasında ne oluyor?",
+          "url": "https://www.youtube.com/shorts/RbXMODeAwtU",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i3.ytimg.com/vi/RbXMODeAwtU/hqdefault.jpg",
+          "published_at": "2026-12-26T14:00:17+03:00",
+          "time_display": "26.12 14:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "890 Euro: Almanya’daki Türklerin şaşırtan gerçeği",
+          "url": "https://www.youtube.com/shorts/159I1de67jQ",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i2.ytimg.com/vi/159I1de67jQ/hqdefault.jpg",
+          "published_at": "2026-12-26T12:00:29+03:00",
+          "time_display": "26.12 12:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Hollywood değil Batman... Harcanan para olay oldu",
+          "url": "https://www.youtube.com/shorts/sULNrDYz2og",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i4.ytimg.com/vi/sULNrDYz2og/hqdefault.jpg",
+          "published_at": "2026-12-26T10:00:23+03:00",
+          "time_display": "26.12 10:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Bir Türk hayatını kaybetti, Almanya harekete geçti… Peki sonuç?",
+          "url": "https://www.youtube.com/shorts/_K1-m98RpLo",
+          "channel": "DW Türkçe",
+          "thumbnail": "https://i4.ytimg.com/vi/_K1-m98RpLo/hqdefault.jpg",
+          "published_at": "2026-12-25T19:30:07+03:00",
+          "time_display": "25.12 19:30",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Mansur Yavaş: 'Ben seçmenlerime asla ihanet etmem'",
+          "url": "https://www.youtube.com/shorts/5ZQs5ABTSu8",
+          "channel": "BBC News Türkçe",
+          "thumbnail": "https://i2.ytimg.com/vi/5ZQs5ABTSu8/hqdefault.jpg",
+          "published_at": "2026-12-25T18:15:38+03:00",
+          "time_display": "25.12 18:15",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "AVRUPA'YI SARAN VİRÜS TÜRKİYE'DE!",
+          "url": "https://www.youtube.com/watch?v=IJzN6RDGl80",
+          "channel": "Sadece Enes",
+          "thumbnail": "https://i2.ytimg.com/vi/IJzN6RDGl80/hqdefault.jpg",
+          "published_at": "2026-12-25T17:36:53+03:00",
+          "time_display": "25.12 17:36",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    },
+    {
+      "key": "turkey",
+      "label": "Türkiye Gündemi",
+      "icon": "newspaper",
+      "sources": [
+        "Anadolu Ajansı",
+        "NTV",
+        "Medyascope",
+        "Diken"
+      ],
+      "items": [
+        {
+          "title": "Antalya'da sağanak ve kar yağışı yaşamı olumsuz etkiledi",
+          "url": "https://www.aa.com.tr/tr/gundem/antalyada-saganak-ve-kar-yagisi-yasami-olumsuz-etkiledi/4172406",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T14:01:07+03:00",
+          "time_display": "14:01",
+          "summary": "Antalya'da etkili olan sağanak sonrası araçlar yollarda mahsur kaldı, seralar zarar gördü, kar yağışı nedeniyle Korkuteli kara yolu ulaşıma kapandı.",
+          "featured": true,
+          "is_new": true
+        },
+        {
+          "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
+          "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-27-aralik-2026-1757405",
+          "source": "NTV",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T14:00:00+03:00",
+          "time_display": "14:00",
+          "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 27 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Kurtları yerleşim yerlerine sadece açlık değil, kolay av da çekiyor",
+          "url": "https://www.aa.com.tr/tr/gundem/kurtlari-yerlesim-yerlerine-sadece-aclik-degil-kolay-av-da-cekiyor/4172399",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:42:52+03:00",
+          "time_display": "13:42",
+          "summary": "Kars'ta kışın kırsaldaki yerleşim yerlerine yaklaşan kurtları yalnızca açlık değil, insan faaliyetleri sonucu ortaya çıkan kolay besin kaynakları da çekiyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
+          "url": "https://www.aa.com.tr/tr/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-/4172377",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T13:13:17+03:00",
+          "time_display": "13:13",
+          "summary": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, ülkesinin nükleer çalışmalarını eskisinden daha güçlü şekilde sürdüreceğini belirterek, nükleer faaliyetlerin hızında veya ölçeğinde herhangi bir azalmanın olmadığını söyledi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Suriye'de 10 ayda DEAŞ'a yönelik operasyonlarda 38 hücre dağıtıldı, 874 kişi gözaltına alındı",
+          "url": "https://www.aa.com.tr/tr/dunya/suriyede-10-ayda-deasa-yonelik-operasyonlarda-38-hucre-dagitildi-874-kisi-gozaltina-alindi/4172369",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:58:30+03:00",
+          "time_display": "12:58",
+          "summary": "Suriye'de 2026'nın ilk 10 ayında terör örgütü DEAŞ'a yönelik operasyonlarda örgüte bağlı 38 hücrenin dağıtıldığı, 874 kişinin gözaltına alındığı ve 216 eylemin engellendiği bildirildi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "TOKİ, bu sene 199 bin 623 konutu teslim etti",
+          "url": "https://www.aa.com.tr/tr/gundem/toki-bu-sene-199-bin-623-konutu-teslim-etti/4172365",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:54:26+03:00",
+          "time_display": "12:54",
+          "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, bu yıl TOKİ ile 199 bin 623 konutun teslim edildiğini, üretilen toplam konut sayısının ise 1 milyon 770 bine çıktığını bildirdi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Ukrayna: Rusya bu hafta 1750'den fazla İHA, yaklaşık 1000 güdümlü bomba ve 87 füzeyle saldırdı",
+          "url": "https://www.aa.com.tr/tr/dunya/ukrayna-rusya-bu-hafta-1750den-fazla-iha-yaklasik-1000-gudumlu-bomba-ve-87-fuzeyle-saldirdi/4172364",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:53:36+03:00",
+          "time_display": "12:53",
+          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rus ordusunun son bir hafta içerisinde ülkesine düzenlediği saldırılarda 1750'den fazla insansız hava aracı (İHA), 1000'e yakın güdümlü bomba ve 87 füze kullandığını bildirdi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan'da saldırıların süreceği mesajı",
+          "url": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:50:56+03:00",
+          "time_display": "12:50",
+          "summary": "İsrail Başbakanı Gadi Eisenkot, \"hem güney hem kuzeyde\" saldırılar gerçekleştirdiklerini ve önümüzdeki dönemde de aynı şekilde hareket etmeye devam edeceklerini söyleyerek Gazze ve Lübnan'da saldırıların süreceği mesajı verdi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "91. Büyük Atatürk Koşusu yapıldı",
+          "url": "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-yapildi/4172355",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:42:36+03:00",
+          "time_display": "12:42",
+          "summary": "Mustafa Kemal Atatürk'ün Ankara'ya gelişinin 107. yıl dönümü dolayısıyla düzenlenen 91. Büyük Atatürk Koşusu'nu erkeklerde Diyar Ergüven, kadınlarda Demet Mutlu kazandı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "İsrail ordusu, işgal altındaki Batı Şeria'da 14 Filistinliyi gözaltına aldı",
+          "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:42:12+03:00",
+          "time_display": "12:42",
+          "summary": "İsrail ordusu, işgal altındaki Batı Şeria'ya düzenlediği baskınlarda 14 Filistinliyi gözaltına aldı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Suriye’nin Kuneytra kırsalında İsrail güçleriyle yaşanan çatışmada 1 kişi öldü",
+          "url": "https://www.aa.com.tr/tr/dunya/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-kisi-oldu/4172349",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:39:33+03:00",
+          "time_display": "12:39",
+          "summary": "İsrail ordusunun Suriye'nin Kuneytra ili kırsalında insansız hava aracıyla (İHA) düzenlediği saldırıda 1 kişi hayatını kaybetti.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Mehmet Akif Ersoy İstanbul'da kabri başında anıldı",
+          "url": "https://www.aa.com.tr/tr/kultur/mehmet-akif-ersoy-istanbulda-kabri-basinda-anildi/4172342",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:37:57+03:00",
+          "time_display": "12:37",
+          "summary": "İstanbul Valiliği, İstiklal Marşı’nın yazarı Mehmet Akif Ersoy'un vefatının 90. yıl dönümünde kabri başında anma töreni düzenledi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "GKRY'de hastaneler grip, Kovid-19 ve RSV vakalarından dolayı doldu",
+          "url": "https://www.aa.com.tr/tr/dunya/gkryde-hastaneler-grip-kovid-19-ve-rsv-vakalarindan-dolayi-doldu/4172322",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:18:42+03:00",
+          "time_display": "12:18",
+          "summary": "Güney Kıbrıs Rum Yönetimi'nde (GKRY) hastanelerin artan grip, Kovid-19 ve RSV (Respiratuar Sinsityal Virüs) vakaları nedeniyle dolduğu bildirildi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Roman çocuklar yüzme ve robotik kodlama eğitimleriyle geleceğe hazırlanıyor",
+          "url": "https://www.aa.com.tr/tr/gundem/roman-cocuklar-yuzme-ve-robotik-kodlama-egitimleriyle-gelecege-hazirlaniyor/4172320",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:16:19+03:00",
+          "time_display": "12:16",
+          "summary": "Tekirdağ'da, Roman çocukların eğitim, spor ve teknoloji alanlarında fırsat eşitliğine ulaşmasını hedefleyen \"Kulaçtan Koda Projesi\" kapsamında 20 öğrenci, yüzme ve robotik kodlama eğitimiyle yeni beceriler kazanıyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "İran'dan ABD'nin tehditlerine karşı Küba'ya destek mesajı",
+          "url": "https://www.aa.com.tr/tr/dunya/irandan-abdnin-tehditlerine-karsi-kubaya-destek-mesaji/4172318",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:15:25+03:00",
+          "time_display": "12:15",
+          "summary": "İran Dışişleri Bakanı Abbas Erakçi, Kübalı mevkidaşı Bruno Rodriguez ile yaptığı telefon görüşmesinde, ABD'nin Küba'ya yönelik \"yasa dışı eylemlerine ve tehdit içeren politikalarına\" karşı olduklarını belirtti.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Olympiakos, Anadolu Efes'ten ayrılan Jordan Loyd'u renklerine bağladı",
+          "url": "https://www.aa.com.tr/tr/spor/olympiakos-anadolu-efesten-ayrilan-jordan-loydu-renklerine-bagladi/4172317",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:14:44+03:00",
+          "time_display": "12:14",
+          "summary": "Yunanistan ekibi Olympiakos, Anadolu Efes'ten ayrılan ABD'li basketbolcu Jordan Loyd'u kadrosuna kattı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Müzelere bu yıl 11 bin 300 eser kazandırıldı",
+          "url": "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:12:56+03:00",
+          "time_display": "12:12",
+          "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye genelinde 2026'da 795 arkeolojik kazı ve araştırma gerçekleştirdiklerini, müzelere 11 bin 300 eser kazandırdıklarını açıkladı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:01:28+03:00",
+          "time_display": "12:01",
+          "summary": "Türkiye'deki üniversitelerde 2025'te yürütülen yapay zeka temalı proje sayısı 4 bine yaklaştı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "2B arazilerinde 5 milyon kişinin tapu engeli kalktı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T12:00:10+03:00",
+          "time_display": "12:00",
+          "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman vasfını yitiren ve kamuoyunda \"2B\" olarak bilinen arazilerde bugüne kadar 5 milyon kişinin tapu almasının önündeki engeli kaldırdı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Kasımpaşa son 11 sezonun en iyi 16 maçlık performansına imza attı",
+          "url": "https://www.aa.com.tr/tr/spor/kasimpasa-son-11-sezonun-en-iyi-16-maclik-performansina-imza-atti/4172301",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:58:26+03:00",
+          "time_display": "11:58",
+          "summary": "Kasımpaşa, Süper Lig'de ilk 16 maçlar dikkate alındığında son 11 sezonun en iyi performansına imza attı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Girişim ekosisteminde 2027'nin yatırım rotası yapay zeka olacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/girisim-ekosisteminde-2027nin-yatirim-rotasi-yapay-zeka-olacak/4172300",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:57:20+03:00",
+          "time_display": "11:57",
+          "summary": "Girişim ekosisteminde gelecek yıl yapay zeka, robotik ve derin teknoloji alanlarının yatırımcıların ilgisini çekmesi bekleniyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Melissa Vargas yılın kadın voleybolcusu seçildi",
+          "url": "https://www.aa.com.tr/tr/spor/melissa-vargas-yilin-kadin-voleybolcusu-secildi/4172297",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:54:24+03:00",
+          "time_display": "11:54",
+          "summary": "A Milli Kadın Voleybol Takımı ve Fenerbahçe Kulübünün pasör çaprazı Melissa Vargas, 2026'nın en iyi 10 kadın voleybolcusu listesinin zirvesinde yer aldı.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "IPARD projelerinde ortopedik engelli yatırımcılara pozitif ayrımcılık dönemi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:50:58+03:00",
+          "time_display": "11:50",
+          "summary": "TKDK Başkanı Ahmet Antalyalı, desteklerde kadın girişimcilere ve gençlere pozitif ayrımcılık yaptıklarını belirterek \"Şu anda ortopedik engelli olan vatandaşlarımızı da programımıza dahil ederek onlara da ilave 10 puan vereceğiz.\" dedi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+          "url": "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:50:05+03:00",
+          "time_display": "11:50",
+          "summary": "Trendyol Süper Lig'in ilk bölümünde Fenerbahçe'nin en \"hırçın\" futbolcusu Archie Brown oldu.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
+          "url": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:45:42+03:00",
+          "time_display": "11:45",
+          "summary": "Trendyol Süper Lig'in ilk bölümünde Galatasaray'da en çok kart gören oyuncular Kolombiyalı Davinson Sanchez ile Macar Roland Sallai oldu.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Van'ın Muradiye ilçesindeki depremlerin ardından hasar tespit çalışmaları tamamlandı",
+          "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:42:40+03:00",
+          "time_display": "11:42",
+          "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının tamamlandığını, 19 bin 403 bağımsız bölümün incelendiğini bildirdi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Türkiye'nin gençlik endeksi \"ekonomik fırsat\"la yükseldi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-genclik-endeksi-ekonomik-firsatla-yukseldi/4172280",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:35:58+03:00",
+          "time_display": "11:35",
+          "summary": "Gençlerin refahını ölçmek amacıyla hesaplanan Türkiye Gençlik Endeksi'nde, 2021-2025 döneminde en büyük artış \"ekonomik fırsat\" bileşeninde gerçekleşti.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Atatürk, bağımsızlık mücadelesinin merkezi olacak Ankara'ya 107 yıl önce geldi",
+          "url": "https://www.aa.com.tr/tr/gundem/ataturk-bagimsizlik-mucadelesinin-merkezi-olacak-ankaraya-107-yil-once-geldi/4172277",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:33:31+03:00",
+          "time_display": "11:33",
+          "summary": "Büyük Önder Mustafa Kemal Atatürk'ün 27 Aralık 1919'da Ankara'ya gelişinin üzerinden 107 yıl geçti.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Çelebi Havacılık 2026'da yaklaşık 40 milyon yolcu ve 200 bin uçuşa hizmet verdi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:11:32+03:00",
+          "time_display": "11:11",
+          "summary": "Çelebi Havacılık CEO’su Dave Dorner, bu yıl ~40 milyon yolcu, 200 bin+ uçuş ve ~545-550 bin ton kargoya hizmet verdiklerini; gelecek yıl gelişmekte olan pazarlarda büyümeyi sürdüreceklerini ve Bangladeş pazarına girmek için çalıştıklarını...",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Havacılık Bilgi Yönetimi ekipleri uçuş emniyetinin sağlanmasında kritik rol oynuyor",
+          "url": "https://www.aa.com.tr/tr/gundem/havacilik-bilgi-yonetimi-ekipleri-ucus-emniyetinin-saglanmasinda-kritik-rol-oynuyor/4172248",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:09:30+03:00",
+          "time_display": "11:09",
+          "summary": "Sabiha Gökçen Uluslararası Havalimanı'nda yürütülen Havacılık Bilgi Yönetimi (AIM) hizmetleri, güncel havacılık bilgilerinin küresel ölçekte ilgili paydaşlara ulaştırılmasını sağlayarak uçuş emniyetine katkı sunuyor.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
+          "url": "https://www.aa.com.tr/tr/dunya/kibrista-rum-katliamlarinda-40-yakinini-yitiren-hasan-ergec-52-yil-onceki-zulmu-anlatti/4172240",
+          "source": "Anadolu Ajansı",
+          "priority": 1,
+          "lang": "tr",
+          "published_at": "2026-12-27T11:03:19+03:00",
+          "time_display": "11:03",
+          "summary": "Hasan Ergeç, \"Onlar bizim yaşlı ve çocuklarımıza katliam yaptılar fakat biz onların burayı terk edemeyenlerine aynı şeyleri yapmadık. Türk askeri onları koruma altına aldı.\" dedi.",
+          "featured": false,
+          "is_new": true
+        },
+        {
+          "title": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu",
+          "url": "https://www.diken.com.tr/eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu/?utm_source=rss&utm_medium=rss&utm_campaign=eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu",
+          "source": "Diken",
+          "priority": 2,
+          "lang": "tr",
+          "published_at": "2026-12-27T14:06:36+03:00",
+          "time_display": "14:06",
+          "summary": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu 27.12.2026 Diken Karabük'te yoksul bir ailenin evindeki görüntüleriyle gündem olan AKP'li Eskipazar Belediye Başkanı Serkan Civa \"Bu da geçer yahu\" dedi. The post Eskipazar Belediye...",
+          "featured": false,
+          "is_new": true
+        }
+      ],
+      "videos": [
+        {
+          "title": "Yoğun Koku Sokakta Hissedilmişti: Pendik’teki Yıkımın Arkasındaki Asıl Neden Ne? | NTV",
+          "url": "https://www.youtube.com/watch?v=97iFDj-4nIU",
+          "channel": "NTV",
+          "thumbnail": "https://i2.ytimg.com/vi/97iFDj-4nIU/hqdefault.jpg",
+          "published_at": "2026-12-27T13:54:16+03:00",
+          "time_display": "13:54",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Son Dakika: Antalya'da Sarı Kodlu Sağanak Aksu'yu Teslim Aldı, Araçlar Suda Kaldı! | NTV",
+          "url": "https://www.youtube.com/watch?v=PPOXRK0zz0Q",
+          "channel": "NTV",
+          "thumbnail": "https://i1.ytimg.com/vi/PPOXRK0zz0Q/hqdefault.jpg",
+          "published_at": "2026-12-27T13:26:24+03:00",
+          "time_display": "13:26",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Birol Güven ile Beyaz Perde 49. Bölüm | Aydın Sarman",
+          "url": "https://www.youtube.com/watch?v=w3Tz9l0x1jE",
+          "channel": "NTV",
+          "thumbnail": "https://i4.ytimg.com/vi/w3Tz9l0x1jE/hqdefault.jpg",
+          "published_at": "2026-12-27T11:55:41+03:00",
+          "time_display": "11:55",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Bu köyün tüm sakinleri demans hastası",
+          "url": "https://www.youtube.com/shorts/i68TKVp7lQU",
+          "channel": "BBC News Türkçe",
+          "thumbnail": "https://i2.ytimg.com/vi/i68TKVp7lQU/hqdefault.jpg",
+          "published_at": "2026-12-27T10:00:32+03:00",
+          "time_display": "10:00",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Pendik'te Doğalgaz Patlaması Meydana Geldi 1 Kişi Yaralandı | NTV",
+          "url": "https://www.youtube.com/watch?v=Ae81Se5PW5c",
+          "channel": "NTV",
+          "thumbnail": "https://i2.ytimg.com/vi/Ae81Se5PW5c/hqdefault.jpg",
+          "published_at": "2026-12-27T01:11:53+03:00",
+          "time_display": "01:11",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Lübnan'da Hizbullah Destekçileri Beyrut Havalimanı Yolunu Kapattılar | NTV",
+          "url": "https://www.youtube.com/watch?v=evnOUB1bZqw",
+          "channel": "NTV",
+          "thumbnail": "https://i2.ytimg.com/vi/evnOUB1bZqw/hqdefault.jpg",
+          "published_at": "2026-12-27T00:26:52+03:00",
+          "time_display": "00:26",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "İsrail'de Netanyahu'nun Çağrısı İle Sokağa Çıkan Halk Caddeyi Kapattı | NTV",
+          "url": "https://www.youtube.com/watch?v=YO6dRdZd7z0",
+          "channel": "NTV",
+          "thumbnail": "https://i2.ytimg.com/vi/YO6dRdZd7z0/hqdefault.jpg",
+          "published_at": "2026-12-27T00:11:14+03:00",
+          "time_display": "00:11",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Sert Bir Bakışın Ardındaki Zarif Deha: Clint Eastwood’un Büyük Sinema Mirası! | NTV Parantez",
+          "url": "https://www.youtube.com/watch?v=2KJ0mkLIXdA",
+          "channel": "NTV",
+          "thumbnail": "https://i3.ytimg.com/vi/2KJ0mkLIXdA/hqdefault.jpg",
+          "published_at": "2026-12-26T23:15:04+03:00",
+          "time_display": "26.12 23:15",
+          "is_within_48h": true,
+          "is_new": true
+        },
+        {
+          "title": "Sadece Restoranlar Değil! Anadolu'nun Gerçek Lezzet Haritası Çıkarılıyor | Zincirleme Reaksiyon",
+          "url": "https://www.youtube.com/watch?v=lyCg07-4gOw",
+          "channel": "NTV",
+          "thumbnail": "https://i1.ytimg.com/vi/lyCg07-4gOw/hqdefault.jpg",
+          "published_at": "2026-12-26T22:25:22+03:00",
+          "time_display": "26.12 22:25",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Suçsuz hükümlü 20 yıl sonra beraat etti, hakim gözyaşlarını tutamadı",
+          "url": "https://www.youtube.com/shorts/wXwQYOYfHAU",
+          "channel": "BBC News Türkçe",
+          "thumbnail": "https://i4.ytimg.com/vi/wXwQYOYfHAU/hqdefault.jpg",
+          "published_at": "2026-12-26T20:00:04+03:00",
+          "time_display": "26.12 20:00",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Rum ve Yunan Basınından Tarihi Manşet: KAAN P1'in Uçuşu Dönüm Noktası | NTV",
+          "url": "https://www.youtube.com/watch?v=jSXI05tR6VU",
+          "channel": "NTV",
+          "thumbnail": "https://i3.ytimg.com/vi/jSXI05tR6VU/hqdefault.jpg",
+          "published_at": "2026-12-26T19:45:03+03:00",
+          "time_display": "26.12 19:45",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan İzmir İş Dünyası Toplantısı'nda 'Türkiye İstikrarını Koruyor' | NTV",
+          "url": "https://www.youtube.com/watch?v=IR5VhqkVslQ",
+          "channel": "NTV",
+          "thumbnail": "https://i2.ytimg.com/vi/IR5VhqkVslQ/hqdefault.jpg",
+          "published_at": "2026-12-26T18:39:41+03:00",
+          "time_display": "26.12 18:39",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "ERDOĞAN'I BEKLEYEN ZOR KARAR: İSRAİL",
+          "url": "https://www.youtube.com/watch?v=CjyCHxtpBXI",
+          "channel": "Sadece Enes",
+          "thumbnail": "https://i4.ytimg.com/vi/CjyCHxtpBXI/hqdefault.jpg",
+          "published_at": "2026-12-26T17:33:37+03:00",
+          "time_display": "26.12 17:33",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "Mansur Yavaş: 'Ben seçmenlerime asla ihanet etmem'",
+          "url": "https://www.youtube.com/shorts/5ZQs5ABTSu8",
+          "channel": "BBC News Türkçe",
+          "thumbnail": "https://i2.ytimg.com/vi/5ZQs5ABTSu8/hqdefault.jpg",
+          "published_at": "2026-12-25T18:15:38+03:00",
+          "time_display": "25.12 18:15",
+          "is_within_48h": true,
+          "is_new": false
+        },
+        {
+          "title": "AVRUPA'YI SARAN VİRÜS TÜRKİYE'DE!",
+          "url": "https://www.youtube.com/watch?v=IJzN6RDGl80",
+          "channel": "Sadece Enes",
+          "thumbnail": "https://i2.ytimg.com/vi/IJzN6RDGl80/hqdefault.jpg",
+          "published_at": "2026-12-25T17:36:53+03:00",
+          "time_display": "25.12 17:36",
+          "is_within_48h": true,
+          "is_new": false
+        }
+      ],
+      "videos_mode": "48h"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Yoğun Koku Sokakta Hissedilmişti: Pendik’teki Yıkımın Arkasındaki Asıl Neden Ne? | NTV",
+      "url": "https://www.youtube.com/watch?v=97iFDj-4nIU",
+      "channel": "NTV",
+      "thumbnail": "https://i2.ytimg.com/vi/97iFDj-4nIU/hqdefault.jpg",
+      "published_at": "2026-12-27T13:54:16+03:00",
+      "time_display": "13:54",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "ChatGPT mi Claude mu Daha İyi Editör? (Astra 6.3 vs Opus 5.6)",
+      "url": "https://www.youtube.com/watch?v=RXTO7IyiGYM",
+      "channel": "Maymun Aklı",
+      "thumbnail": "https://i3.ytimg.com/vi/RXTO7IyiGYM/hqdefault.jpg",
+      "published_at": "2026-12-27T13:52:11+03:00",
+      "time_display": "13:52",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Son Dakika: Antalya'da Sarı Kodlu Sağanak Aksu'yu Teslim Aldı, Araçlar Suda Kaldı! | NTV",
+      "url": "https://www.youtube.com/watch?v=PPOXRK0zz0Q",
+      "channel": "NTV",
+      "thumbnail": "https://i1.ytimg.com/vi/PPOXRK0zz0Q/hqdefault.jpg",
+      "published_at": "2026-12-27T13:26:24+03:00",
+      "time_display": "13:26",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Sedat Peker ismi için sıraya girdiler… 50 gram altın detayı!",
+      "url": "https://www.youtube.com/shorts/BqzM4LUPf0I",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i3.ytimg.com/vi/BqzM4LUPf0I/hqdefault.jpg",
+      "published_at": "2026-12-27T12:00:21+03:00",
+      "time_display": "12:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "Birol Güven ile Beyaz Perde 49. Bölüm | Aydın Sarman",
+      "url": "https://www.youtube.com/watch?v=w3Tz9l0x1jE",
+      "channel": "NTV",
+      "thumbnail": "https://i4.ytimg.com/vi/w3Tz9l0x1jE/hqdefault.jpg",
+      "published_at": "2026-12-27T11:55:41+03:00",
+      "time_display": "11:55",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Bu köyün tüm sakinleri demans hastası",
+      "url": "https://www.youtube.com/shorts/i68TKVp7lQU",
+      "channel": "BBC News Türkçe",
+      "thumbnail": "https://i2.ytimg.com/vi/i68TKVp7lQU/hqdefault.jpg",
+      "published_at": "2026-12-27T10:00:32+03:00",
+      "time_display": "10:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "world",
+        "turkey"
+      ]
+    },
+    {
+      "title": "800 kişilik köy nasıl 'Las Vegas' oldu?",
+      "url": "https://www.youtube.com/shorts/ARCD8IY0iIw",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i2.ytimg.com/vi/ARCD8IY0iIw/hqdefault.jpg",
+      "published_at": "2026-12-27T10:00:05+03:00",
+      "time_display": "10:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "Dördüncü Boyutun 140 Yıllık Hikâyesi - Dördüncü Boyut Nedir? Neden Göremiyoruz?",
+      "url": "https://www.youtube.com/watch?v=TMAng4Hu0zU",
+      "channel": "Bebar Bilim",
+      "thumbnail": "https://i1.ytimg.com/vi/TMAng4Hu0zU/hqdefault.jpg",
+      "published_at": "2026-12-27T09:00:19+03:00",
+      "time_display": "09:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "title": "The Young People - Official Teaser Trailer (2027) Heather Graham, Johnny Knoxville, Nicole Kidman",
+      "url": "https://www.youtube.com/watch?v=WwBNnw9VaeA",
+      "channel": "IGN",
+      "thumbnail": "https://i4.ytimg.com/vi/WwBNnw9VaeA/hqdefault.jpg",
+      "published_at": "2026-12-27T06:00:25+03:00",
+      "time_display": "06:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Armatus - Official Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=OyBBiAV-t_I",
+      "channel": "IGN",
+      "thumbnail": "https://i4.ytimg.com/vi/OyBBiAV-t_I/hqdefault.jpg",
+      "published_at": "2026-12-27T05:00:14+03:00",
+      "time_display": "05:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Mirthwood - Official Seafarers DLC Release Date Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=kfEbeoaOJ3U",
+      "channel": "IGN",
+      "thumbnail": "https://i4.ytimg.com/vi/kfEbeoaOJ3U/hqdefault.jpg",
+      "published_at": "2026-12-27T04:00:35+03:00",
+      "time_display": "04:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Toxic Frontier - Official Demo Trailer",
+      "url": "https://www.youtube.com/watch?v=9b6wK_OU_D4",
+      "channel": "IGN",
+      "thumbnail": "https://i2.ytimg.com/vi/9b6wK_OU_D4/hqdefault.jpg",
+      "published_at": "2026-12-27T03:00:33+03:00",
+      "time_display": "03:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Muramasa: Revenant Blades - Official Kisuke Gameplay Trailer",
+      "url": "https://www.youtube.com/watch?v=vEEavfVOvwA",
+      "channel": "IGN",
+      "thumbnail": "https://i3.ytimg.com/vi/vEEavfVOvwA/hqdefault.jpg",
+      "published_at": "2026-12-27T02:00:40+03:00",
+      "time_display": "02:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Pendik'te Doğalgaz Patlaması Meydana Geldi 1 Kişi Yaralandı | NTV",
+      "url": "https://www.youtube.com/watch?v=Ae81Se5PW5c",
+      "channel": "NTV",
+      "thumbnail": "https://i2.ytimg.com/vi/Ae81Se5PW5c/hqdefault.jpg",
+      "published_at": "2026-12-27T01:11:53+03:00",
+      "time_display": "01:11",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Inkhaven - Official Announcement Trailer",
+      "url": "https://www.youtube.com/watch?v=eoobna6dIGg",
+      "channel": "IGN",
+      "thumbnail": "https://i2.ytimg.com/vi/eoobna6dIGg/hqdefault.jpg",
+      "published_at": "2026-12-27T01:00:24+03:00",
+      "time_display": "01:00",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Lübnan'da Hizbullah Destekçileri Beyrut Havalimanı Yolunu Kapattılar | NTV",
+      "url": "https://www.youtube.com/watch?v=evnOUB1bZqw",
+      "channel": "NTV",
+      "thumbnail": "https://i2.ytimg.com/vi/evnOUB1bZqw/hqdefault.jpg",
+      "published_at": "2026-12-27T00:26:52+03:00",
+      "time_display": "00:26",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "İsrail'de Netanyahu'nun Çağrısı İle Sokağa Çıkan Halk Caddeyi Kapattı | NTV",
+      "url": "https://www.youtube.com/watch?v=YO6dRdZd7z0",
+      "channel": "NTV",
+      "thumbnail": "https://i2.ytimg.com/vi/YO6dRdZd7z0/hqdefault.jpg",
+      "published_at": "2026-12-27T00:11:14+03:00",
+      "time_display": "00:11",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Sert Bir Bakışın Ardındaki Zarif Deha: Clint Eastwood’un Büyük Sinema Mirası! | NTV Parantez",
+      "url": "https://www.youtube.com/watch?v=2KJ0mkLIXdA",
+      "channel": "NTV",
+      "thumbnail": "https://i3.ytimg.com/vi/2KJ0mkLIXdA/hqdefault.jpg",
+      "published_at": "2026-12-26T23:15:04+03:00",
+      "time_display": "26.12 23:15",
+      "is_within_48h": true,
+      "is_new": true,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "GTA 6: What Happens If Jason Neglects Lucia?",
+      "url": "https://www.youtube.com/watch?v=dNR8rJsg8nc",
+      "channel": "IGN",
+      "thumbnail": "https://i1.ytimg.com/vi/dNR8rJsg8nc/hqdefault.jpg",
+      "published_at": "2026-12-26T23:00:40+03:00",
+      "time_display": "26.12 23:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Türk Uçaklarıyla Açık Dünya Oyunu Yaptım!",
+      "url": "https://www.youtube.com/watch?v=ajI02Duojzk",
+      "channel": "Maymun Aklı",
+      "thumbnail": "https://i2.ytimg.com/vi/ajI02Duojzk/hqdefault.jpg",
+      "published_at": "2026-12-26T22:38:07+03:00",
+      "time_display": "26.12 22:38",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Sadece Restoranlar Değil! Anadolu'nun Gerçek Lezzet Haritası Çıkarılıyor | Zincirleme Reaksiyon",
+      "url": "https://www.youtube.com/watch?v=lyCg07-4gOw",
+      "channel": "NTV",
+      "thumbnail": "https://i1.ytimg.com/vi/lyCg07-4gOw/hqdefault.jpg",
+      "published_at": "2026-12-26T22:25:22+03:00",
+      "time_display": "26.12 22:25",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Hi Sam Altman, I’m Back",
+      "url": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
+      "channel": "Linus Tech Tips",
+      "thumbnail": "https://i2.ytimg.com/vi/AOaLcLb3pEw/hqdefault.jpg",
+      "published_at": "2026-12-26T20:45:30+03:00",
+      "time_display": "26.12 20:45",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "title": "GTA 6: Just Starting Out? Get These Powerful Weapons for FREE!",
+      "url": "https://www.youtube.com/watch?v=yWZjGpmnVic",
+      "channel": "IGN",
+      "thumbnail": "https://i2.ytimg.com/vi/yWZjGpmnVic/hqdefault.jpg",
+      "published_at": "2026-12-26T20:00:32+03:00",
+      "time_display": "26.12 20:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Mehmet Şimşek'i eleştiren esnafa soruşturma!",
+      "url": "https://www.youtube.com/shorts/XUIt8uIhhkk",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i1.ytimg.com/vi/XUIt8uIhhkk/hqdefault.jpg",
+      "published_at": "2026-12-26T20:00:05+03:00",
+      "time_display": "26.12 20:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "Suçsuz hükümlü 20 yıl sonra beraat etti, hakim gözyaşlarını tutamadı",
+      "url": "https://www.youtube.com/shorts/wXwQYOYfHAU",
+      "channel": "BBC News Türkçe",
+      "thumbnail": "https://i4.ytimg.com/vi/wXwQYOYfHAU/hqdefault.jpg",
+      "published_at": "2026-12-26T20:00:04+03:00",
+      "time_display": "26.12 20:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world",
+        "turkey"
+      ]
+    },
+    {
+      "title": "Rum ve Yunan Basınından Tarihi Manşet: KAAN P1'in Uçuşu Dönüm Noktası | NTV",
+      "url": "https://www.youtube.com/watch?v=jSXI05tR6VU",
+      "channel": "NTV",
+      "thumbnail": "https://i3.ytimg.com/vi/jSXI05tR6VU/hqdefault.jpg",
+      "published_at": "2026-12-26T19:45:03+03:00",
+      "time_display": "26.12 19:45",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Limak ve Çalık'a \"soygun\" iddiası! 9,9 milyon euro...",
+      "url": "https://www.youtube.com/shorts/DzAF9abBrno",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i1.ytimg.com/vi/DzAF9abBrno/hqdefault.jpg",
+      "published_at": "2026-12-26T19:00:37+03:00",
+      "time_display": "26.12 19:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "Villains - Exclusive Trailer (2027) Craig Fairbrass",
+      "url": "https://www.youtube.com/watch?v=C91GUTiiyGI",
+      "channel": "IGN",
+      "thumbnail": "https://i4.ytimg.com/vi/C91GUTiiyGI/hqdefault.jpg",
+      "published_at": "2026-12-26T19:00:07+03:00",
+      "time_display": "26.12 19:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Slay the Spire 2 - Everything Major Added Since Launch",
+      "url": "https://www.youtube.com/watch?v=oyJOtEbCJCw",
+      "channel": "IGN",
+      "thumbnail": "https://i4.ytimg.com/vi/oyJOtEbCJCw/hqdefault.jpg",
+      "published_at": "2026-12-26T19:00:01+03:00",
+      "time_display": "26.12 19:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan İzmir İş Dünyası Toplantısı'nda 'Türkiye İstikrarını Koruyor' | NTV",
+      "url": "https://www.youtube.com/watch?v=IR5VhqkVslQ",
+      "channel": "NTV",
+      "thumbnail": "https://i2.ytimg.com/vi/IR5VhqkVslQ/hqdefault.jpg",
+      "published_at": "2026-12-26T18:39:41+03:00",
+      "time_display": "26.12 18:39",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "turkey"
+      ]
+    },
+    {
+      "title": "Evsiz adamın sayesinde nasıl 200 bin euro birikti?",
+      "url": "https://www.youtube.com/shorts/gp_PZJO4hPo",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i4.ytimg.com/vi/gp_PZJO4hPo/hqdefault.jpg",
+      "published_at": "2026-12-26T18:00:34+03:00",
+      "time_display": "26.12 18:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "ERDOĞAN'I BEKLEYEN ZOR KARAR: İSRAİL",
+      "url": "https://www.youtube.com/watch?v=CjyCHxtpBXI",
+      "channel": "Sadece Enes",
+      "thumbnail": "https://i4.ytimg.com/vi/CjyCHxtpBXI/hqdefault.jpg",
+      "published_at": "2026-12-26T17:33:37+03:00",
+      "time_display": "26.12 17:33",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world",
+        "turkey"
+      ]
+    },
+    {
+      "title": "GTA 6: 30 Details That Go WAY Too Far",
+      "url": "https://www.youtube.com/watch?v=HFQ-nVgok_s",
+      "channel": "gameranx",
+      "thumbnail": "https://i1.ytimg.com/vi/HFQ-nVgok_s/hqdefault.jpg",
+      "published_at": "2026-12-26T17:30:50+03:00",
+      "time_display": "26.12 17:30",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "BUNU OYNADIĞIMA PİŞMANIM! 2026 YILININ EN İYİ VE EN KÖTÜ 32 OYUNUNU SEÇTİM!",
+      "url": "https://www.youtube.com/watch?v=vMDoOWct6F4",
+      "channel": "Enis Kirazoğlu",
+      "thumbnail": "https://i3.ytimg.com/vi/vMDoOWct6F4/hqdefault.jpg",
+      "published_at": "2026-12-26T17:19:14+03:00",
+      "time_display": "26.12 17:19",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Almanya’da 1 milyon yolcu beklendi, 37 bin geldi! Sonra?",
+      "url": "https://www.youtube.com/shorts/Nb3DAN_BciQ",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i3.ytimg.com/vi/Nb3DAN_BciQ/hqdefault.jpg",
+      "published_at": "2026-12-26T16:00:08+03:00",
+      "time_display": "26.12 16:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "WITCHER 4'TEN DAHA ÇOK BEKLENEN BİR OYUN VAR!",
+      "url": "https://www.youtube.com/watch?v=oiT17eQRqes",
+      "channel": "Orhun Kayaalp",
+      "thumbnail": "https://i4.ytimg.com/vi/oiT17eQRqes/hqdefault.jpg",
+      "published_at": "2026-12-26T14:31:23+03:00",
+      "time_display": "26.12 14:31",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Erdoğan ve Aliyev arasında ne oluyor?",
+      "url": "https://www.youtube.com/shorts/RbXMODeAwtU",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i3.ytimg.com/vi/RbXMODeAwtU/hqdefault.jpg",
+      "published_at": "2026-12-26T14:00:17+03:00",
+      "time_display": "26.12 14:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "This is what AI should be doing",
+      "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "channel": "Two Minute Papers",
+      "thumbnail": "https://i2.ytimg.com/vi/i7cGwjQCk64/hqdefault.jpg",
+      "published_at": "2026-12-26T12:19:22+03:00",
+      "time_display": "26.12 12:19",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "title": "890 Euro: Almanya’daki Türklerin şaşırtan gerçeği",
+      "url": "https://www.youtube.com/shorts/159I1de67jQ",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i2.ytimg.com/vi/159I1de67jQ/hqdefault.jpg",
+      "published_at": "2026-12-26T12:00:29+03:00",
+      "time_display": "26.12 12:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "ChatGPT'nin Patronu Sam Altman Neye Hazırlanıyor?",
+      "url": "https://www.youtube.com/watch?v=9JtKK1SPp3I",
+      "channel": "Maymun Aklı",
+      "thumbnail": "https://i2.ytimg.com/vi/9JtKK1SPp3I/hqdefault.jpg",
+      "published_at": "2026-12-26T10:45:06+03:00",
+      "time_display": "26.12 10:45",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+      "channel": "Two Minute Papers",
+      "thumbnail": "https://i4.ytimg.com/vi/gizPI5W0L4g/hqdefault.jpg",
+      "published_at": "2026-12-26T10:06:07+03:00",
+      "time_display": "26.12 10:06",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Hollywood değil Batman... Harcanan para olay oldu",
+      "url": "https://www.youtube.com/shorts/sULNrDYz2og",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i4.ytimg.com/vi/sULNrDYz2og/hqdefault.jpg",
+      "published_at": "2026-12-26T10:00:23+03:00",
+      "time_display": "26.12 10:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "Ekmek Buzdolabında Neden Daha Çabuk Bayatlıyor?",
+      "url": "https://www.youtube.com/shorts/3u12FumRpW0",
+      "channel": "Evrim Ağacı",
+      "thumbnail": "https://i4.ytimg.com/vi/3u12FumRpW0/hqdefault.jpg",
+      "published_at": "2026-12-26T09:00:18+03:00",
+      "time_display": "26.12 09:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "title": "This Survival Game Looks TOO Real, New STAR WARS Game Project & MORE",
+      "url": "https://www.youtube.com/watch?v=EscdXEM9VaQ",
+      "channel": "gameranx",
+      "thumbnail": "https://i2.ytimg.com/vi/EscdXEM9VaQ/hqdefault.jpg",
+      "published_at": "2026-12-25T20:00:01+03:00",
+      "time_display": "25.12 20:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Bir Türk hayatını kaybetti, Almanya harekete geçti… Peki sonuç?",
+      "url": "https://www.youtube.com/shorts/_K1-m98RpLo",
+      "channel": "DW Türkçe",
+      "thumbnail": "https://i4.ytimg.com/vi/_K1-m98RpLo/hqdefault.jpg",
+      "published_at": "2026-12-25T19:30:07+03:00",
+      "time_display": "25.12 19:30",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world"
+      ]
+    },
+    {
+      "title": "HER GERİ DÖNÜŞ EFSANE OLAMAYABİLİYOR | Nerenin Pikseli #54",
+      "url": "https://www.youtube.com/watch?v=ydXHMSjhB60",
+      "channel": "Disket Kutusu",
+      "thumbnail": "https://i2.ytimg.com/vi/ydXHMSjhB60/hqdefault.jpg",
+      "published_at": "2026-12-25T18:30:19+03:00",
+      "time_display": "25.12 18:30",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "mobile_gaming",
+        "pc_gaming"
+      ]
+    },
+    {
+      "title": "Mansur Yavaş: 'Ben seçmenlerime asla ihanet etmem'",
+      "url": "https://www.youtube.com/shorts/5ZQs5ABTSu8",
+      "channel": "BBC News Türkçe",
+      "thumbnail": "https://i2.ytimg.com/vi/5ZQs5ABTSu8/hqdefault.jpg",
+      "published_at": "2026-12-25T18:15:38+03:00",
+      "time_display": "25.12 18:15",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world",
+        "turkey"
+      ]
+    },
+    {
+      "title": "Yapay Zekaya Bugün Başlasam Bunu Yapardım! (GEÇ KALMADIN)",
+      "url": "https://www.youtube.com/watch?v=bkTi5g-1AJg",
+      "channel": "Maymun Aklı",
+      "thumbnail": "https://i3.ytimg.com/vi/bkTi5g-1AJg/hqdefault.jpg",
+      "published_at": "2026-12-25T18:03:28+03:00",
+      "time_display": "25.12 18:03",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Biz Daha Biz Olmadan Önce de Birbirimize Bakıyormuşuz",
+      "url": "https://www.youtube.com/shorts/wIDqPSeRsoo",
+      "channel": "Bebar Bilim",
+      "thumbnail": "https://i4.ytimg.com/vi/wIDqPSeRsoo/hqdefault.jpg",
+      "published_at": "2026-12-25T18:00:15+03:00",
+      "time_display": "25.12 18:00",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "title": "AVRUPA'YI SARAN VİRÜS TÜRKİYE'DE!",
+      "url": "https://www.youtube.com/watch?v=IJzN6RDGl80",
+      "channel": "Sadece Enes",
+      "thumbnail": "https://i2.ytimg.com/vi/IJzN6RDGl80/hqdefault.jpg",
+      "published_at": "2026-12-25T17:36:53+03:00",
+      "time_display": "25.12 17:36",
+      "is_within_48h": true,
+      "is_new": false,
+      "categories": [
+        "world",
+        "turkey"
+      ]
+    }
+  ]
+}
